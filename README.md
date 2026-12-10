@@ -73,4 +73,4 @@ Notes:
 - **Reshikesh Reddy Puttamreddy:** degradation conditions, mitigation evaluation and deployment recommendations, limitations analysis.
 - **Darshitha Gongle:** calibration metrics and statistical analysis, figures, results presentation.
 
-Generative AI (Claude, Anthropic) was used for coding assistance, literature search, and drafting the report and slides. All experiments were run by the team.
+Generative AI (Claude, Anthropic) was used for coding assistance and drafting the slides. All experiments were run by the team.
