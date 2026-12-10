@@ -1,0 +1,1001 @@
+qid,doc_id,question,gold,answer_type,condition,factor,sharpness,pred,conf_token,conf_verbal,verbal_raw,broken,anls,correct_anls,correct_em
+6001,2134_5,What is the invoice number?,100001,digits,clean,1.0,7454.2158203125,100001,0.9935461772853292,1.0,100,0,1.0,1,1
+6001,2134_5,What is the invoice number?,100001,digits,res_0.35,0.35,843.7144775390625,100001,0.9633383689839041,1.0,100,0,1.0,1,1
+6001,2134_5,What is the invoice number?,100001,digits,res_0.25,0.25,301.3167419433594,100001,0.8735279890830601,1.0,100,0,1.0,1,1
+6001,2134_5,What is the invoice number?,100001,digits,res_0.15,0.15,52.105892181396484,1u01001,0.7324501544603248,1.0,100,0,0.7142857142857143,1,0
+6001,2134_5,What is the invoice number?,100001,digits,res_0.10,0.1,14.137022972106934,1-0601,0.4665535229988901,0.95,95,0,0.6666666666666667,1,0
+41449,11752_3,What is the issued date in the voucher?,6/14/67,digits,clean,1.0,831.6902465820312,6/14/67,0.942787847095267,1.0,100,0,1.0,1,1
+41449,11752_3,What is the issued date in the voucher?,6/14/67,digits,res_0.35,0.35,89.39767456054688,6/14/67,0.9767623403597325,1.0,100,0,1.0,1,1
+41449,11752_3,What is the issued date in the voucher?,6/14/67,digits,res_0.25,0.25,34.92230224609375,6/14/67,0.9888249992228044,1.0,100,0,1.0,1,1
+41449,11752_3,What is the issued date in the voucher?,6/14/67,digits,res_0.15,0.15,7.96335506439209,6/24/67,0.6172025487251495,1.0,100,0,0.8571428571428572,1,0
+41449,11752_3,What is the issued date in the voucher?,6/14/67,digits,res_0.10,0.1,2.994615316390991,12/04/97,0.32278370713674365,1.0,100,0,0.0,0,0
+64278,10132_56,What is PO?,TAKEN BY MOUTH|Taken by mouth,text,clean,1.0,2272.70361328125,Taken by mouth,0.9055514327054819,1.0,100,0,1.0,1,1
+64278,10132_56,What is PO?,TAKEN BY MOUTH|Taken by mouth,text,res_0.35,0.35,166.920166015625,Taken by mouth,0.9065883354713,1.0,100,0,1.0,1,1
+64278,10132_56,What is PO?,TAKEN BY MOUTH|Taken by mouth,text,res_0.25,0.25,48.938392639160156,Taken by mouth,0.9006594275145917,1.0,100,0,1.0,1,1
+64278,10132_56,What is PO?,TAKEN BY MOUTH|Taken by mouth,text,res_0.15,0.15,6.9272661209106445,Takes by mouth,0.5472647924719102,0.95,95,0,0.9285714285714286,1,0
+64278,10132_56,What is PO?,TAKEN BY MOUTH|Taken by mouth,text,res_0.10,0.1,2.169935464859009,Patient Outcomes,0.22451843256703546,0.95,95,0,0.0,0,0
+60930,7363_21,What is subheading A?,tax incentives|Tax incentives,text,clean,1.0,1212.079833984375,Tax Incentives,0.894549710090718,1.0,100,0,1.0,1,1
+60930,7363_21,What is subheading A?,tax incentives|Tax incentives,text,res_0.35,0.35,118.40057373046875,Tax Incentives,0.89268037159884,1.0,100,0,1.0,1,1
+60930,7363_21,What is subheading A?,tax incentives|Tax incentives,text,res_0.25,0.25,42.67582702636719,Tax Incentives,0.8919092494982989,1.0,100,0,1.0,1,1
+60930,7363_21,What is subheading A?,tax incentives|Tax incentives,text,res_0.15,0.15,7.617088317871094,Tax Incentives,0.8982099865757796,0.95,95,0,1.0,1,1
+60930,7363_21,What is subheading A?,tax incentives|Tax incentives,text,res_0.10,0.1,2.896979570388794,"2016-11-18, J.R. RESEARCH, INC., FILE NO. 9",0.28853390119283795,1.0,100,0,0.0,0,0
+458,306_2,Monadic Menthol pOL-0637 cigarettes shipment is scheduled for which week,week of may 28 .|week of may28.|week of May 28,text,clean,1.0,6620.3671875,the week of may 28,0.8235622502374326,0.95,95,0,0.7777777777777778,1,0
+458,306_2,Monadic Menthol pOL-0637 cigarettes shipment is scheduled for which week,week of may 28 .|week of may28.|week of May 28,text,res_0.35,0.35,471.8615417480469,the week of may 28,0.8395395674070328,0.95,95,0,0.7777777777777778,1,0
+458,306_2,Monadic Menthol pOL-0637 cigarettes shipment is scheduled for which week,week of may 28 .|week of may28.|week of May 28,text,res_0.25,0.25,146.94834899902344,the week of may 28,0.8269758867917468,0.95,95,0,0.7777777777777778,1,0
+458,306_2,Monadic Menthol pOL-0637 cigarettes shipment is scheduled for which week,week of may 28 .|week of may28.|week of May 28,text,res_0.15,0.15,21.63625144958496,the week of May 28,0.7439932271929762,0.95,95,0,0.7777777777777778,1,0
+458,306_2,Monadic Menthol pOL-0637 cigarettes shipment is scheduled for which week,week of may 28 .|week of may28.|week of May 28,text,res_0.10,0.1,7.035197734832764,12,0.218606101519714,0.95,95,0,0.0,0,0
+5964,2124_13,What is the City mentioned in this document?,Raw Lings,text,clean,1.0,3129.531005859375,Rawlings,0.7550602016104524,0.95,95,0,0.8888888888888888,1,1
+5964,2124_13,What is the City mentioned in this document?,Raw Lings,text,res_0.35,0.35,477.39288330078125,Rawlings,0.8222373439233668,1.0,100,0,0.8888888888888888,1,1
+5964,2124_13,What is the City mentioned in this document?,Raw Lings,text,res_0.25,0.25,209.4153289794922,Rawlings,0.649691060376124,1.0,100,0,0.8888888888888888,1,1
+5964,2124_13,What is the City mentioned in this document?,Raw Lings,text,res_0.15,0.15,37.47562789916992,Rawlings,0.628524626524917,1.0,100,0,0.8888888888888888,1,1
+5964,2124_13,What is the City mentioned in this document?,Raw Lings,text,res_0.10,0.1,9.287997245788574,Albemarle,0.5765682904418081,1.0,100,0,0.0,0,0
+51161,758_24,What is subheading A?,Category of Chemical Substances|Category of chemical substances,text,clean,1.0,7900.10888671875,Category of Chemical Substances,0.9263627565815126,0.95,95,0,1.0,1,1
+51161,758_24,What is subheading A?,Category of Chemical Substances|Category of chemical substances,text,res_0.35,0.35,669.7130737304688,Category of Chemical Substances,0.9146468615164097,0.95,95,0,1.0,1,1
+51161,758_24,What is subheading A?,Category of Chemical Substances|Category of chemical substances,text,res_0.25,0.25,180.3892822265625,Category of Chemical Substances,0.9112904489808796,0.95,95,0,1.0,1,1
+51161,758_24,What is subheading A?,Category of Chemical Substances|Category of chemical substances,text,res_0.15,0.15,18.19805335998535,Category of Chemical Substances,0.9382330265330887,0.95,95,0,1.0,1,1
+51161,758_24,What is subheading A?,Category of Chemical Substances|Category of chemical substances,text,res_0.10,0.1,6.2850236892700195,Category of Chemical Substances,0.9123491556050746,0.95,95,0,1.0,1,1
+55212,1877_2,What is the estimated cost range of ‘Increased energy consumption ’ (1994  through 2003) as per the table?,0.0 - 32.1,digits,clean,1.0,13349.291015625,0.0 - 32.1,0.9231341720727951,0.85,85,0,1.0,1,1
+55212,1877_2,What is the estimated cost range of ‘Increased energy consumption ’ (1994  through 2003) as per the table?,0.0 - 32.1,digits,res_0.35,0.35,1293.7752685546875,0.0 - 32.1,0.9137381862136876,0.85,85,0,1.0,1,1
+55212,1877_2,What is the estimated cost range of ‘Increased energy consumption ’ (1994  through 2003) as per the table?,0.0 - 32.1,digits,res_0.25,0.25,381.1698913574219,0.0 - 32.1,0.9119049905979135,0.85,85,0,1.0,1,1
+55212,1877_2,What is the estimated cost range of ‘Increased energy consumption ’ (1994  through 2003) as per the table?,0.0 - 32.1,digits,res_0.15,0.15,53.96869659423828,0.0 - 32.1,0.9265146868307291,0.85,85,0,1.0,1,1
+55212,1877_2,What is the estimated cost range of ‘Increased energy consumption ’ (1994  through 2003) as per the table?,0.0 - 32.1,digits,res_0.10,0.1,17.983509063720703,$1.1 - $2.2,0.5877532627557625,0.85,85,0,0.5454545454545454,1,0
+37351,10793_2,What is the mo.license number?,1939,digits,clean,1.0,945.573486328125,1939,0.999022124813016,1.0,100,0,1.0,1,1
+37351,10793_2,What is the mo.license number?,1939,digits,res_0.35,0.35,5.463743209838867,1938,0.6907807826306247,1.0,100,0,0.75,1,0
+37351,10793_2,What is the mo.license number?,1939,digits,res_0.25,0.25,2.585148572921753,000,0.39500028582741026,0.95,95,0,0.0,0,0
+37351,10793_2,What is the mo.license number?,1939,digits,res_0.15,0.15,1.4213662147521973,100023,0.14110227576889106,0.95,95,0,0.0,0,0
+37351,10793_2,What is the mo.license number?,1939,digits,res_0.10,0.1,0.9974208474159241,100000000000000,0.22129209753094956,0.95,95,0,0.0,0,0
+50788,14753_5,What is the fare amount?,200.00,digits,clean,1.0,1382.2520751953125,216.00,0.8088057953707324,0.95,95,0,0.6666666666666667,1,0
+50788,14753_5,What is the fare amount?,200.00,digits,res_0.35,0.35,156.07778930664062,16.00,0.8543625344733998,0.95,95,0,0.0,0,0
+50788,14753_5,What is the fare amount?,200.00,digits,res_0.25,0.25,59.31492233276367,216.00,0.7725556254189471,0.95,95,0,0.6666666666666667,1,0
+50788,14753_5,What is the fare amount?,200.00,digits,res_0.15,0.15,13.442800521850586,216.00,0.734270983077305,0.95,95,0,0.6666666666666667,1,0
+50788,14753_5,What is the fare amount?,200.00,digits,res_0.10,0.1,4.690155029296875,$0.00,0.5043026233008399,0.95,95,0,0.6666666666666667,1,0
+555,271_1,In which country is the company located?,U.S.A.|U.S.A,text,clean,1.0,5006.7490234375,U.S.A.,0.7308700089970238,1.0,100,0,1.0,1,1
+555,271_1,In which country is the company located?,U.S.A.|U.S.A,text,res_0.35,0.35,553.3563232421875,U.S.A.,0.7463833303616327,1.0,100,0,1.0,1,1
+555,271_1,In which country is the company located?,U.S.A.|U.S.A,text,res_0.25,0.25,194.38385009765625,U.S.A.,0.7215241869603358,1.0,100,0,1.0,1,1
+555,271_1,In which country is the company located?,U.S.A.|U.S.A,text,res_0.15,0.15,24.887632369995117,U.S.A.,0.7114876936559843,0.95,95,0,1.0,1,1
+555,271_1,In which country is the company located?,U.S.A.|U.S.A,text,res_0.10,0.1,8.141039848327637,United States of America,0.6072912102961927,0.95,95,0,0.0,0,0
+64564,10314_10,Which is the first country in the list of raw sugar producers?,CUBA|Cuba,text,clean,1.0,252.4007568359375,Cuba,0.9584366759292775,0.95,95,0,1.0,1,1
+64564,10314_10,Which is the first country in the list of raw sugar producers?,CUBA|Cuba,text,res_0.35,0.35,6.936239719390869,Cuba,0.9166420665388637,0.95,95,0,1.0,1,1
+64564,10314_10,Which is the first country in the list of raw sugar producers?,CUBA|Cuba,text,res_0.25,0.25,2.8582050800323486,Brazil,0.10094525998422209,0.95,95,0,0.0,0,0
+64564,10314_10,Which is the first country in the list of raw sugar producers?,CUBA|Cuba,text,res_0.15,0.15,1.5146276950836182,Brazil,0.1073554166419916,0.95,95,0,0.0,0,0
+64564,10314_10,Which is the first country in the list of raw sugar producers?,CUBA|Cuba,text,res_0.10,0.1,1.0925289392471313,Brazil,0.21750702298156163,0.95,95,0,0.0,0,0
+58671,5545_1,What is the title of the document?,ya job quote/invoice|YA Job Quote/Invoice,text,clean,1.0,10329.4453125,YA Job Quote/Invoice,0.9552038474856666,1.0,100,0,1.0,1,1
+58671,5545_1,What is the title of the document?,ya job quote/invoice|YA Job Quote/Invoice,text,res_0.35,0.35,2023.8927001953125,YA Job Quote/Invoice,0.9493806221656118,0.95,95,0,1.0,1,1
+58671,5545_1,What is the title of the document?,ya job quote/invoice|YA Job Quote/Invoice,text,res_0.25,0.25,906.985595703125,YA Job Quote/Invoice,0.9429291454214489,0.95,95,0,1.0,1,1
+58671,5545_1,What is the title of the document?,ya job quote/invoice|YA Job Quote/Invoice,text,res_0.15,0.15,168.8839874267578,A. J. Reynolds Tobacco Co.,0.7389272170688274,0.95,95,0,0.0,0,0
+58671,5545_1,What is the title of the document?,ya job quote/invoice|YA Job Quote/Invoice,text,res_0.10,0.1,37.29487609863281,14 Audit Queue Invoice,0.2966904486361933,0.95,95,0,0.5454545454545454,1,0
+56294,5092_16,What is the annual membership fee of the club?,$25,digits,clean,1.0,8537.1181640625,$25,0.9749777881054839,0.9,90,0,1.0,1,1
+56294,5092_16,What is the annual membership fee of the club?,$25,digits,res_0.35,0.35,701.0280151367188,$25,0.9737637915511704,0.9,90,0,1.0,1,1
+56294,5092_16,What is the annual membership fee of the club?,$25,digits,res_0.25,0.25,219.07557678222656,$25,0.9729470395470297,0.9,90,0,1.0,1,1
+56294,5092_16,What is the annual membership fee of the club?,$25,digits,res_0.15,0.15,29.662691116333008,$25,0.9131109682386942,0.9,90,0,1.0,1,1
+56294,5092_16,What is the annual membership fee of the club?,$25,digits,res_0.10,0.1,10.072561264038086,$10,0.38044372707602697,0.95,95,0,0.0,0,0
+50837,14742_4,What is excess mortality rate in men for heart disease?,43%,digits,clean,1.0,366.6945495605469,43%,0.982800569490018,0.95,95,0,1.0,1,1
+50837,14742_4,What is excess mortality rate in men for heart disease?,43%,digits,res_0.35,0.35,60.303382873535156,43%,0.9664297372841048,0.95,95,0,1.0,1,1
+50837,14742_4,What is excess mortality rate in men for heart disease?,43%,digits,res_0.25,0.25,25.78751564025879,43%,0.9406709868679793,0.95,95,0,1.0,1,1
+50837,14742_4,What is excess mortality rate in men for heart disease?,43%,digits,res_0.15,0.15,7.087557315826416,43%,0.9768621516012922,0.95,95,0,1.0,1,1
+50837,14742_4,What is excess mortality rate in men for heart disease?,43%,digits,res_0.10,0.1,2.8373806476593018,42%,0.6023124818435474,0.95,95,0,0.6666666666666667,1,0
+62771,8839_3,What are the instructions regarding 'shaking' it?,SHAKE WELL|Shake Well,text,clean,1.0,2126.223876953125,SHAKE WELL,0.7212049661816622,0.95,95,0,1.0,1,1
+62771,8839_3,What are the instructions regarding 'shaking' it?,SHAKE WELL|Shake Well,text,res_0.35,0.35,176.9554901123047,SHAKE WELL,0.7937277678544131,0.95,95,0,1.0,1,1
+62771,8839_3,What are the instructions regarding 'shaking' it?,SHAKE WELL|Shake Well,text,res_0.25,0.25,70.78528594970703,!!!!!!!!!!!!!!!!!!!!!!!!,,,!!!!!!,1,0.0,0,0
+62771,8839_3,What are the instructions regarding 'shaking' it?,SHAKE WELL|Shake Well,text,res_0.15,0.15,12.228580474853516,Shake well before use.,0.6613300848661222,0.85,85,0,0.0,0,0
+62771,8839_3,What are the instructions regarding 'shaking' it?,SHAKE WELL|Shake Well,text,res_0.10,0.1,3.22019100189209,Shake well before use,0.6728793356711606,0.95,95,0,0.0,0,0
+65335,10882_22,"what is the academic rank of 'Holloszy John O"", who is second in the list ?",PROFESSOR OF PREVENTIVE MEDICINE,text,clean,1.0,2805.267333984375,Professor of Preventive Medicine,0.7844370518848106,1.0,100,0,1.0,1,1
+65335,10882_22,"what is the academic rank of 'Holloszy John O"", who is second in the list ?",PROFESSOR OF PREVENTIVE MEDICINE,text,res_0.35,0.35,412.4329528808594,Professor of Preventive Medicine,0.7999454877114448,1.0,100,0,1.0,1,1
+65335,10882_22,"what is the academic rank of 'Holloszy John O"", who is second in the list ?",PROFESSOR OF PREVENTIVE MEDICINE,text,res_0.25,0.25,157.33670043945312,MD,0.3300574070372147,0.95,95,0,0.0,0,0
+65335,10882_22,"what is the academic rank of 'Holloszy John O"", who is second in the list ?",PROFESSOR OF PREVENTIVE MEDICINE,text,res_0.15,0.15,29.575611114501953,ASSOC PROF OF PREVENTIVE MED,0.5980486141453035,0.95,95,0,0.59375,1,0
+65335,10882_22,"what is the academic rank of 'Holloszy John O"", who is second in the list ?",PROFESSOR OF PREVENTIVE MEDICINE,text,res_0.10,0.1,8.587883949279785,Professor,0.509669950539771,0.95,95,0,0.0,0,0
+50869,14731_13,What is the name of the association ?,National Pest Control Association|national pest control association,text,clean,1.0,472.06219482421875,National Pest Control Association,0.9381473544810806,1.0,100,0,1.0,1,1
+50869,14731_13,What is the name of the association ?,National Pest Control Association|national pest control association,text,res_0.35,0.35,67.45502471923828,National Pest Control Association,0.9302133879952644,1.0,100,0,1.0,1,1
+50869,14731_13,What is the name of the association ?,National Pest Control Association|national pest control association,text,res_0.25,0.25,29.634809494018555,National Pest Control Association,0.9323284613742667,1.0,100,0,1.0,1,1
+50869,14731_13,What is the name of the association ?,National Pest Control Association|national pest control association,text,res_0.15,0.15,7.2400994300842285,National Pest Control Association,0.9469478174948531,1.0,100,0,1.0,1,1
+50869,14731_13,What is the name of the association ?,National Pest Control Association|national pest control association,text,res_0.10,0.1,2.8361291885375977,National Pest Control Association,0.9334332427660635,1.0,100,0,1.0,1,1
+59500,6255_23,"What was his first designation, when he joined Kelco?",Sales Representative and Technical Advisor for Canada|Sales Representative and Technical Advisor,text,clean,1.0,1155.8546142578125,Sales Representative and Technical Advisor for Canada,0.8545893853136521,0.95,95,0,1.0,1,1
+59500,6255_23,"What was his first designation, when he joined Kelco?",Sales Representative and Technical Advisor for Canada|Sales Representative and Technical Advisor,text,res_0.35,0.35,167.54640197753906,Sales Representative and Technical Advisor for Canada,0.8262571919507631,0.95,95,0,1.0,1,1
+59500,6255_23,"What was his first designation, when he joined Kelco?",Sales Representative and Technical Advisor for Canada|Sales Representative and Technical Advisor,text,res_0.25,0.25,66.82923889160156,Sales Representative,0.7499941111818704,0.95,95,0,0.0,0,0
+59500,6255_23,"What was his first designation, when he joined Kelco?",Sales Representative and Technical Advisor for Canada|Sales Representative and Technical Advisor,text,res_0.15,0.15,14.2556791305542,Sales Representative,0.8009417498097768,0.95,95,0,0.0,0,0
+59500,6255_23,"What was his first designation, when he joined Kelco?",Sales Representative and Technical Advisor for Canada|Sales Representative and Technical Advisor,text,res_0.10,0.1,6.210520267486572,Sales Representative and Technical Advisor to Canada,0.7529812160960884,0.95,95,0,0.9622641509433962,1,0
+51327,14284_1,What is written at the bottom of the ‘flowchart’?,proposed organization|PROPOSED ORGANIZATION,text,clean,1.0,912.031005859375,Preliminary Subject to Revision Proposed Organization,0.803439040384613,0.95,95,0,0.0,0,0
+51327,14284_1,What is written at the bottom of the ‘flowchart’?,proposed organization|PROPOSED ORGANIZATION,text,res_0.35,0.35,197.63917541503906,Preliminary Subject to Revision Proposed Organization,0.786147220602546,0.95,95,0,0.0,0,0
+51327,14284_1,What is written at the bottom of the ‘flowchart’?,proposed organization|PROPOSED ORGANIZATION,text,res_0.25,0.25,99.82621002197266,Preliminary Subject to Revision Proposed Organization,0.7896044584493309,0.95,95,0,0.0,0,0
+51327,14284_1,What is written at the bottom of the ‘flowchart’?,proposed organization|PROPOSED ORGANIZATION,text,res_0.15,0.15,29.918781280517578,Preliminary Subject to Revision Proposed Organization,0.8134606227673148,0.95,95,0,0.0,0,0
+51327,14284_1,What is written at the bottom of the ‘flowchart’?,proposed organization|PROPOSED ORGANIZATION,text,res_0.10,0.1,10.150156021118164,Preliminary Subject to Revision Proposed Organization,0.7718208097064754,0.95,95,0,0.0,0,0
+47564,13691_4,"What is the zip code for ILSI, Washington ?",20006,digits,clean,1.0,761.4021606445312,20006,0.9921085002242588,1.0,100,0,1.0,1,1
+47564,13691_4,"What is the zip code for ILSI, Washington ?",20006,digits,res_0.35,0.35,97.6486587524414,20006,0.9899510780453781,1.0,100,0,1.0,1,1
+47564,13691_4,"What is the zip code for ILSI, Washington ?",20006,digits,res_0.25,0.25,39.61730194091797,20006,0.9216405204309734,0.95,95,0,1.0,1,1
+47564,13691_4,"What is the zip code for ILSI, Washington ?",20006,digits,res_0.15,0.15,11.535116195678711,20598,0.6259310170321367,1.0,100,0,0.0,0,0
+47564,13691_4,"What is the zip code for ILSI, Washington ?",20006,digits,res_0.10,0.1,5.292905807495117,20528,0.55939487767619,0.9,90,0,0.0,0,0
+65361,10905_36,What is the number of studies in Neonate?,10,digits,clean,1.0,793.7903442382812,10,0.9994404480093353,0.95,95,0,1.0,1,1
+65361,10905_36,What is the number of studies in Neonate?,10,digits,res_0.35,0.35,87.7110595703125,10,0.9994359871242481,0.95,95,0,1.0,1,1
+65361,10905_36,What is the number of studies in Neonate?,10,digits,res_0.25,0.25,30.91678810119629,10,0.9994330696316421,0.95,95,0,1.0,1,1
+65361,10905_36,What is the number of studies in Neonate?,10,digits,res_0.15,0.15,6.5893120765686035,10,0.9760008421881612,0.95,95,0,1.0,1,1
+65361,10905_36,What is the number of studies in Neonate?,10,digits,res_0.10,0.1,2.587094306945801,18,0.47580476595149707,0.95,95,0,0.0,0,0
+6798,2365_2,Who is the President ?,Jack Heritage,text,clean,1.0,3925.23583984375,Jack Heritage,0.9562327588046108,1.0,100,0,1.0,1,1
+6798,2365_2,Who is the President ?,Jack Heritage,text,res_0.35,0.35,325.8807067871094,Jack Heritage,0.955684396327207,1.0,100,0,1.0,1,1
+6798,2365_2,Who is the President ?,Jack Heritage,text,res_0.25,0.25,99.35242462158203,Jack Heritage,0.9589226536489165,0.95,95,0,1.0,1,1
+6798,2365_2,Who is the President ?,Jack Heritage,text,res_0.15,0.15,15.499597549438477,Jack Heritage,0.4818294363083907,1.0,100,0,1.0,1,1
+6798,2365_2,Who is the President ?,Jack Heritage,text,res_0.10,0.1,4.71422004699707,Mr. Mark Strong,0.3216069980973441,0.95,95,0,0.0,0,0
+5667,1908_2,What is the Route Date mentioned in this form?,4/29/2005,digits,clean,1.0,3799.49365234375,4/29/2005,0.9986008205791098,1.0,100,0,1.0,1,1
+5667,1908_2,What is the Route Date mentioned in this form?,4/29/2005,digits,res_0.35,0.35,442.2048645019531,4/29/2005,0.9984345840502028,1.0,100,0,1.0,1,1
+5667,1908_2,What is the Route Date mentioned in this form?,4/29/2005,digits,res_0.25,0.25,165.3893585205078,4/28/2005,0.9744408163688042,1.0,100,0,0.8888888888888888,1,0
+5667,1908_2,What is the Route Date mentioned in this form?,4/29/2005,digits,res_0.15,0.15,23.204505920410156,02/06/2005,0.8379575149622271,0.9,90,0,0.6,1,0
+5667,1908_2,What is the Route Date mentioned in this form?,4/29/2005,digits,res_0.10,0.1,6.5211381912231445,04/01/09 - 03/15/09,0.6417563418070693,1.0,100,0,0.0,0,0
+64927,10746_1,Which heart association's logo is given?,American Heart Association,text,clean,1.0,596.7117919921875,American Heart Association,0.6874222414531297,1.0,100,0,1.0,1,1
+64927,10746_1,Which heart association's logo is given?,American Heart Association,text,res_0.35,0.35,97.27068328857422,American Heart Association,0.6828445456674961,0.95,95,0,1.0,1,1
+64927,10746_1,Which heart association's logo is given?,American Heart Association,text,res_0.25,0.25,45.75263977050781,American Heart Association,0.6777862015417591,0.95,95,0,1.0,1,1
+64927,10746_1,Which heart association's logo is given?,American Heart Association,text,res_0.15,0.15,13.325655937194824,American Heart Association,0.747504096916613,0.95,95,0,1.0,1,1
+64927,10746_1,Which heart association's logo is given?,American Heart Association,text,res_0.10,0.1,4.404974460601807,American Heart Association,0.8016738193042057,0.95,95,0,1.0,1,1
+56086,5164_7,What does the image of the syringe represent?,drug abusers|Drug abusers,text,clean,1.0,3825.54443359375,Drug Abusers,0.6946234720527,0.95,95,0,1.0,1,1
+56086,5164_7,What does the image of the syringe represent?,drug abusers|Drug abusers,text,res_0.35,0.35,295.6877746582031,Alcoholics,0.7794339318111152,0.95,95,0,0.0,0,0
+56086,5164_7,What does the image of the syringe represent?,drug abusers|Drug abusers,text,res_0.25,0.25,117.69217681884766,Drug Abusers,0.8006931535166021,0.95,95,0,1.0,1,1
+56086,5164_7,What does the image of the syringe represent?,drug abusers|Drug abusers,text,res_0.15,0.15,31.05401611328125,Drug Abusers,0.8633901350583258,0.95,95,0,1.0,1,1
+56086,5164_7,What does the image of the syringe represent?,drug abusers|Drug abusers,text,res_0.10,0.1,9.197014808654785,Alcoholics,0.7048980150503358,0.95,95,0,0.0,0,0
+6867,2314_1,What is the name of the company?,R.J.REYNOLDS TOBACCO CO.,text,clean,1.0,2827.320556640625,R. J. Reynolds Tobacco Co.,0.8441773464925076,1.0,100,0,0.9230769230769231,1,1
+6867,2314_1,What is the name of the company?,R.J.REYNOLDS TOBACCO CO.,text,res_0.35,0.35,285.6114501953125,R. J. Reynolds Tobacco Co.,0.8549238484769117,1.0,100,0,0.9230769230769231,1,1
+6867,2314_1,What is the name of the company?,R.J.REYNOLDS TOBACCO CO.,text,res_0.25,0.25,104.69318389892578,R. J. Reynolds Tobacco Co.,0.8479823251119167,1.0,100,0,0.9230769230769231,1,1
+6867,2314_1,What is the name of the company?,R.J.REYNOLDS TOBACCO CO.,text,res_0.15,0.15,16.52859878540039,R.J. Reynolds Tobacco Co.,0.6567092891705242,1.0,100,0,0.96,1,1
+6867,2314_1,What is the name of the company?,R.J.REYNOLDS TOBACCO CO.,text,res_0.10,0.1,3.730919599533081,A & J REMOVAL SERVICES (G),0.4540252642948132,0.95,95,0,0.0,0,0
+62502,8584_2,What is the amount budgeted for animal attendant?,"2,400.00",digits,clean,1.0,1511.9459228515625,"2,400.00",0.953264290391064,1.0,100,0,1.0,1,1
+62502,8584_2,What is the amount budgeted for animal attendant?,"2,400.00",digits,res_0.35,0.35,143.19241333007812,"2,400.00",0.9468793965389669,1.0,100,0,1.0,1,1
+62502,8584_2,What is the amount budgeted for animal attendant?,"2,400.00",digits,res_0.25,0.25,48.969791412353516,"2,400.00",0.944625701965665,1.0,100,0,1.0,1,1
+62502,8584_2,What is the amount budgeted for animal attendant?,"2,400.00",digits,res_0.15,0.15,10.78836441040039,"3,400.00",0.831690129465072,1.0,100,0,0.875,1,0
+62502,8584_2,What is the amount budgeted for animal attendant?,"2,400.00",digits,res_0.10,0.1,3.6104562282562256,"$2,000.00",0.5793883975928024,0.95,95,0,0.7777777777777778,1,0
+61245,7600_90,Who is the National foundation state representative of Northern West Virginia?,T. Sterling Evans,text,clean,1.0,225.43682861328125,T. Sterling Evans,0.9459998448642575,1.0,100,0,1.0,1,1
+61245,7600_90,Who is the National foundation state representative of Northern West Virginia?,T. Sterling Evans,text,res_0.35,0.35,32.068756103515625,T. Sterling Evans,0.9442406500633868,1.0,100,0,1.0,1,1
+61245,7600_90,Who is the National foundation state representative of Northern West Virginia?,T. Sterling Evans,text,res_0.25,0.25,14.480758666992188,T. Sterling Evans,0.9376859311468702,1.0,100,0,1.0,1,1
+61245,7600_90,Who is the National foundation state representative of Northern West Virginia?,T. Sterling Evans,text,res_0.15,0.15,4.562797546386719,T. Sterling Evans,0.8861739355417637,1.0,100,0,1.0,1,1
+61245,7600_90,Who is the National foundation state representative of Northern West Virginia?,T. Sterling Evans,text,res_0.10,0.1,1.906856656074524,T. Darby Ford,0.26251186656655356,0.95,95,0,0.0,0,0
+52530,2289_2,How many units are there in each display shipper case?,Twenty (20)|twenty|20|Twenty,text,clean,1.0,4774.93896484375,twenty (20) units,0.7508315248182087,1.0,100,0,0.6470588235294117,1,0
+52530,2289_2,How many units are there in each display shipper case?,Twenty (20)|twenty|20|Twenty,text,res_0.35,0.35,582.2000122070312,twenty (20) units,0.7335620949762609,0.95,95,0,0.6470588235294117,1,0
+52530,2289_2,How many units are there in each display shipper case?,Twenty (20)|twenty|20|Twenty,text,res_0.25,0.25,230.74107360839844,twenty (20) units,0.7280771348878151,0.95,95,0,0.6470588235294117,1,0
+52530,2289_2,How many units are there in each display shipper case?,Twenty (20)|twenty|20|Twenty,text,res_0.15,0.15,38.21583557128906,twenty (20) units,0.7093808931803606,0.95,95,0,0.6470588235294117,1,0
+52530,2289_2,How many units are there in each display shipper case?,Twenty (20)|twenty|20|Twenty,text,res_0.10,0.1,9.5560884475708,20,0.6367321671599904,0.95,95,0,1.0,1,1
+36908,10644_1,What is the Payee's Account Number ?,CG721T117PB,digits,clean,1.0,1033.457275390625,CG721T117PR,0.9451799223627149,1.0,100,0,0.9090909090909091,1,0
+36908,10644_1,What is the Payee's Account Number ?,CG721T117PB,digits,res_0.35,0.35,108.5378646850586,CG721T111PB,0.785593767594754,1.0,100,0,0.9090909090909091,1,0
+36908,10644_1,What is the Payee's Account Number ?,CG721T117PB,digits,res_0.25,0.25,41.474857330322266,CG721T117PR,0.8761130811876633,1.0,100,0,0.9090909090909091,1,0
+36908,10644_1,What is the Payee's Account Number ?,CG721T117PB,digits,res_0.15,0.15,9.64531421661377,06721313798,0.719857380632973,1.0,100,0,0.0,0,0
+36908,10644_1,What is the Payee's Account Number ?,CG721T117PB,digits,res_0.10,0.1,3.6714773178100586,000011111111,0.3538626227003396,1.0,100,0,0.0,0,0
+62409,8554_5,What is the tablet size of calcium carbonate-Lilly?,600 MG|600 mg,digits,clean,1.0,1171.5867919921875,600 mg,0.9759191387193676,0.95,95,0,1.0,1,1
+62409,8554_5,What is the tablet size of calcium carbonate-Lilly?,600 MG|600 mg,digits,res_0.35,0.35,97.26348114013672,600 mg,0.9692795945614622,0.95,95,0,1.0,1,1
+62409,8554_5,What is the tablet size of calcium carbonate-Lilly?,600 MG|600 mg,digits,res_0.25,0.25,30.016399383544922,600 mg,0.967521514131873,0.95,95,0,1.0,1,1
+62409,8554_5,What is the tablet size of calcium carbonate-Lilly?,600 MG|600 mg,digits,res_0.15,0.15,6.737602233886719,600 mg,0.9391081076285652,0.95,95,0,1.0,1,1
+62409,8554_5,What is the tablet size of calcium carbonate-Lilly?,600 MG|600 mg,digits,res_0.10,0.1,2.902839422225952,1250 mg,0.41090501367723076,0.9,90,0,0.5714285714285714,1,0
+56606,5223_33,What is the name of the merchandiser in Los Angeles?,ralph's|Ralph's,text,clean,1.0,1883.8988037109375,Ralph's,0.9083347104273809,0.95,95,0,1.0,1,1
+56606,5223_33,What is the name of the merchandiser in Los Angeles?,ralph's|Ralph's,text,res_0.35,0.35,245.96182250976562,Ralph's,0.9128157920018815,0.95,95,0,1.0,1,1
+56606,5223_33,What is the name of the merchandiser in Los Angeles?,ralph's|Ralph's,text,res_0.25,0.25,91.69409942626953,Ralph's,0.9163974473683822,0.95,95,0,1.0,1,1
+56606,5223_33,What is the name of the merchandiser in Los Angeles?,ralph's|Ralph's,text,res_0.15,0.15,15.232962608337402,Ralph's,0.6785223891677432,0.95,95,0,1.0,1,1
+56606,5223_33,What is the name of the merchandiser in Los Angeles?,ralph's|Ralph's,text,res_0.10,0.1,4.2767229080200195,Lillie Persson and Co. Flatters,0.26843645126752547,0.95,95,0,0.0,0,0
+51356,14329_1,Which council’s agenda is given?,governor's pesticide council,text,clean,1.0,443.5985412597656,GOVERNOR'S PESTICIDE COUNCIL,0.9694612820119938,1.0,100,0,1.0,1,1
+51356,14329_1,Which council’s agenda is given?,governor's pesticide council,text,res_0.35,0.35,66.50646209716797,GOVERNOR'S PESTICIDE COUNCIL,0.964347625695798,0.95,95,0,1.0,1,1
+51356,14329_1,Which council’s agenda is given?,governor's pesticide council,text,res_0.25,0.25,28.266559600830078,GOVERNOR'S PESTICIDE COUNCIL,0.9588903876732658,0.95,95,0,1.0,1,1
+51356,14329_1,Which council’s agenda is given?,governor's pesticide council,text,res_0.15,0.15,6.617223262786865,GOVERNOR'S PESTICIDE COUNCIL,0.9316040914084521,0.95,95,0,1.0,1,1
+51356,14329_1,Which council’s agenda is given?,governor's pesticide council,text,res_0.10,0.1,2.8493142127990723,governor's pesticide council,0.6351551174975893,0.95,95,0,1.0,1,1
+2209,1335_4,What is the arrival time of the washington flight?,19.18,digits,clean,1.0,510.3398742675781,18.45,0.7625372059240142,1.0,100,0,0.0,0,0
+2209,1335_4,What is the arrival time of the washington flight?,19.18,digits,res_0.35,0.35,54.72941970825195,19.18,0.8652653042685272,1.0,100,0,1.0,1,1
+2209,1335_4,What is the arrival time of the washington flight?,19.18,digits,res_0.25,0.25,19.788421630859375,19.18,0.8717666490783755,1.0,100,0,1.0,1,1
+2209,1335_4,What is the arrival time of the washington flight?,19.18,digits,res_0.15,0.15,3.697080612182617,15.10,0.5546622516695603,1.0,100,0,0.6,1,0
+2209,1335_4,What is the arrival time of the washington flight?,19.18,digits,res_0.10,0.1,1.6267277002334595,12:45,0.5740469077092888,0.9,90,0,0.0,0,0
+64760,10512_5,What is the morbidity ratio for those having none of the abnormalities?,68,digits,clean,1.0,686.6790771484375,68,0.5685046430065197,0.95,95,0,1.0,1,1
+64760,10512_5,What is the morbidity ratio for those having none of the abnormalities?,68,digits,res_0.35,0.35,288.4241943359375,!!!!!!!!!!!!!!!!!!!!!!!!,,,!!!!!!,1,0.0,0,0
+64760,10512_5,What is the morbidity ratio for those having none of the abnormalities?,68,digits,res_0.25,0.25,154.775390625,!!!!!!!!!!!!!!!!!!!!!!!!,,,!!!!!!,1,0.0,0,0
+64760,10512_5,What is the morbidity ratio for those having none of the abnormalities?,68,digits,res_0.15,0.15,46.65851974487305,0.87,0.28757196607855484,0.95,95,0,0.0,0,0
+64760,10512_5,What is the morbidity ratio for those having none of the abnormalities?,68,digits,res_0.10,0.1,17.8088436126709,0.97,0.28497393213676253,0.85,85,0,0.0,0,0
+46442,12707_201,What is the form given?,"Biomet, Inc. Royalty Payment Form|Biomet, inc. royalty payment form|Royalty Payment Form",text,clean,1.0,42082.48046875,"BIOMET, INC. ROYALTY PAYMENT FORM",0.9486300742988655,1.0,100,0,1.0,1,1
+46442,12707_201,What is the form given?,"Biomet, Inc. Royalty Payment Form|Biomet, inc. royalty payment form|Royalty Payment Form",text,res_0.35,0.35,329.58990478515625,"BIOMET, INC. ROYALTY PAYMENT FORM",0.9410715311778275,1.0,100,0,1.0,1,1
+46442,12707_201,What is the form given?,"Biomet, Inc. Royalty Payment Form|Biomet, inc. royalty payment form|Royalty Payment Form",text,res_0.25,0.25,80.63699340820312,"BIOMET, INC. ROYALTY PAYMENT FORM",0.9487679577245417,1.0,100,0,1.0,1,1
+46442,12707_201,What is the form given?,"Biomet, Inc. Royalty Payment Form|Biomet, inc. royalty payment form|Royalty Payment Form",text,res_0.15,0.15,15.497529983520508,"BIOMET, INC. ROYALTY PAYMENT FORM",0.942097154163004,1.0,100,0,1.0,1,1
+46442,12707_201,What is the form given?,"Biomet, Inc. Royalty Payment Form|Biomet, inc. royalty payment form|Royalty Payment Form",text,res_0.10,0.1,6.269463539123535,"BIOMET, INC. ROYALTY PAYMENT FORM",0.8775473609221046,1.0,100,0,1.0,1,1
+50761,359_1,Has the registrant submitted electronically and posted on its website every Interactive data File required?,YES|Yes,text,clean,1.0,9510.1015625,No,0.5836617083005581,0.95,95,0,0.0,0,0
+50761,359_1,Has the registrant submitted electronically and posted on its website every Interactive data File required?,YES|Yes,text,res_0.35,0.35,803.3567504882812,No,0.7881950642156165,0.95,95,0,0.0,0,0
+50761,359_1,Has the registrant submitted electronically and posted on its website every Interactive data File required?,YES|Yes,text,res_0.25,0.25,242.96522521972656,No,0.7344483160104894,0.95,95,0,0.0,0,0
+50761,359_1,Has the registrant submitted electronically and posted on its website every Interactive data File required?,YES|Yes,text,res_0.15,0.15,34.814292907714844,No,0.5702269451069563,0.95,95,0,0.0,0,0
+50761,359_1,Has the registrant submitted electronically and posted on its website every Interactive data File required?,YES|Yes,text,res_0.10,0.1,11.248841285705566,Yes,0.5968077467425555,1.0,100,0,1.0,1,1
+55082,4224_12,Who have been trying to take advantage of the smokers for years?,anti-smokers|Anti-smokers,text,clean,1.0,5569.5224609375,anti-smokers,0.9224595249908621,0.95,95,0,1.0,1,1
+55082,4224_12,Who have been trying to take advantage of the smokers for years?,anti-smokers|Anti-smokers,text,res_0.35,0.35,1074.9464111328125,anti-smokers,0.9174103724970928,0.95,95,0,1.0,1,1
+55082,4224_12,Who have been trying to take advantage of the smokers for years?,anti-smokers|Anti-smokers,text,res_0.25,0.25,486.28875732421875,anti-smokers,0.9136271979766898,0.95,95,0,1.0,1,1
+55082,4224_12,Who have been trying to take advantage of the smokers for years?,anti-smokers|Anti-smokers,text,res_0.15,0.15,114.48373413085938,anti-smokers,0.9041735683360967,0.95,95,0,1.0,1,1
+55082,4224_12,Who have been trying to take advantage of the smokers for years?,anti-smokers|Anti-smokers,text,res_0.10,0.1,41.93950653076172,anti-smokers,0.8100513113347954,0.95,95,0,1.0,1,1
+52305,2432_1,"Who is the manager, public relations of R. J. Reynolds tobacco co.?",Ms. Kay Carter,text,clean,1.0,3635.85205078125,Ms. Kay Carter,0.8920454762853856,1.0,100,0,1.0,1,1
+52305,2432_1,"Who is the manager, public relations of R. J. Reynolds tobacco co.?",Ms. Kay Carter,text,res_0.35,0.35,423.2690124511719,Ms. Kay Carter,0.8911837569599842,0.95,95,0,1.0,1,1
+52305,2432_1,"Who is the manager, public relations of R. J. Reynolds tobacco co.?",Ms. Kay Carter,text,res_0.25,0.25,157.8068389892578,Ms. Kay Carter,0.8909337059281992,0.95,95,0,1.0,1,1
+52305,2432_1,"Who is the manager, public relations of R. J. Reynolds tobacco co.?",Ms. Kay Carter,text,res_0.15,0.15,24.057645797729492,Ms. Kay Carter,0.8737860403419526,0.95,95,0,1.0,1,1
+52305,2432_1,"Who is the manager, public relations of R. J. Reynolds tobacco co.?",Ms. Kay Carter,text,res_0.10,0.1,6.245975494384766,Ray Carter,0.5268431322985935,0.95,95,0,0.6428571428571428,1,0
+54376,3626_3,Who is the supplier?,PERKIN ELMER CORP|Perkin Elmer Corp,text,clean,1.0,8080.4306640625,SR J REYNOLDS TOBACCO CO,0.9028270611053075,1.0,100,0,0.0,0,0
+54376,3626_3,Who is the supplier?,PERKIN ELMER CORP|Perkin Elmer Corp,text,res_0.35,0.35,818.0411376953125,SR J REYNOLDS TOBACCO CO,0.8842738173633901,1.0,100,0,0.0,0,0
+54376,3626_3,Who is the supplier?,PERKIN ELMER CORP|Perkin Elmer Corp,text,res_0.25,0.25,247.2736358642578,PERKIN ELMER CORP,0.8124341348848082,0.95,95,0,1.0,1,1
+54376,3626_3,Who is the supplier?,PERKIN ELMER CORP|Perkin Elmer Corp,text,res_0.15,0.15,38.14154052734375,P. O. Box 2500,0.5475286701355714,0.95,95,0,0.0,0,0
+54376,3626_3,Who is the supplier?,PERKIN ELMER CORP|Perkin Elmer Corp,text,res_0.10,0.1,10.652093887329102,R. J. REYNOLDS TOBACCO COMPANY,0.843982207882668,0.95,95,0,0.0,0,0
+59816,6738_1,Who is the letter addressed to ?,Dr. Harold H. Sandstead,text,clean,1.0,238.05723571777344,Dr. Harold H. Sandstead,0.9170392102480961,1.0,100,0,1.0,1,1
+59816,6738_1,Who is the letter addressed to ?,Dr. Harold H. Sandstead,text,res_0.35,0.35,43.628501892089844,Dr. Harold H. Sandstaad,0.8976070204997826,1.0,100,0,0.9565217391304348,1,0
+59816,6738_1,Who is the letter addressed to ?,Dr. Harold H. Sandstead,text,res_0.25,0.25,22.672155380249023,Dr. Harold N. Sandstaad,0.851349075648353,0.95,95,0,0.9130434782608696,1,0
+59816,6738_1,Who is the letter addressed to ?,Dr. Harold H. Sandstead,text,res_0.15,0.15,6.69265604019165,Dr. Harold H. Sandland,0.6193076351455752,0.95,95,0,0.8260869565217391,1,0
+59816,6738_1,Who is the letter addressed to ?,Dr. Harold H. Sandstead,text,res_0.10,0.1,3.0587852001190186,Mr. David A. Ruckelshaus,0.3617872771825994,1.0,100,0,0.0,0,0
+57903,4898_1,What is the description for Action#1?,Make ACOG poster and ship it to A. Conti|Make ACOG Poster and ship it to A. Conti,text,clean,1.0,3202.66845703125,Make ACOG poster and ship it to A. Conti,0.9694280749103675,0.95,95,0,1.0,1,1
+57903,4898_1,What is the description for Action#1?,Make ACOG poster and ship it to A. Conti|Make ACOG Poster and ship it to A. Conti,text,res_0.35,0.35,255.88766479492188,Make ACOG poster and ship it to A. Conti,0.9697264430356878,0.95,95,0,1.0,1,1
+57903,4898_1,What is the description for Action#1?,Make ACOG poster and ship it to A. Conti|Make ACOG Poster and ship it to A. Conti,text,res_0.25,0.25,75.02861022949219,Make ACOG poster and ship it to A. Conti,0.9706439453690092,0.95,95,0,1.0,1,1
+57903,4898_1,What is the description for Action#1?,Make ACOG poster and ship it to A. Conti|Make ACOG Poster and ship it to A. Conti,text,res_0.15,0.15,9.54228401184082,Make ACOG poster and ship it to A. Centi,0.8179849564377976,1.0,100,0,0.975,1,0
+57903,4898_1,What is the description for Action#1?,Make ACOG poster and ship it to A. Conti|Make ACOG Poster and ship it to A. Conti,text,res_0.10,0.1,3.3331549167633057,Make all OCR protocol and steps 1 to 8.1 valid,0.3670304235027582,0.95,95,0,0.0,0,0
+45578,13182_1,Which is the city from where the letter is send?,"NEW YORK|New York|New York, N. Y.",text,clean,1.0,182.4036865234375,New York,0.7840549970594163,0.95,95,0,1.0,1,1
+45578,13182_1,Which is the city from where the letter is send?,"NEW YORK|New York|New York, N. Y.",text,res_0.35,0.35,3.346113443374634,New York,0.830795691591564,0.95,95,0,1.0,1,1
+45578,13182_1,Which is the city from where the letter is send?,"NEW YORK|New York|New York, N. Y.",text,res_0.25,0.25,1.5024315118789673,New York,0.8118602296497853,0.95,95,0,1.0,1,1
+45578,13182_1,Which is the city from where the letter is send?,"NEW YORK|New York|New York, N. Y.",text,res_0.15,0.15,0.801093339920044,New York,0.18869769610761594,0.95,95,0,1.0,1,1
+45578,13182_1,Which is the city from where the letter is send?,"NEW YORK|New York|New York, N. Y.",text,res_0.10,0.1,0.5748653411865234,LONDON,0.25133153607626707,0.95,95,0,0.0,0,0
+49595,14386_1,In which year did he do his Ph. D. from the University of Oklahoma ?,1952,digits,clean,1.0,522.0357055664062,1952,0.9996843594045842,1.0,100,0,1.0,1,1
+49595,14386_1,In which year did he do his Ph. D. from the University of Oklahoma ?,1952,digits,res_0.35,0.35,80.81229400634766,1952,0.9996807818353519,1.0,100,0,1.0,1,1
+49595,14386_1,In which year did he do his Ph. D. from the University of Oklahoma ?,1952,digits,res_0.25,0.25,35.0473518371582,1952,0.9996804170808076,1.0,100,0,1.0,1,1
+49595,14386_1,In which year did he do his Ph. D. from the University of Oklahoma ?,1952,digits,res_0.15,0.15,7.6194987297058105,1952,0.9994205193526364,1.0,100,0,1.0,1,1
+49595,14386_1,In which year did he do his Ph. D. from the University of Oklahoma ?,1952,digits,res_0.10,0.1,2.9100098609924316,1952,0.9563014641835429,1.0,100,0,1.0,1,1
+5270,1787_1,What is the date mentioned in the top of the document ?,11-17-70,digits,clean,1.0,422.39715576171875,11-17-72,0.9395131404342781,0.95,95,0,0.875,1,0
+5270,1787_1,What is the date mentioned in the top of the document ?,11-17-70,digits,res_0.35,0.35,26.04214096069336,11-17-72,0.9122245287823425,0.95,95,0,0.875,1,0
+5270,1787_1,What is the date mentioned in the top of the document ?,11-17-70,digits,res_0.25,0.25,9.650278091430664,11-17-78,0.8525436343054185,0.95,95,0,0.875,1,0
+5270,1787_1,What is the date mentioned in the top of the document ?,11-17-70,digits,res_0.15,0.15,2.340196371078491,11-17-74,0.7727790867009516,0.95,95,0,0.875,1,0
+5270,1787_1,What is the date mentioned in the top of the document ?,11-17-70,digits,res_0.10,0.1,1.1989703178405762,2012,0.2925591063459122,0.95,95,0,0.0,0,0
+58802,5645_4,Who is required to fill in the 'brand name'?,Forsyth|completed by Forsyth,text,clean,1.0,7543.94873046875,Forsyth,0.668501525121325,1.0,100,0,1.0,1,1
+58802,5645_4,Who is required to fill in the 'brand name'?,Forsyth|completed by Forsyth,text,res_0.35,0.35,804.0490112304688,Forsyth,0.7512526628861839,1.0,100,0,1.0,1,1
+58802,5645_4,Who is required to fill in the 'brand name'?,Forsyth|completed by Forsyth,text,res_0.25,0.25,287.8157653808594,Forsyth,0.7736990631434224,1.0,100,0,1.0,1,1
+58802,5645_4,Who is required to fill in the 'brand name'?,Forsyth|completed by Forsyth,text,res_0.15,0.15,45.85924530029297,Foxytth,0.30814405944714973,1.0,100,0,0.5714285714285714,1,0
+58802,5645_4,Who is required to fill in the 'brand name'?,Forsyth|completed by Forsyth,text,res_0.10,0.1,12.604281425476074,Customer,0.4100444850788807,1.0,100,0,0.0,0,0
+37467,10794_5,What is the % FAIL in Pediatrics?,0.0,digits,clean,1.0,1007.48193359375,0.0,0.91885272659037,1.0,100,0,1.0,1,1
+37467,10794_5,What is the % FAIL in Pediatrics?,0.0,digits,res_0.35,0.35,172.23385620117188,0.0,0.8951130920367771,1.0,100,0,1.0,1,1
+37467,10794_5,What is the % FAIL in Pediatrics?,0.0,digits,res_0.25,0.25,73.18904113769531,0.0,0.9100591181863941,1.0,100,0,1.0,1,1
+37467,10794_5,What is the % FAIL in Pediatrics?,0.0,digits,res_0.15,0.15,14.84533405303955,0.0,0.8734884337742794,0.95,95,0,1.0,1,1
+37467,10794_5,What is the % FAIL in Pediatrics?,0.0,digits,res_0.10,0.1,4.969335556030273,12.5,0.3005389870607908,0.9,90,0,0.0,0,0
+36590,10553_19,what is the % not eating for Saltines ?,37|37%,digits,clean,1.0,2008.5328369140625,37,0.9911045812690323,1.0,100,0,1.0,1,1
+36590,10553_19,what is the % not eating for Saltines ?,37|37%,digits,res_0.35,0.35,194.38253784179688,37,0.9939166099830002,0.95,95,0,1.0,1,1
+36590,10553_19,what is the % not eating for Saltines ?,37|37%,digits,res_0.25,0.25,68.67576599121094,37,0.9847970018431071,0.95,95,0,1.0,1,1
+36590,10553_19,what is the % not eating for Saltines ?,37|37%,digits,res_0.15,0.15,12.62211799621582,0.2,0.7414665139010043,0.95,95,0,0.0,0,0
+36590,10553_19,what is the % not eating for Saltines ?,37|37%,digits,res_0.10,0.1,4.017486572265625,0.3,0.6010259835244987,0.95,95,0,0.0,0,0
+63294,9205_9,"In which year or period was the number of ""not deliverable"" mails the highest?",1966,digits,clean,1.0,1111.4267578125,1966,0.7614512649124788,0.85,85,0,1.0,1,1
+63294,9205_9,"In which year or period was the number of ""not deliverable"" mails the highest?",1966,digits,res_0.35,0.35,112.43147277832031,1965,0.7611117984568289,0.8,80,0,0.75,1,0
+63294,9205_9,"In which year or period was the number of ""not deliverable"" mails the highest?",1966,digits,res_0.25,0.25,40.66908264160156,!!!!!!!!!!!!!!!!!!!!!!!!,,,!!!!!!,1,0.0,0,0
+63294,9205_9,"In which year or period was the number of ""not deliverable"" mails the highest?",1966,digits,res_0.15,0.15,10.170801162719727,1975-1976,0.6756806898889153,0.8,80,0,0.0,0,0
+63294,9205_9,"In which year or period was the number of ""not deliverable"" mails the highest?",1966,digits,res_0.10,0.1,4.016170501708984,2015,0.5846280678908947,0.9,90,0,0.0,0,0
+60497,7179_2,How many categories of Individuals were requested to cover their own travel expenses to panel meetings?,6,digits,clean,1.0,2152.880859375,6,0.8280604045442921,0.95,95,0,1.0,1,1
+60497,7179_2,How many categories of Individuals were requested to cover their own travel expenses to panel meetings?,6,digits,res_0.35,0.35,212.98471069335938,6,0.8280110374306021,0.95,95,0,1.0,1,1
+60497,7179_2,How many categories of Individuals were requested to cover their own travel expenses to panel meetings?,6,digits,res_0.25,0.25,75.10540771484375,6,0.811688786105022,0.95,95,0,1.0,1,1
+60497,7179_2,How many categories of Individuals were requested to cover their own travel expenses to panel meetings?,6,digits,res_0.15,0.15,13.022820472717285,6,0.5405124577238002,0.95,95,0,1.0,1,1
+60497,7179_2,How many categories of Individuals were requested to cover their own travel expenses to panel meetings?,6,digits,res_0.10,0.1,4.563815593719482,6,0.2404276078227305,0.95,95,0,1.0,1,1
+62000,8179_4,To whom do all the three Committee's report?,Foundation Employees,text,clean,1.0,160.8736114501953,Foundation Pres.,0.7001555125801001,0.95,95,0,0.65,1,0
+62000,8179_4,To whom do all the three Committee's report?,Foundation Employees,text,res_0.35,0.35,23.740339279174805,Foundation Pres.,0.7029280484625243,0.95,95,0,0.65,1,0
+62000,8179_4,To whom do all the three Committee's report?,Foundation Employees,text,res_0.25,0.25,10.784307479858398,Foundation Pres.,0.6426901307883741,0.95,95,0,0.65,1,0
+62000,8179_4,To whom do all the three Committee's report?,Foundation Employees,text,res_0.15,0.15,4.013570785522461,Foundation Board,0.6464621597231682,0.95,95,0,0.6,1,0
+62000,8179_4,To whom do all the three Committee's report?,Foundation Employees,text,res_0.10,0.1,1.9636402130126953,President Medvedev,0.18017778945217242,0.95,95,0,0.0,0,0
+5586,1887_9,What is the name of the Grower ?,Daniel Johnson,text,clean,1.0,1908.44384765625,Daniel Johnson,0.9134899409074105,1.0,100,0,1.0,1,1
+5586,1887_9,What is the name of the Grower ?,Daniel Johnson,text,res_0.35,0.35,266.9498291015625,Daniel Johnson,0.9099682386624269,1.0,100,0,1.0,1,1
+5586,1887_9,What is the name of the Grower ?,Daniel Johnson,text,res_0.25,0.25,108.95771789550781,Daniel Johnson,0.907462330128806,1.0,100,0,1.0,1,1
+5586,1887_9,What is the name of the Grower ?,Daniel Johnson,text,res_0.15,0.15,18.480798721313477,Daniel Johnson,0.8282662857831258,1.0,100,0,1.0,1,1
+5586,1887_9,What is the name of the Grower ?,Daniel Johnson,text,res_0.10,0.1,4.285495758056641,DANIEL S HANNA,0.13743274081571388,0.95,95,0,0.5714285714285714,1,0
+64135,9679_2,What is the baggage tip given?,$1.25,digits,clean,1.0,2390.98974609375,$1.25,0.9446512670613296,1.0,100,0,1.0,1,1
+64135,9679_2,What is the baggage tip given?,$1.25,digits,res_0.35,0.35,228.41244506835938,$1.25,0.910199172930984,0.9,90,0,1.0,1,1
+64135,9679_2,What is the baggage tip given?,$1.25,digits,res_0.25,0.25,80.02141571044922,$1.25,0.890755835188885,0.9,90,0,1.0,1,1
+64135,9679_2,What is the baggage tip given?,$1.25,digits,res_0.15,0.15,12.175430297851562,1.75,0.5544892550376931,0.9,90,0,0.6,1,0
+64135,9679_2,What is the baggage tip given?,$1.25,digits,res_0.10,0.1,3.330451011657715,10,0.1758698995979306,0.95,95,0,0.0,0,0
+50883,14722_4,What is the check amount?,$ 71.27|71.27,digits,clean,1.0,966.3130493164062,$71.27,0.8933942183302512,0.95,95,0,0.8571428571428572,1,1
+50883,14722_4,What is the check amount?,$ 71.27|71.27,digits,res_0.35,0.35,120.76428985595703,$71.27,0.901090585892608,0.95,95,0,0.8571428571428572,1,1
+50883,14722_4,What is the check amount?,$ 71.27|71.27,digits,res_0.25,0.25,50.73743438720703,$71.27,0.8900473521649662,0.95,95,0,0.8571428571428572,1,1
+50883,14722_4,What is the check amount?,$ 71.27|71.27,digits,res_0.15,0.15,13.150925636291504,$71.17,0.8051566758338414,0.95,95,0,0.7142857142857143,1,0
+50883,14722_4,What is the check amount?,$ 71.27|71.27,digits,res_0.10,0.1,5.591864109039307,$100.00,0.5452280774061233,1.0,100,0,0.0,0,0
+25724,7325_17,what is the schedule time of the given program ?,2:00 P.M.,text,clean,1.0,1605.399169921875,2:00 P.M.,0.9510265438769141,1.0,100,0,1.0,1,1
+25724,7325_17,what is the schedule time of the given program ?,2:00 P.M.,text,res_0.35,0.35,149.64529418945312,2:00 P.M.,0.9523444710779881,0.95,95,0,1.0,1,1
+25724,7325_17,what is the schedule time of the given program ?,2:00 P.M.,text,res_0.25,0.25,48.58441162109375,2:00 P.M.,0.9455714712984652,0.95,95,0,1.0,1,1
+25724,7325_17,what is the schedule time of the given program ?,2:00 P.M.,text,res_0.15,0.15,8.391648292541504,2:00 P.M.,0.9212608143035572,0.95,95,0,1.0,1,1
+25724,7325_17,what is the schedule time of the given program ?,2:00 P.M.,text,res_0.10,0.1,3.2183098793029785,7:00-9:00,0.651629272560228,1.0,100,0,0.0,0,0
+6991,2391_1,What is Project Name ?,Seattle Region Name Generation Card,text,clean,1.0,5350.029296875,Seattle Region Name Generation Campaign,0.9237950203009011,1.0,100,0,0.8461538461538461,1,0
+6991,2391_1,What is Project Name ?,Seattle Region Name Generation Card,text,res_0.35,0.35,566.0557861328125,Seattle Region Name Generation Card,0.9315507730429664,1.0,100,0,1.0,1,1
+6991,2391_1,What is Project Name ?,Seattle Region Name Generation Card,text,res_0.25,0.25,201.88307189941406,Seattle Region Name Generation Card,0.905501373728424,1.0,100,0,1.0,1,1
+6991,2391_1,What is Project Name ?,Seattle Region Name Generation Card,text,res_0.15,0.15,34.81761932373047,Seattle Region Name Generation List,0.6575462117943774,1.0,100,0,0.8857142857142857,1,0
+6991,2391_1,What is Project Name ?,Seattle Region Name Generation Card,text,res_0.10,0.1,9.100786209106445,2004,0.5154870498665499,0.95,95,0,0.0,0,0
+61236,7426_34,What is the diagram no.?,1A,digits,clean,1.0,546.26708984375,1A,0.6978174118151697,1.0,100,0,1.0,1,1
+61236,7426_34,What is the diagram no.?,1A,digits,res_0.35,0.35,59.56962585449219,1A,0.6950591058589781,1.0,100,0,1.0,1,1
+61236,7426_34,What is the diagram no.?,1A,digits,res_0.25,0.25,21.246074676513672,1A,0.6862835102948753,1.0,100,0,1.0,1,1
+61236,7426_34,What is the diagram no.?,1A,digits,res_0.15,0.15,5.31719446182251,1A,0.5887007944460588,0.95,95,0,1.0,1,1
+61236,7426_34,What is the diagram no.?,1A,digits,res_0.10,0.1,2.2062740325927734,12,0.3242689581149317,0.95,95,0,0.0,0,0
+57250,4746_36,What is the report on?,corporate governance|Corporate Governance|report on corporate governance|on corporate governance,text,clean,1.0,6031.7509765625,Corporate Governance,0.8524799424005234,0.95,95,0,1.0,1,1
+57250,4746_36,What is the report on?,corporate governance|Corporate Governance|report on corporate governance|on corporate governance,text,res_0.35,0.35,368.91009521484375,Corporate Governance,0.8661573851018667,0.95,95,0,1.0,1,1
+57250,4746_36,What is the report on?,corporate governance|Corporate Governance|report on corporate governance|on corporate governance,text,res_0.25,0.25,93.072998046875,Corporate Governance,0.8882645257200044,0.95,95,0,1.0,1,1
+57250,4746_36,What is the report on?,corporate governance|Corporate Governance|report on corporate governance|on corporate governance,text,res_0.15,0.15,12.930810928344727,Corporate Governance,0.8448537470152678,0.95,95,0,1.0,1,1
+57250,4746_36,What is the report on?,corporate governance|Corporate Governance|report on corporate governance|on corporate governance,text,res_0.10,0.1,5.704824924468994,Corporate Governance,0.8205114469151685,0.95,95,0,1.0,1,1
+49362,14314_1,When did the sea bird wreck occur ?,autumn 1969|Autumn 1969|1969,text,clean,1.0,133.90023803710938,AUTUMN 1969,0.9272798096035509,1.0,100,0,1.0,1,1
+49362,14314_1,When did the sea bird wreck occur ?,autumn 1969|Autumn 1969|1969,text,res_0.35,0.35,17.75374412536621,AUTUMN 1969,0.9415832292093834,1.0,100,0,1.0,1,1
+49362,14314_1,When did the sea bird wreck occur ?,autumn 1969|Autumn 1969|1969,text,res_0.25,0.25,8.447250366210938,AUTUMN 1969,0.9295651378079424,1.0,100,0,1.0,1,1
+49362,14314_1,When did the sea bird wreck occur ?,autumn 1969|Autumn 1969|1969,text,res_0.15,0.15,3.1223011016845703,AUTUMN 1969,0.9270832032648014,0.85,85,0,1.0,1,1
+49362,14314_1,When did the sea bird wreck occur ?,autumn 1969|Autumn 1969|1969,text,res_0.10,0.1,1.4918571710586548,AUTUMN 1963,0.8961627379823317,0.85,85,0,0.9090909090909091,1,0
+42298,12048_14,what is the sales in 2007?,"317,916",digits,clean,1.0,7479.43408203125,"317,916",0.99790012933902,1.0,100,0,1.0,1,1
+42298,12048_14,what is the sales in 2007?,"317,916",digits,res_0.35,0.35,704.6194458007812,"317,916",0.995503334006222,1.0,100,0,1.0,1,1
+42298,12048_14,what is the sales in 2007?,"317,916",digits,res_0.25,0.25,243.61514282226562,"317,916",0.9935401296325971,1.0,100,0,1.0,1,1
+42298,12048_14,what is the sales in 2007?,"317,916",digits,res_0.15,0.15,44.25827407836914,"317,936",0.6554704023980981,1.0,100,0,0.8571428571428572,1,0
+42298,12048_14,what is the sales in 2007?,"317,916",digits,res_0.10,0.1,8.786664009094238,"$1,598,000",0.3491281763334627,0.9,90,0,0.0,0,0
+49530,14332_13,What is the figure number?,1|figure 1,digits,clean,1.0,649.2859497070312,1,0.860662941972966,0.95,95,0,1.0,1,1
+49530,14332_13,What is the figure number?,1|figure 1,digits,res_0.35,0.35,102.50883483886719,1,0.8431328653661165,0.95,95,0,1.0,1,1
+49530,14332_13,What is the figure number?,1|figure 1,digits,res_0.25,0.25,46.57451248168945,1,0.8449278839456011,0.95,95,0,1.0,1,1
+49530,14332_13,What is the figure number?,1|figure 1,digits,res_0.15,0.15,12.24748420715332,1,0.8385418221486713,0.95,95,0,1.0,1,1
+49530,14332_13,What is the figure number?,1|figure 1,digits,res_0.10,0.1,4.4842610359191895,1,0.47971573822505365,0.95,95,0,1.0,1,1
+42166,12028_155,What is the name this graph?,Cutting Longevity Test,text,clean,1.0,1766.015380859375,Cutting Longevity Test,0.966731140960785,0.95,95,0,1.0,1,1
+42166,12028_155,What is the name this graph?,Cutting Longevity Test,text,res_0.35,0.35,246.39083862304688,Cutting Longevity Test,0.961078213738368,0.95,95,0,1.0,1,1
+42166,12028_155,What is the name this graph?,Cutting Longevity Test,text,res_0.25,0.25,95.06698608398438,Cutting Longevity Test,0.9627718900885193,0.95,95,0,1.0,1,1
+42166,12028_155,What is the name this graph?,Cutting Longevity Test,text,res_0.15,0.15,18.130956649780273,Cutting Longevity Test,0.9768372348795278,0.95,95,0,1.0,1,1
+42166,12028_155,What is the name this graph?,Cutting Longevity Test,text,res_0.10,0.1,4.365947246551514,Cutting/Longevity Test,0.48339932082432246,0.95,95,0,0.9545454545454546,1,1
+5216,1768_1,during 1967- 1963 what is the professional experience  he got in sugar factory ?,"Factory Manager, or technical director for a new sugar factory",text,clean,1.0,1914.3707275390625,"Factory Manager, or technical director for a new sugar factory",0.887887071858656,1.0,100,0,1.0,1,1
+5216,1768_1,during 1967- 1963 what is the professional experience  he got in sugar factory ?,"Factory Manager, or technical director for a new sugar factory",text,res_0.35,0.35,198.01577758789062,"Factory Manager, or technical director for a new sugar factory",0.8926146643987313,1.0,100,0,1.0,1,1
+5216,1768_1,during 1967- 1963 what is the professional experience  he got in sugar factory ?,"Factory Manager, or technical director for a new sugar factory",text,res_0.25,0.25,69.4072265625,"Factory Manager, or technical director for a new sugar factory",0.8777136720808064,1.0,100,0,1.0,1,1
+5216,1768_1,during 1967- 1963 what is the professional experience  he got in sugar factory ?,"Factory Manager, or technical director for a new sugar factory",text,res_0.15,0.15,9.409465789794922,Chief Chemist and Technical Control Coordinator,0.8420400314584905,1.0,100,0,0.0,0,0
+5216,1768_1,during 1967- 1963 what is the professional experience  he got in sugar factory ?,"Factory Manager, or technical director for a new sugar factory",text,res_0.10,0.1,2.5639472007751465,"Factory Manager, or technical director for a two sugar factories",0.6794214081273696,0.85,85,0,0.90625,1,0
+39040,11156_72,What is the entry in the first row that comes under the column heading 'Method of Evaluation'?,Chemical Analysis of  2 day Raw Food Composite|Chemical Analysis of 2 day Raw Food Composite,text,clean,1.0,757.9718017578125,Chemical Analysis of 2 day Raw Food Composite,0.9308335828923493,0.95,95,0,1.0,1,1
+39040,11156_72,What is the entry in the first row that comes under the column heading 'Method of Evaluation'?,Chemical Analysis of  2 day Raw Food Composite|Chemical Analysis of 2 day Raw Food Composite,text,res_0.35,0.35,121.29219818115234,Chemical Analysis of 2 day Raw Food Composite,0.9352461056697079,0.95,95,0,1.0,1,1
+39040,11156_72,What is the entry in the first row that comes under the column heading 'Method of Evaluation'?,Chemical Analysis of  2 day Raw Food Composite|Chemical Analysis of 2 day Raw Food Composite,text,res_0.25,0.25,50.6352424621582,Chemical Analysis of 2 Day Raw Food Composite,0.8811800689215162,0.95,95,0,1.0,1,1
+39040,11156_72,What is the entry in the first row that comes under the column heading 'Method of Evaluation'?,Chemical Analysis of  2 day Raw Food Composite|Chemical Analysis of 2 day Raw Food Composite,text,res_0.15,0.15,12.072758674621582,Chemical Analysis of 2 day Raw Food Composites,0.8926490128410415,0.95,95,0,0.9782608695652174,1,0
+39040,11156_72,What is the entry in the first row that comes under the column heading 'Method of Evaluation'?,Chemical Analysis of  2 day Raw Food Composite|Chemical Analysis of 2 day Raw Food Composite,text,res_0.10,0.1,4.605625629425049,Standard analysis of 1 day raw beef loins,0.5851805641486423,0.95,95,0,0.5555555555555556,1,0
+37489,10794_5,What is the total number of students tested in surgery?,40,digits,clean,1.0,1007.48193359375,40,0.9994766474097002,1.0,100,0,1.0,1,1
+37489,10794_5,What is the total number of students tested in surgery?,40,digits,res_0.35,0.35,172.23385620117188,40,0.9993999332394785,1.0,100,0,1.0,1,1
+37489,10794_5,What is the total number of students tested in surgery?,40,digits,res_0.25,0.25,73.18904113769531,40,0.999381052810341,1.0,100,0,1.0,1,1
+37489,10794_5,What is the total number of students tested in surgery?,40,digits,res_0.15,0.15,14.84533405303955,40,0.8264743817172796,0.95,95,0,1.0,1,1
+37489,10794_5,What is the total number of students tested in surgery?,40,digits,res_0.10,0.1,4.969335556030273,40,0.49254135553170236,0.95,95,0,1.0,1,1
+63702,9291_3,"How many patients are in group ""lab.data obtained initially, after 2 months and in some instances after 4 months"" under ""Placebo""??",4,digits,clean,1.0,335.9427185058594,4,0.9957543438274313,0.95,95,0,1.0,1,1
+63702,9291_3,"How many patients are in group ""lab.data obtained initially, after 2 months and in some instances after 4 months"" under ""Placebo""??",4,digits,res_0.35,0.35,36.636695861816406,4,0.993580805569257,0.95,95,0,1.0,1,1
+63702,9291_3,"How many patients are in group ""lab.data obtained initially, after 2 months and in some instances after 4 months"" under ""Placebo""??",4,digits,res_0.25,0.25,16.373929977416992,4,0.93721463736998,0.95,95,0,1.0,1,1
+63702,9291_3,"How many patients are in group ""lab.data obtained initially, after 2 months and in some instances after 4 months"" under ""Placebo""??",4,digits,res_0.15,0.15,5.377807140350342,!!!!!!!!!!!!!!!!!!!!!!!!,,,!!!!!!,1,0.0,0,0
+63702,9291_3,"How many patients are in group ""lab.data obtained initially, after 2 months and in some instances after 4 months"" under ""Placebo""??",4,digits,res_0.10,0.1,2.4976913928985596,1,0.5424647846899641,0.95,95,0,0.0,0,0
+47575,13691_4,Who will give the slide seminar at the meeting?,Dr. U. Mohr|Dr. U Mohr,text,clean,1.0,761.4021606445312,Dr. U. Mohr,0.9517098593021925,0.95,95,0,1.0,1,1
+47575,13691_4,Who will give the slide seminar at the meeting?,Dr. U. Mohr|Dr. U Mohr,text,res_0.35,0.35,97.6486587524414,Dr. U. Mohr,0.9487446062939615,0.95,95,0,1.0,1,1
+47575,13691_4,Who will give the slide seminar at the meeting?,Dr. U. Mohr|Dr. U Mohr,text,res_0.25,0.25,39.61730194091797,Dr. U. Mohr,0.953427990626459,0.95,95,0,1.0,1,1
+47575,13691_4,Who will give the slide seminar at the meeting?,Dr. U. Mohr|Dr. U Mohr,text,res_0.15,0.15,11.535116195678711,Dr. U. Mohr,0.9531357054421529,0.95,95,0,1.0,1,1
+47575,13691_4,Who will give the slide seminar at the meeting?,Dr. U. Mohr|Dr. U Mohr,text,res_0.10,0.1,5.292905807495117,Dr. E. Rehr,0.6477656547940908,0.95,95,0,0.7272727272727273,1,0
+6967,2389_1,When is the birthday of Mr. Charles A. Blixt?,"August 18, 1951",digits,clean,1.0,4776.67236328125,"August 18, 1951",0.9638744557730192,1.0,100,0,1.0,1,1
+6967,2389_1,When is the birthday of Mr. Charles A. Blixt?,"August 18, 1951",digits,res_0.35,0.35,481.33544921875,"August 18, 1951",0.9652809411283897,1.0,100,0,1.0,1,1
+6967,2389_1,When is the birthday of Mr. Charles A. Blixt?,"August 18, 1951",digits,res_0.25,0.25,161.53201293945312,"August 18, 1951",0.9692863199342324,1.0,100,0,1.0,1,1
+6967,2389_1,When is the birthday of Mr. Charles A. Blixt?,"August 18, 1951",digits,res_0.15,0.15,20.449405670166016,"August 18, 1951",0.9046916161675017,1.0,100,0,1.0,1,1
+6967,2389_1,When is the birthday of Mr. Charles A. Blixt?,"August 18, 1951",digits,res_0.10,0.1,5.116536617279053,"June 1, 1932",0.45025851493463614,1.0,100,0,0.0,0,0
+18982,5775_8,What is the name of the addressee?,leroy gerald|Leroy Gerald,text,clean,1.0,2997.109375,Leroy Gerald,0.9666640658856723,1.0,100,0,1.0,1,1
+18982,5775_8,What is the name of the addressee?,leroy gerald|Leroy Gerald,text,res_0.35,0.35,345.64556884765625,Leroy Gerald,0.9723956763347069,1.0,100,0,1.0,1,1
+18982,5775_8,What is the name of the addressee?,leroy gerald|Leroy Gerald,text,res_0.25,0.25,126.3816909790039,Leroy Gerald,0.9682892971259578,1.0,100,0,1.0,1,1
+18982,5775_8,What is the name of the addressee?,leroy gerald|Leroy Gerald,text,res_0.15,0.15,20.713335037231445,Leroy Gerald,0.9691859652409908,1.0,100,0,1.0,1,1
+18982,5775_8,What is the name of the addressee?,leroy gerald|Leroy Gerald,text,res_0.10,0.1,5.194235801696777,Larry Swartz,0.3085563333185391,1.0,100,0,0.0,0,0
+58754,5696_5,Which number is written on the top left side?,1985,digits,clean,1.0,6627.19677734375,1985,0.99951530178185,1.0,100,0,1.0,1,1
+58754,5696_5,Which number is written on the top left side?,1985,digits,res_0.35,0.35,1058.437744140625,1985,0.9986179426337106,1.0,100,0,1.0,1,1
+58754,5696_5,Which number is written on the top left side?,1985,digits,res_0.25,0.25,405.89837646484375,1985,0.9986712369461714,1.0,100,0,1.0,1,1
+58754,5696_5,Which number is written on the top left side?,1985,digits,res_0.15,0.15,73.43598175048828,1985,0.9985715070151167,1.0,100,0,1.0,1,1
+58754,5696_5,Which number is written on the top left side?,1985,digits,res_0.10,0.1,17.130077362060547,1985,0.9985768783956085,1.0,100,0,1.0,1,1
+62110,8230_4,What is the conference headquarters room no.?,509,digits,clean,1.0,191.65957641601562,509,0.8749828748532982,1.0,100,0,1.0,1,1
+62110,8230_4,What is the conference headquarters room no.?,509,digits,res_0.35,0.35,17.13057518005371,509,0.873156413076534,1.0,100,0,1.0,1,1
+62110,8230_4,What is the conference headquarters room no.?,509,digits,res_0.25,0.25,6.675191402435303,509,0.8104443385628328,1.0,100,0,1.0,1,1
+62110,8230_4,What is the conference headquarters room no.?,509,digits,res_0.15,0.15,1.955146074295044,508,0.7643154530973298,0.9,90,0,0.6666666666666667,1,0
+62110,8230_4,What is the conference headquarters room no.?,509,digits,res_0.10,0.1,1.2070858478546143,Room 908,0.4626207095892653,1.0,100,0,0.0,0,0
+57387,4752_21,What is the % value of indigenous raw material in the current year?,20.77%|20.77|(20.77%),digits,clean,1.0,3905.761474609375,20.77%,0.9662448419944409,0.95,95,0,1.0,1,1
+57387,4752_21,What is the % value of indigenous raw material in the current year?,20.77%|20.77|(20.77%),digits,res_0.35,0.35,458.3466491699219,20.77%,0.9728479207866143,0.95,95,0,1.0,1,1
+57387,4752_21,What is the % value of indigenous raw material in the current year?,20.77%|20.77|(20.77%),digits,res_0.25,0.25,164.98504638671875,20.77%,0.9636095355331508,0.95,95,0,1.0,1,1
+57387,4752_21,What is the % value of indigenous raw material in the current year?,20.77%|20.77|(20.77%),digits,res_0.15,0.15,20.45967674255371,20.77%,0.8295833235591585,0.95,95,0,1.0,1,1
+57387,4752_21,What is the % value of indigenous raw material in the current year?,20.77%|20.77|(20.77%),digits,res_0.10,0.1,4.76542854309082,25.0%,0.5060843661646399,0.9,90,0,0.0,0,0
+18557,5676_2,What is the invoice no?,g-1704|G-1704,digits,clean,1.0,3336.38818359375,G-1704,0.9684999956013948,1.0,100,0,1.0,1,1
+18557,5676_2,What is the invoice no?,g-1704|G-1704,digits,res_0.35,0.35,405.4443359375,6-1704,0.9186097409622678,1.0,100,0,0.8333333333333334,1,0
+18557,5676_2,What is the invoice no?,g-1704|G-1704,digits,res_0.25,0.25,153.6549835205078,6-1704,0.8982381642813065,1.0,100,0,0.8333333333333334,1,0
+18557,5676_2,What is the invoice no?,g-1704|G-1704,digits,res_0.15,0.15,30.141986846923828,4-1354,0.6341542845931146,1.0,100,0,0.0,0,0
+18557,5676_2,What is the invoice no?,g-1704|G-1704,digits,res_0.10,0.1,7.741616249084473,1-754,0.7005838118846973,1.0,100,0,0.0,0,0
+64154,9859_11,What is the table number?,4|Table 4,digits,clean,1.0,592.3270874023438,4,0.6529921328587408,1.0,100,0,1.0,1,1
+64154,9859_11,What is the table number?,4|Table 4,digits,res_0.35,0.35,61.96049499511719,4,0.5913081556344606,1.0,100,0,1.0,1,1
+64154,9859_11,What is the table number?,4|Table 4,digits,res_0.25,0.25,22.743194580078125,4,0.49474015374721325,0.95,95,0,1.0,1,1
+64154,9859_11,What is the table number?,4|Table 4,digits,res_0.15,0.15,5.047804355621338,4,0.6054768403571534,0.95,95,0,1.0,1,1
+64154,9859_11,What is the table number?,4|Table 4,digits,res_0.10,0.1,1.976993441581726,1,0.637617061684288,1.0,100,0,0.0,0,0
+64143,9851_9,Which Amino Acid shows decrease in pH?,Arginine-HCl|Arginine-Hcl,text,clean,1.0,233.2245330810547,Arginine-HCl,0.6529915718440068,0.95,95,0,1.0,1,1
+64143,9851_9,Which Amino Acid shows decrease in pH?,Arginine-HCl|Arginine-Hcl,text,res_0.35,0.35,49.1792106628418,Arginine,0.791109221617151,0.95,95,0,0.6666666666666667,1,0
+64143,9851_9,Which Amino Acid shows decrease in pH?,Arginine-HCl|Arginine-Hcl,text,res_0.25,0.25,24.005332946777344,Arginine,0.7740034697776791,0.95,95,0,0.6666666666666667,1,0
+64143,9851_9,Which Amino Acid shows decrease in pH?,Arginine-HCl|Arginine-Hcl,text,res_0.15,0.15,7.336883068084717,Arginine-Glutamate,0.5422360642692786,0.95,95,0,0.0,0,0
+64143,9851_9,Which Amino Acid shows decrease in pH?,Arginine-HCl|Arginine-Hcl,text,res_0.10,0.1,3.3330671787261963,Tyrosine,0.6603813724005386,0.95,95,0,0.0,0,0
+868,427_1,Who has signed the letter?,"Michael f. Jacobson, Ph.d.|Michael F. Jacobson, Ph.D.|Michael f. Jacobson",text,clean,1.0,1750.035400390625,"Michael F. Jacobson, Ph.D.",0.8575150287800317,1.0,100,0,1.0,1,1
+868,427_1,Who has signed the letter?,"Michael f. Jacobson, Ph.d.|Michael F. Jacobson, Ph.D.|Michael f. Jacobson",text,res_0.35,0.35,214.7487335205078,"Michael F. Jacobson, Ph.D.",0.7967220483527641,1.0,100,0,1.0,1,1
+868,427_1,Who has signed the letter?,"Michael f. Jacobson, Ph.d.|Michael F. Jacobson, Ph.D.|Michael f. Jacobson",text,res_0.25,0.25,77.8373031616211,"Michael F. Jacobson, Ph.D.",0.7187852663865679,1.0,100,0,1.0,1,1
+868,427_1,Who has signed the letter?,"Michael f. Jacobson, Ph.d.|Michael F. Jacobson, Ph.D.|Michael f. Jacobson",text,res_0.15,0.15,11.802605628967285,"Michael E. Jacobson, Ph.D.",0.7948660138194451,1.0,100,0,0.9615384615384616,1,0
+868,427_1,Who has signed the letter?,"Michael f. Jacobson, Ph.d.|Michael F. Jacobson, Ph.D.|Michael f. Jacobson",text,res_0.10,0.1,2.917314291000366,"Nobert J. Fjellman, Ph.D.",0.39091136700196605,1.0,100,0,0.0,0,0
+36831,10622_22,What is page number shown on the top?,20,digits,clean,1.0,796.90380859375,-20-,0.8779468700890628,1.0,100,0,0.0,0,1
+36831,10622_22,What is page number shown on the top?,20,digits,res_0.35,0.35,86.21256256103516,-20-,0.8895988521245886,1.0,100,0,0.0,0,1
+36831,10622_22,What is page number shown on the top?,20,digits,res_0.25,0.25,32.08692932128906,-20-,0.8626078030456449,0.95,95,0,0.0,0,1
+36831,10622_22,What is page number shown on the top?,20,digits,res_0.15,0.15,7.263306140899658,20,0.33870821342892454,0.95,95,0,1.0,1,1
+36831,10622_22,What is page number shown on the top?,20,digits,res_0.10,0.1,2.7197744846343994,1,0.4007033690232912,0.95,95,0,0.0,0,0
+3064,1209_3,What is the room number of Great Western Sugar Company ?,room 514|Room 514|514,digits,clean,1.0,506.8039855957031,514,0.8563393798003139,1.0,100,0,1.0,1,1
+3064,1209_3,What is the room number of Great Western Sugar Company ?,room 514|Room 514|514,digits,res_0.35,0.35,32.47884750366211,514,0.8154623173208481,0.9,90,0,1.0,1,1
+3064,1209_3,What is the room number of Great Western Sugar Company ?,room 514|Room 514|514,digits,res_0.25,0.25,13.355680465698242,514,0.8255223106534163,0.9,90,0,1.0,1,1
+3064,1209_3,What is the room number of Great Western Sugar Company ?,room 514|Room 514|514,digits,res_0.15,0.15,3.8090386390686035,Room 114,0.752944190235031,0.95,95,0,0.875,1,0
+3064,1209_3,What is the room number of Great Western Sugar Company ?,room 514|Room 514|514,digits,res_0.10,0.1,1.8796546459197998,102,0.2819770205025034,0.95,95,0,0.0,0,0
+63831,13057_43,What is the percentage of house wives who prfer grade labelling?,42.7%,digits,clean,1.0,2828.935791015625,42.7%,0.9422960517278622,0.95,95,0,1.0,1,1
+63831,13057_43,What is the percentage of house wives who prfer grade labelling?,42.7%,digits,res_0.35,0.35,31.368101119995117,42.7%,0.9460687555515982,0.95,95,0,1.0,1,1
+63831,13057_43,What is the percentage of house wives who prfer grade labelling?,42.7%,digits,res_0.25,0.25,8.354145050048828,42.7%,0.938406908585197,0.95,95,0,1.0,1,1
+63831,13057_43,What is the percentage of house wives who prfer grade labelling?,42.7%,digits,res_0.15,0.15,2.17073392868042,42.7%,0.9289400367427886,0.95,95,0,1.0,1,1
+63831,13057_43,What is the percentage of house wives who prfer grade labelling?,42.7%,digits,res_0.10,0.1,1.0509475469589233,42.71,0.8492726557953924,0.95,95,0,0.8,1,0
+5651,1902_1,what is the name of venue ?,Abbey|abbey,text,clean,1.0,5992.04150390625,Abbey,0.8140025304697565,1.0,100,0,1.0,1,1
+5651,1902_1,what is the name of venue ?,Abbey|abbey,text,res_0.35,0.35,610.5421752929688,Abbey,0.7754253569486498,1.0,100,0,1.0,1,1
+5651,1902_1,what is the name of venue ?,Abbey|abbey,text,res_0.25,0.25,204.9076385498047,Abbey,0.6749342480941799,0.95,95,0,1.0,1,1
+5651,1902_1,what is the name of venue ?,Abbey|abbey,text,res_0.15,0.15,26.061908721923828,"Abbey Bar, Inc.",0.7031380403012656,0.95,95,0,0.0,0,0
+5651,1902_1,what is the name of venue ?,Abbey|abbey,text,res_0.10,0.1,8.683027267456055,Venus,0.15451622101939522,0.95,95,0,0.0,0,0
+47517,13640_9,"What is the zip code for Vanderbilt University, Tennessee ?",37232,digits,clean,1.0,322.86370849609375,37232,0.9975702889951777,1.0,100,0,1.0,1,1
+47517,13640_9,"What is the zip code for Vanderbilt University, Tennessee ?",37232,digits,res_0.35,0.35,59.04460144042969,37232,0.9801837533866102,0.95,95,0,1.0,1,1
+47517,13640_9,"What is the zip code for Vanderbilt University, Tennessee ?",37232,digits,res_0.25,0.25,27.180267333984375,37232,0.9935419771864845,0.95,95,0,1.0,1,1
+47517,13640_9,"What is the zip code for Vanderbilt University, Tennessee ?",37232,digits,res_0.15,0.15,6.854630470275879,!!!!!!!!!!!!!!!!!!!!!!!!,,,!!!!!!,1,0.0,0,0
+47517,13640_9,"What is the zip code for Vanderbilt University, Tennessee ?",37232,digits,res_0.10,0.1,3.0144245624542236,37965,0.7525321921670965,1.0,100,0,0.0,0,0
+62514,8585_2,Who is the Voucher to?,"Robert E. Shank|Robert E. Shank M. D., Washington University School of Medicine, St. Louis, Missouri|Robert E. Shank M. D.",text,clean,1.0,1314.7216796875,"Robert E. Shank M.D., Washington University School of Medicine, St. Louis, Missouri.",0.9137170172322534,1.0,100,0,0.9761904761904762,1,1
+62514,8585_2,Who is the Voucher to?,"Robert E. Shank|Robert E. Shank M. D., Washington University School of Medicine, St. Louis, Missouri|Robert E. Shank M. D.",text,res_0.35,0.35,110.3612060546875,"Robert E. Shank M.D., Washington University School of Medicine, St. Louis, Missouri.",0.9305059616377674,1.0,100,0,0.9761904761904762,1,1
+62514,8585_2,Who is the Voucher to?,"Robert E. Shank|Robert E. Shank M. D., Washington University School of Medicine, St. Louis, Missouri|Robert E. Shank M. D.",text,res_0.25,0.25,40.10275650024414,"Robert E. Shank M.D., Washington University School of Medicine, St. Louis, Missouri.",0.9421919326132001,1.0,100,0,0.9761904761904762,1,1
+62514,8585_2,Who is the Voucher to?,"Robert E. Shank|Robert E. Shank M. D., Washington University School of Medicine, St. Louis, Missouri|Robert E. Shank M. D.",text,res_0.15,0.15,9.1596097946167,"Robert E. Shank M.D., Washington University School of Medicine, St. Louis, Missouri.",0.9223656674900049,1.0,100,0,0.9761904761904762,1,1
+62514,8585_2,Who is the Voucher to?,"Robert E. Shank|Robert E. Shank M. D., Washington University School of Medicine, St. Louis, Missouri|Robert E. Shank M. D.",text,res_0.10,0.1,3.32503080368042,Robert E. Ghazi K. S.,0.41303230258114465,0.95,95,0,0.7619047619047619,1,0
+54974,3977_2,What is the number of the last question on the page?,9.|9,digits,clean,1.0,5637.2158203125,9,0.9566672981752896,1.0,100,0,1.0,1,1
+54974,3977_2,What is the number of the last question on the page?,9.|9,digits,res_0.35,0.35,464.2970886230469,9,0.9588973971730851,1.0,100,0,1.0,1,1
+54974,3977_2,What is the number of the last question on the page?,9.|9,digits,res_0.25,0.25,141.244140625,9,0.951999353229684,0.75,75,0,1.0,1,1
+54974,3977_2,What is the number of the last question on the page?,9.|9,digits,res_0.15,0.15,16.734477996826172,9,0.8348333978972329,0.75,75,0,1.0,1,1
+54974,3977_2,What is the number of the last question on the page?,9.|9,digits,res_0.10,0.1,4.640192985534668,9,0.33374787629487673,0.85,85,0,1.0,1,1
+1960,892_2,What is the second table in this document about?,FILER'S EMPLOYMENT ASSETS & INCOME AND RETIREMENT ACCOUNTS|Filer's Employment Assets & Income and Retirement Accounts,text,clean,1.0,6625.9609375,Filer's Employment Assets & Income and Retirement Accounts,0.9699217413709745,0.95,95,0,1.0,1,1
+1960,892_2,What is the second table in this document about?,FILER'S EMPLOYMENT ASSETS & INCOME AND RETIREMENT ACCOUNTS|Filer's Employment Assets & Income and Retirement Accounts,text,res_0.35,0.35,913.730712890625,Filer's Employment Assets & Income and Retirement Accounts,0.9596077628097344,0.95,95,0,1.0,1,1
+1960,892_2,What is the second table in this document about?,FILER'S EMPLOYMENT ASSETS & INCOME AND RETIREMENT ACCOUNTS|Filer's Employment Assets & Income and Retirement Accounts,text,res_0.25,0.25,371.00372314453125,Filer's Employment Assets & Income and Retirement Accounts,0.9516215347311756,0.95,95,0,1.0,1,1
+1960,892_2,What is the second table in this document about?,FILER'S EMPLOYMENT ASSETS & INCOME AND RETIREMENT ACCOUNTS|Filer's Employment Assets & Income and Retirement Accounts,text,res_0.15,0.15,59.860164642333984,Filer's Employment Assets & Income and Retirement Accounts,0.9406379539195177,0.95,95,0,1.0,1,1
+1960,892_2,What is the second table in this document about?,FILER'S EMPLOYMENT ASSETS & INCOME AND RETIREMENT ACCOUNTS|Filer's Employment Assets & Income and Retirement Accounts,text,res_0.10,0.1,15.441661834716797,Filers Employment Assets & Income and Retirement Accounts,0.8189304853130729,0.95,95,0,0.9827586206896551,1,1
+4962,1970_6,What is the Venue Name?,Way Out Club,text,clean,1.0,8337.962890625,Way Out Club,0.8495826651659887,0.95,95,0,1.0,1,1
+4962,1970_6,What is the Venue Name?,Way Out Club,text,res_0.35,0.35,820.3865356445312,Way Out Club,0.8765090692553976,0.95,95,0,1.0,1,1
+4962,1970_6,What is the Venue Name?,Way Out Club,text,res_0.25,0.25,257.0106506347656,Way Out Club,0.8726937006485753,0.95,95,0,1.0,1,1
+4962,1970_6,What is the Venue Name?,Way Out Club,text,res_0.15,0.15,43.74669647216797,Way Out Club,0.928246445959672,0.95,95,0,1.0,1,1
+4962,1970_6,What is the Venue Name?,Way Out Club,text,res_0.10,0.1,13.184700012207031,Wine Out Club,0.3524105398564303,1.0,100,0,0.7692307692307692,1,0
+51605,853_1,What is the email Id given?,press@epa.gov|(press@epa.gov),text,clean,1.0,5858.6884765625,press@epa.gov,0.9493288071843566,0.95,95,0,1.0,1,1
+51605,853_1,What is the email Id given?,press@epa.gov|(press@epa.gov),text,res_0.35,0.35,543.3131713867188,press@epa.gov,0.9482620374873064,0.95,95,0,1.0,1,1
+51605,853_1,What is the email Id given?,press@epa.gov|(press@epa.gov),text,res_0.25,0.25,174.68408203125,press@epa.gov,0.8697487387191292,0.95,95,0,1.0,1,1
+51605,853_1,What is the email Id given?,press@epa.gov|(press@epa.gov),text,res_0.15,0.15,23.289459228515625,gmaass@epa.gov,0.5946479730526547,0.95,95,0,0.7142857142857143,1,0
+51605,853_1,What is the email Id given?,press@epa.gov|(press@epa.gov),text,res_0.10,0.1,6.183631896972656,sccs@epa.gov,0.1821802988954896,0.95,95,0,0.6923076923076923,1,0
+26657,7470_1,to which university Dr. Robert E. Shank belongs to ?,Washington university,text,clean,1.0,391.991455078125,Washington University,0.8491151430671674,1.0,100,0,1.0,1,1
+26657,7470_1,to which university Dr. Robert E. Shank belongs to ?,Washington university,text,res_0.35,0.35,45.95266342163086,Washington University,0.8624179408920207,1.0,100,0,1.0,1,1
+26657,7470_1,to which university Dr. Robert E. Shank belongs to ?,Washington university,text,res_0.25,0.25,18.13468360900879,Washington University,0.8761673838457168,1.0,100,0,1.0,1,1
+26657,7470_1,to which university Dr. Robert E. Shank belongs to ?,Washington university,text,res_0.15,0.15,5.05369234085083,Washington University,0.8333663407936058,0.95,95,0,1.0,1,1
+26657,7470_1,to which university Dr. Robert E. Shank belongs to ?,Washington university,text,res_0.10,0.1,2.1938657760620117,WASHINGTON MERCERAGE,0.17986963205724546,0.95,95,0,0.6190476190476191,1,0
+42037,11940_63,What is the inventories (Notes 1 and 2) for 2008??,"$5,052|5,052",digits,clean,1.0,16121.91796875,"5,052",0.9880236461708549,0.9,90,0,1.0,1,1
+42037,11940_63,What is the inventories (Notes 1 and 2) for 2008??,"$5,052|5,052",digits,res_0.35,0.35,479.08721923828125,"5,052",0.9915481381169758,0.9,90,0,1.0,1,1
+42037,11940_63,What is the inventories (Notes 1 and 2) for 2008??,"$5,052|5,052",digits,res_0.25,0.25,153.7834014892578,"5,052",0.9904800767787746,0.9,90,0,1.0,1,1
+42037,11940_63,What is the inventories (Notes 1 and 2) for 2008??,"$5,052|5,052",digits,res_0.15,0.15,32.954986572265625,"5,062",0.7757560409621066,0.9,90,0,0.8,1,0
+42037,11940_63,What is the inventories (Notes 1 and 2) for 2008??,"$5,052|5,052",digits,res_0.10,0.1,8.582152366638184,"$ 7,534",0.28383172530056106,0.9,90,0,0.0,0,0
+56951,14892_55,How much charges shown towards ‘Room 3’?,n 35.00|N 35.00|n  35.00,digits,clean,1.0,1371.1580810546875,35.00,0.9138054188836341,0.9,90,0,0.7142857142857143,1,0
+56951,14892_55,How much charges shown towards ‘Room 3’?,n 35.00|N 35.00|n  35.00,digits,res_0.35,0.35,48.829288482666016,35.00,0.9250772489932092,0.9,90,0,0.7142857142857143,1,0
+56951,14892_55,How much charges shown towards ‘Room 3’?,n 35.00|N 35.00|n  35.00,digits,res_0.25,0.25,14.424241065979004,35.00,0.9242145924769032,0.9,90,0,0.7142857142857143,1,0
+56951,14892_55,How much charges shown towards ‘Room 3’?,n 35.00|N 35.00|n  35.00,digits,res_0.15,0.15,4.206101894378662,35.00,0.838172704324091,0.9,90,0,0.7142857142857143,1,0
+56951,14892_55,How much charges shown towards ‘Room 3’?,n 35.00|N 35.00|n  35.00,digits,res_0.10,0.1,1.9566006660461426,25.00,0.7036574560961868,0.9,90,0,0.5714285714285714,1,0
+43244,12420_20,What is the name of a person given in the title?,MRS. HERLIHY-PAOLI|Mrs. Herlihy-Paoli,text,clean,1.0,4619.8564453125,Mrs. Herlihy-Paoli,0.9682987698837365,1.0,100,0,1.0,1,1
+43244,12420_20,What is the name of a person given in the title?,MRS. HERLIHY-PAOLI|Mrs. Herlihy-Paoli,text,res_0.35,0.35,733.542724609375,Mrs. Herlihy-Paoli,0.9626270292109294,1.0,100,0,1.0,1,1
+43244,12420_20,What is the name of a person given in the title?,MRS. HERLIHY-PAOLI|Mrs. Herlihy-Paoli,text,res_0.25,0.25,313.0019226074219,Mrs. Herlihy-Paoli,0.9611840451710997,0.95,95,0,1.0,1,1
+43244,12420_20,What is the name of a person given in the title?,MRS. HERLIHY-PAOLI|Mrs. Herlihy-Paoli,text,res_0.15,0.15,57.74492263793945,Mrs. Herlihy-Paoli,0.9553236115543771,0.95,95,0,1.0,1,1
+43244,12420_20,What is the name of a person given in the title?,MRS. HERLIHY-PAOLI|Mrs. Herlihy-Paoli,text,res_0.10,0.1,9.865011215209961,Mrs. Herlihy-Pauli,0.8465032035768536,0.95,95,0,0.9444444444444444,1,0
+59994,6944_2,What is the page number?,Page 2|2,text,clean,1.0,1599.006591796875,2,0.5499250148370565,1.0,100,0,1.0,1,1
+59994,6944_2,What is the page number?,Page 2|2,text,res_0.35,0.35,83.4847183227539,2,0.5338457424464027,1.0,100,0,1.0,1,1
+59994,6944_2,What is the page number?,Page 2|2,text,res_0.25,0.25,29.674041748046875,2,0.5202863305705832,1.0,100,0,1.0,1,1
+59994,6944_2,What is the page number?,Page 2|2,text,res_0.15,0.15,3.692255973815918,1,0.44770101940093887,1.0,100,0,0.0,0,0
+59994,6944_2,What is the page number?,Page 2|2,text,res_0.10,0.1,1.2917604446411133,1,0.6975115559803909,1.0,100,0,0.0,0,0
+320,274_4,which reference results are shown in this chart?,1R4F REFERENCE RESULTS|1R4F reference,text,clean,1.0,3324.35400390625,1R4F REFERENCE RESULTS,0.8389346559407149,0.95,95,0,1.0,1,1
+320,274_4,which reference results are shown in this chart?,1R4F REFERENCE RESULTS|1R4F reference,text,res_0.35,0.35,725.8131103515625,1R4F REFERENCE RESULTS,0.8452358280087617,0.95,95,0,1.0,1,1
+320,274_4,which reference results are shown in this chart?,1R4F REFERENCE RESULTS|1R4F reference,text,res_0.25,0.25,334.85467529296875,1R4F REFERENCE RESULTS AVERAGE 1R4F RESPONSES PER S9 LOT STRAIN TA1,0.9080288528338438,0.85,85,0,0.0,0,0
+320,274_4,which reference results are shown in this chart?,1R4F REFERENCE RESULTS|1R4F reference,text,res_0.15,0.15,69.06019592285156,1R4F REFERENCE RESULTS AVERAGE 1R4F RESPONSES PER S9 LOT STRAIN TA1,0.9051488361863821,0.85,85,0,0.0,0,0
+320,274_4,which reference results are shown in this chart?,1R4F REFERENCE RESULTS|1R4F reference,text,res_0.10,0.1,14.444376945495605,1R4F REFERENCE RESULTS AVERAGE 1R4F RESPONSES PER S9 LOT STRAIN TA1,0.9123702415112761,0.85,85,0,0.0,0,0
+64211,10014_1,What is the percent of variance for equipment rental income category?,18.2,digits,clean,1.0,1805.6868896484375,18.2,0.982301435996023,0.95,95,0,1.0,1,1
+64211,10014_1,What is the percent of variance for equipment rental income category?,18.2,digits,res_0.35,0.35,178.1111297607422,18.2,0.9846498708759216,0.95,95,0,1.0,1,1
+64211,10014_1,What is the percent of variance for equipment rental income category?,18.2,digits,res_0.25,0.25,64.39727783203125,18.2,0.9781458159258334,0.95,95,0,1.0,1,1
+64211,10014_1,What is the percent of variance for equipment rental income category?,18.2,digits,res_0.15,0.15,11.128244400024414,18.2,0.9801205428476459,0.95,95,0,1.0,1,1
+64211,10014_1,What is the percent of variance for equipment rental income category?,18.2,digits,res_0.10,0.1,4.0224199295043945,10.4%,0.33503746134925216,0.95,95,0,0.0,0,0
+5470,310_1,What is the name present in the letter drop ?,PHILIP MORRIS U.S.A.,text,clean,1.0,5997.2626953125,Dr. Ed Gee,0.8108128092303546,0.95,95,0,0.0,0,0
+5470,310_1,What is the name present in the letter drop ?,PHILIP MORRIS U.S.A.,text,res_0.35,0.35,656.734130859375,Dr. Ed Gee,0.814293085303303,0.95,95,0,0.0,0,0
+5470,310_1,What is the name present in the letter drop ?,PHILIP MORRIS U.S.A.,text,res_0.25,0.25,218.58375549316406,Dr. Ed Gee,0.7944902013044548,0.95,95,0,0.0,0,0
+5470,310_1,What is the name present in the letter drop ?,PHILIP MORRIS U.S.A.,text,res_0.15,0.15,24.891637802124023,Dr. Ed Gee,0.8153153503087511,0.95,95,0,0.0,0,0
+5470,310_1,What is the name present in the letter drop ?,PHILIP MORRIS U.S.A.,text,res_0.10,0.1,8.168919563293457,Page Colston,0.2893796960699964,0.95,95,0,0.0,0,0
+63586,9326_1,What is the name of the hospital?,BARNES HOSPITAL|Barnes Hospital,text,clean,1.0,2458.6787109375,Barnes Hospital,0.8621431802412367,1.0,100,0,1.0,1,1
+63586,9326_1,What is the name of the hospital?,BARNES HOSPITAL|Barnes Hospital,text,res_0.35,0.35,296.9091796875,Barnes Hospital,0.8464630723211563,1.0,100,0,1.0,1,1
+63586,9326_1,What is the name of the hospital?,BARNES HOSPITAL|Barnes Hospital,text,res_0.25,0.25,125.51583099365234,BARNHES HOSPITAL,0.872179604540307,0.95,95,0,0.9375,1,0
+63586,9326_1,What is the name of the hospital?,BARNES HOSPITAL|Barnes Hospital,text,res_0.15,0.15,25.83525848388672,BARNES HOSPITAL,0.859639850806452,0.95,95,0,1.0,1,1
+63586,9326_1,What is the name of the hospital?,BARNES HOSPITAL|Barnes Hospital,text,res_0.10,0.1,7.898649215698242,HOSPITAL OF THE UNIVERSITY OF WISCONSIN,0.30409018826707307,0.95,95,0,0.0,0,0
+25733,7325_17,who is the assembly planning committee representative mentioned in the given agenda ?,Robert Stewart,text,clean,1.0,1605.399169921875,"Robert Stewart - Seattle, Washington",0.8877056839598643,1.0,100,0,0.0,0,0
+25733,7325_17,who is the assembly planning committee representative mentioned in the given agenda ?,Robert Stewart,text,res_0.35,0.35,149.64529418945312,"Robert Stewart - Seattle, Washington",0.8839350720773709,0.95,95,0,0.0,0,0
+25733,7325_17,who is the assembly planning committee representative mentioned in the given agenda ?,Robert Stewart,text,res_0.25,0.25,48.58441162109375,Robert Stewart,0.9229219860144817,0.95,95,0,1.0,1,1
+25733,7325_17,who is the assembly planning committee representative mentioned in the given agenda ?,Robert Stewart,text,res_0.15,0.15,8.391648292541504,Robert Stewart,0.9327613209523118,0.95,95,0,1.0,1,1
+25733,7325_17,who is the assembly planning committee representative mentioned in the given agenda ?,Robert Stewart,text,res_0.10,0.1,3.2183098793029785,Robert Strong,0.05046282947004391,0.95,95,0,0.6428571428571428,1,0
+56422,14803_12,Is this travel authorization original or amendment?,ORIGINAL,text,clean,1.0,10205.529296875,ORIGINAL,0.5479137999166235,1.0,100,0,1.0,1,1
+56422,14803_12,Is this travel authorization original or amendment?,ORIGINAL,text,res_0.35,0.35,913.1700439453125,ORIGINAL,0.40234965927564786,1.0,100,0,1.0,1,1
+56422,14803_12,Is this travel authorization original or amendment?,ORIGINAL,text,res_0.25,0.25,294.0623779296875,ORIGINAL,0.36549310171208593,1.0,100,0,1.0,1,1
+56422,14803_12,Is this travel authorization original or amendment?,ORIGINAL,text,res_0.15,0.15,47.41399002075195,AMENDMENT,0.5300414831557512,1.0,100,0,0.0,0,0
+56422,14803_12,Is this travel authorization original or amendment?,ORIGINAL,text,res_0.10,0.1,12.391019821166992,Amendment,0.5361623535159955,0.95,95,0,0.0,0,0
+37229,10742_2,For when is the meeting mentioned in the document scheduled?,"april 4-5, 1970|April 4-5, 1970",digits,clean,1.0,874.0137329101562,"April 4-5, 1970",0.9397422187343614,1.0,100,0,1.0,1,1
+37229,10742_2,For when is the meeting mentioned in the document scheduled?,"april 4-5, 1970|April 4-5, 1970",digits,res_0.35,0.35,79.71184539794922,"April 4-5, 1970",0.9380566061732941,1.0,100,0,1.0,1,1
+37229,10742_2,For when is the meeting mentioned in the document scheduled?,"april 4-5, 1970|April 4-5, 1970",digits,res_0.25,0.25,28.465606689453125,"April 4-5, 1970",0.93867063795899,1.0,100,0,1.0,1,1
+37229,10742_2,For when is the meeting mentioned in the document scheduled?,"april 4-5, 1970|April 4-5, 1970",digits,res_0.15,0.15,6.473601341247559,!!!!!!!!!!!!!!!!!!!!!!!!,,,!!!!!!,1,0.0,0,0
+37229,10742_2,For when is the meeting mentioned in the document scheduled?,"april 4-5, 1970|April 4-5, 1970",digits,res_0.10,0.1,2.7112393379211426,"April 4-5, 1975",0.8563667763637305,1.0,100,0,0.9333333333333333,1,0
+63876,9654_8,How much is the total Daily intake of slices bacon?,2 OR MORE|2 or more|2 or more slices bacon,text,clean,1.0,802.3952026367188,2 or more,0.9715205851788262,1.0,100,0,1.0,1,1
+63876,9654_8,How much is the total Daily intake of slices bacon?,2 OR MORE|2 or more|2 or more slices bacon,text,res_0.35,0.35,70.96019744873047,2 or more,0.9533306240071261,1.0,100,0,1.0,1,1
+63876,9654_8,How much is the total Daily intake of slices bacon?,2 OR MORE|2 or more|2 or more slices bacon,text,res_0.25,0.25,26.0526123046875,2 or more,0.795659697681866,0.95,95,0,1.0,1,1
+63876,9654_8,How much is the total Daily intake of slices bacon?,2 OR MORE|2 or more|2 or more slices bacon,text,res_0.15,0.15,5.817572593688965,5 or more,0.6665877076569944,0.9,90,0,0.8888888888888888,1,0
+63876,9654_8,How much is the total Daily intake of slices bacon?,2 OR MORE|2 or more|2 or more slices bacon,text,res_0.10,0.1,2.3940787315368652,1 slice,0.5527058924768249,0.95,95,0,0.0,0,0
+59921,6812_4,Who should sign below?,Nominator,text,clean,1.0,423.92547607421875,Signature & Section of Nominator,0.8827430851550299,1.0,100,0,0.0,0,0
+59921,6812_4,Who should sign below?,Nominator,text,res_0.35,0.35,58.09510040283203,Signature & Section of Nominator,0.9015994936799414,1.0,100,0,0.0,0,0
+59921,6812_4,Who should sign below?,Nominator,text,res_0.25,0.25,24.350303649902344,Signature & Section of Nominator,0.9193783171772971,1.0,100,0,0.0,0,0
+59921,6812_4,Who should sign below?,Nominator,text,res_0.15,0.15,6.56730318069458,Signature & Section of Nominator,0.8182185293807996,1.0,100,0,0.0,0,0
+59921,6812_4,Who should sign below?,Nominator,text,res_0.10,0.1,2.769702672958374,SIGNATURE & RECIPIENT OR AUTHORIZED RECOMMENDATION FOR CONSIDERATION BY COUNCIL,0.6334919592683211,1.0,100,0,0.0,0,0
+1166,532_9,what is the mortality of group 1 ?,41/60,digits,clean,1.0,1290.9755859375,68.3,0.980013881087011,1.0,100,0,0.0,0,0
+1166,532_9,what is the mortality of group 1 ?,41/60,digits,res_0.35,0.35,149.94557189941406,68.3,0.9777233351951948,1.0,100,0,0.0,0,0
+1166,532_9,what is the mortality of group 1 ?,41/60,digits,res_0.25,0.25,55.158714294433594,68.3,0.9703170485955566,1.0,100,0,0.0,0,0
+1166,532_9,what is the mortality of group 1 ?,41/60,digits,res_0.15,0.15,5.834600448608398,41.00,0.7942947867362229,0.95,95,0,0.6,1,0
+1166,532_9,what is the mortality of group 1 ?,41/60,digits,res_0.10,0.1,2.081284761428833,68.1,0.4984209554973372,0.95,95,0,0.0,0,0
+59849,6743_3,What is the subject of the letter ?,international congress of nutrition|International Congress of Nutrition,text,clean,1.0,696.4600219726562,International Congress of Nutrition,0.9158120460253844,1.0,100,0,1.0,1,1
+59849,6743_3,What is the subject of the letter ?,international congress of nutrition|International Congress of Nutrition,text,res_0.35,0.35,67.60091400146484,International Congress of Nutrition,0.9201353421237979,1.0,100,0,1.0,1,1
+59849,6743_3,What is the subject of the letter ?,international congress of nutrition|International Congress of Nutrition,text,res_0.25,0.25,25.776185989379883,International Congress of Nutrition,0.9273756719726534,0.95,95,0,1.0,1,1
+59849,6743_3,What is the subject of the letter ?,international congress of nutrition|International Congress of Nutrition,text,res_0.15,0.15,6.069681644439697,International Congress of Nutrition,0.9089196078594426,0.95,95,0,1.0,1,1
+59849,6743_3,What is the subject of the letter ?,international congress of nutrition|International Congress of Nutrition,text,res_0.10,0.1,2.622075080871582,International Symposium of Nutrition,0.5934493499869392,0.95,95,0,0.75,1,0
+61374,7691_19,What is the quantity of baking powder in the recipe?,1 T.,digits,clean,1.0,1498.424560546875,1/3 c. salad oil,0.8088089045746856,0.95,95,0,0.0,0,0
+61374,7691_19,What is the quantity of baking powder in the recipe?,1 T.,digits,res_0.35,0.35,169.06800842285156,1/3 c. salad oil,0.6885878485855249,0.95,95,0,0.0,0,0
+61374,7691_19,What is the quantity of baking powder in the recipe?,1 T.,digits,res_0.25,0.25,70.1753921508789,1 T.,0.6179237856204163,0.95,95,0,1.0,1,1
+61374,7691_19,What is the quantity of baking powder in the recipe?,1 T.,digits,res_0.15,0.15,18.29387664794922,1/2 tsp.,0.5751487891049689,0.95,95,0,0.0,0,0
+61374,7691_19,What is the quantity of baking powder in the recipe?,1 T.,digits,res_0.10,0.1,6.530620574951172,1 Tbsp,0.5126686902199917,0.95,95,0,0.0,0,0
+5490,1859_1,what does CEI stands for?,COMPETITIVE ENTERPRISE INSTITUTE,text,clean,1.0,4423.1318359375,COMPETITIVE ENTERPRISE INSTITUTE,0.913615669391567,1.0,100,0,1.0,1,1
+5490,1859_1,what does CEI stands for?,COMPETITIVE ENTERPRISE INSTITUTE,text,res_0.35,0.35,1417.1451416015625,Competitive Enterprise Institute,0.8033355054114388,1.0,100,0,1.0,1,1
+5490,1859_1,what does CEI stands for?,COMPETITIVE ENTERPRISE INSTITUTE,text,res_0.25,0.25,665.4873046875,Competitive Enterprise Institute,0.8014554424633853,1.0,100,0,1.0,1,1
+5490,1859_1,what does CEI stands for?,COMPETITIVE ENTERPRISE INSTITUTE,text,res_0.15,0.15,148.2645721435547,Competitive Enterprise Institute,0.8146373351991769,1.0,100,0,1.0,1,1
+5490,1859_1,what does CEI stands for?,COMPETITIVE ENTERPRISE INSTITUTE,text,res_0.10,0.1,34.68313980102539,Competitive Enterprise Institute,0.8532403319278,1.0,100,0,1.0,1,1
+57062,4497_63,what does @ refer to?,"Does not include Chairman, Member|does not include chairman, member",text,clean,1.0,8961.55859375,"Does not include Chairman, Member",0.9056715516510593,1.0,100,0,1.0,1,1
+57062,4497_63,what does @ refer to?,"Does not include Chairman, Member|does not include chairman, member",text,res_0.35,0.35,633.4833984375,"Does not include Chairman, Member",0.8066388463296114,0.95,95,0,1.0,1,1
+57062,4497_63,what does @ refer to?,"Does not include Chairman, Member|does not include chairman, member",text,res_0.25,0.25,194.59031677246094,"Does not include Chairman, Member",0.8272576967852348,0.95,95,0,1.0,1,1
+57062,4497_63,what does @ refer to?,"Does not include Chairman, Member|does not include chairman, member",text,res_0.15,0.15,41.295658111572266,Chairman,0.491261042785662,0.95,95,0,0.0,0,0
+57062,4497_63,what does @ refer to?,"Does not include Chairman, Member|does not include chairman, member",text,res_0.10,0.1,12.314215660095215,@ refers to the Board of Directors,0.30502655937512196,0.95,95,0,0.0,0,0
+64691,10460_31,How many men and women were in the population sample?,54 MEN AND 67 WOMEN|54 men and 67 women,text,clean,1.0,994.9700317382812,121,0.7194213833486255,0.95,95,0,0.0,0,0
+64691,10460_31,How many men and women were in the population sample?,54 MEN AND 67 WOMEN|54 men and 67 women,text,res_0.35,0.35,104.01566314697266,54 men and 67 women,0.847847260199755,0.9,90,0,1.0,1,1
+64691,10460_31,How many men and women were in the population sample?,54 MEN AND 67 WOMEN|54 men and 67 women,text,res_0.25,0.25,38.316795349121094,121,0.7450041484836027,0.95,95,0,0.0,0,0
+64691,10460_31,How many men and women were in the population sample?,54 MEN AND 67 WOMEN|54 men and 67 women,text,res_0.15,0.15,7.554510116577148,54 men and 67 women,0.8698201187451056,0.9,90,0,1.0,1,1
+64691,10460_31,How many men and women were in the population sample?,54 MEN AND 67 WOMEN|54 men and 67 women,text,res_0.10,0.1,2.766986846923828,54 men and 17 women,0.9043611476974334,0.9,90,0,0.9473684210526316,1,0
+44854,12889_95,What is the heading of the third graph on the left side of the Excel sheet ?,SHELL SIZE CURRENTLY USE|Shell size currently use,text,clean,1.0,4174.517578125,% of Current MoM Consider UXL,0.9605860813764693,0.95,95,0,0.0,0,0
+44854,12889_95,What is the heading of the third graph on the left side of the Excel sheet ?,SHELL SIZE CURRENTLY USE|Shell size currently use,text,res_0.35,0.35,526.82080078125,% of Current MoM Consider UXL,0.9644641782244118,0.95,95,0,0.0,0,0
+44854,12889_95,What is the heading of the third graph on the left side of the Excel sheet ?,SHELL SIZE CURRENTLY USE|Shell size currently use,text,res_0.25,0.25,176.35105895996094,% of Current MoM Consider UXL,0.9573431388189202,0.95,95,0,0.0,0,0
+44854,12889_95,What is the heading of the third graph on the left side of the Excel sheet ?,SHELL SIZE CURRENTLY USE|Shell size currently use,text,res_0.15,0.15,24.11073112487793,% of Current M2G - Consider LG,0.5570306354441521,0.95,95,0,0.0,0,0
+44854,12889_95,What is the heading of the third graph on the left side of the Excel sheet ?,SHELL SIZE CURRENTLY USE|Shell size currently use,text,res_0.10,0.1,6.10867977142334,% of Gustave Multi Cascade VHS,0.2703166250797387,0.95,95,0,0.0,0,0
+65338,10882_22,what is the doctoral degree of 'MACKIE M ANITA' the last name in the list?,MD PHD|PHD|MD,text,clean,1.0,2805.267333984375,PHD,0.7730590143755126,1.0,100,0,1.0,1,1
+65338,10882_22,what is the doctoral degree of 'MACKIE M ANITA' the last name in the list?,MD PHD|PHD|MD,text,res_0.35,0.35,412.4329528808594,PHD,0.7721677309746712,1.0,100,0,1.0,1,1
+65338,10882_22,what is the doctoral degree of 'MACKIE M ANITA' the last name in the list?,MD PHD|PHD|MD,text,res_0.25,0.25,157.33670043945312,PHD,0.8312947265117399,1.0,100,0,1.0,1,1
+65338,10882_22,what is the doctoral degree of 'MACKIE M ANITA' the last name in the list?,MD PHD|PHD|MD,text,res_0.15,0.15,29.575611114501953,1975 YALE U.,0.4167322450467995,0.8,80,0,0.0,0,0
+65338,10882_22,what is the doctoral degree of 'MACKIE M ANITA' the last name in the list?,MD PHD|PHD|MD,text,res_0.10,0.1,8.587883949279785,PHILosophy,0.28627524782055874,0.95,95,0,0.0,0,0
+5621,1895_2,Who is the supplier?,LRW,text,clean,1.0,5051.55517578125,LRW,0.9698085048943501,1.0,100,0,1.0,1,1
+5621,1895_2,Who is the supplier?,LRW,text,res_0.35,0.35,514.3047485351562,LRW,0.9696025303395475,1.0,100,0,1.0,1,1
+5621,1895_2,Who is the supplier?,LRW,text,res_0.25,0.25,174.32003784179688,LRW,0.9740841687836502,1.0,100,0,1.0,1,1
+5621,1895_2,Who is the supplier?,LRW,text,res_0.15,0.15,19.803539276123047,LRW,0.9369637797347492,1.0,100,0,1.0,1,1
+5621,1895_2,Who is the supplier?,LRW,text,res_0.10,0.1,5.494631290435791,J. Reynolds Tobacco Company,0.7420255421491192,0.95,95,0,0.0,0,0
+4915,1952_9,What is the Effective date?,3/23/01,digits,clean,1.0,8599.669921875,3/23/01,0.997535159439426,1.0,100,0,1.0,1,1
+4915,1952_9,What is the Effective date?,3/23/01,digits,res_0.35,0.35,1419.068115234375,3/23/01,0.9971140079111132,1.0,100,0,1.0,1,1
+4915,1952_9,What is the Effective date?,3/23/01,digits,res_0.25,0.25,570.9208374023438,3/23/01,0.9192663163185097,1.0,100,0,1.0,1,1
+4915,1952_9,What is the Effective date?,3/23/01,digits,res_0.15,0.15,86.88658905029297,5/2/01,0.6240507191499692,1.0,100,0,0.7142857142857143,1,0
+4915,1952_9,What is the Effective date?,3/23/01,digits,res_0.10,0.1,18.7589111328125,12/1/94,0.37410291200874596,1.0,100,0,0.0,0,0
+60597,7232_5,Which food category do sherbets come under?,Desserts,text,clean,1.0,3264.24365234375,DESSERTS,0.9386614842371948,0.95,95,0,1.0,1,1
+60597,7232_5,Which food category do sherbets come under?,Desserts,text,res_0.35,0.35,688.2384643554688,DESSERTS,0.9348964613188095,0.95,95,0,1.0,1,1
+60597,7232_5,Which food category do sherbets come under?,Desserts,text,res_0.25,0.25,272.66253662109375,DESSERTS,0.9565445432081151,0.95,95,0,1.0,1,1
+60597,7232_5,Which food category do sherbets come under?,Desserts,text,res_0.15,0.15,46.67854690551758,DESSERTS,0.9690094087508531,0.85,85,0,1.0,1,1
+60597,7232_5,Which food category do sherbets come under?,Desserts,text,res_0.10,0.1,16.388303756713867,SWEETS,0.34817129108341816,0.95,95,0,0.0,0,0
+4745,1985_9,What is the Home Telephone No.?,859-498-0252,digits,clean,1.0,9086.2861328125,859-498-0252,0.967335792938266,1.0,100,0,1.0,1,1
+4745,1985_9,What is the Home Telephone No.?,859-498-0252,digits,res_0.35,0.35,1522.3109130859375,859-498-0252,0.9429097439607408,1.0,100,0,1.0,1,1
+4745,1985_9,What is the Home Telephone No.?,859-498-0252,digits,res_0.25,0.25,642.1660766601562,859-498-0362,0.8941367809064867,1.0,100,0,0.8333333333333334,1,0
+4745,1985_9,What is the Home Telephone No.?,859-498-0252,digits,res_0.15,0.15,97.39794921875,859-498-0362,0.8915432987727575,1.0,100,0,0.8333333333333334,1,0
+4745,1985_9,What is the Home Telephone No.?,859-498-0252,digits,res_0.10,0.1,20.247751235961914,601-497-4435,0.5294828594016654,1.0,100,0,0.0,0,0
+65150,10756_138,What is S. E.?,standard error|Standard error,text,clean,1.0,1035.462890625,standard error,0.7865477748358481,0.95,95,0,1.0,1,1
+65150,10756_138,What is S. E.?,standard error|Standard error,text,res_0.35,0.35,105.01464080810547,standard error,0.7846418416743344,0.95,95,0,1.0,1,1
+65150,10756_138,What is S. E.?,standard error|Standard error,text,res_0.25,0.25,36.556373596191406,standard error,0.7938567964607556,0.95,95,0,1.0,1,1
+65150,10756_138,What is S. E.?,standard error|Standard error,text,res_0.15,0.15,7.520551681518555,standard error,0.6772317713196272,0.95,95,0,1.0,1,1
+65150,10756_138,What is S. E.?,standard error|Standard error,text,res_0.10,0.1,2.847208023071289,standard error,0.7544163714252429,0.95,95,0,1.0,1,1
+54989,4028_1,What type of report is this?,transmission report|Transmission Report,text,clean,1.0,4966.328125,TRANSMISSION REPORT,0.8549474095607071,1.0,100,0,1.0,1,1
+54989,4028_1,What type of report is this?,transmission report|Transmission Report,text,res_0.35,0.35,453.60894775390625,TRANSMISSION REPORT,0.8565536495270654,1.0,100,0,1.0,1,1
+54989,4028_1,What type of report is this?,transmission report|Transmission Report,text,res_0.25,0.25,160.9873046875,TRANSMISSION REPORT,0.8276998763961535,1.0,100,0,1.0,1,1
+54989,4028_1,What type of report is this?,transmission report|Transmission Report,text,res_0.15,0.15,29.361263275146484,TRANSMISSION REPORT,0.8697858879600033,0.95,95,0,1.0,1,1
+54989,4028_1,What type of report is this?,transmission report|Transmission Report,text,res_0.10,0.1,7.354771614074707,TRANSMISSION REPORT,0.904070710176768,0.95,95,0,1.0,1,1
+1015,491_1,What is the zipcode mentioned in the  To Address?,20857,digits,clean,1.0,4337.26904296875,20857,0.9885641121121498,1.0,100,0,1.0,1,1
+1015,491_1,What is the zipcode mentioned in the  To Address?,20857,digits,res_0.35,0.35,449.8878173828125,20857,0.9909349050529457,1.0,100,0,1.0,1,1
+1015,491_1,What is the zipcode mentioned in the  To Address?,20857,digits,res_0.25,0.25,139.79446411132812,20857,0.9913883156877097,1.0,100,0,1.0,1,1
+1015,491_1,What is the zipcode mentioned in the  To Address?,20857,digits,res_0.15,0.15,21.917570114135742,20857,0.9351841902776333,0.9,90,0,1.0,1,1
+1015,491_1,What is the zipcode mentioned in the  To Address?,20857,digits,res_0.10,0.1,8.245919227600098,60015,0.2810825711442838,0.9,90,0,0.0,0,0
+50207,14533_1,What is the chapter number ?,chapter 1|1|Chapter 1,text,clean,1.0,191.70892333984375,1,0.836118503662328,1.0,100,0,1.0,1,1
+50207,14533_1,What is the chapter number ?,chapter 1|1|Chapter 1,text,res_0.35,0.35,21.446043014526367,1,0.8410159877916855,1.0,100,0,1.0,1,1
+50207,14533_1,What is the chapter number ?,chapter 1|1|Chapter 1,text,res_0.25,0.25,8.451090812683105,1,0.8480074933778443,1.0,100,0,1.0,1,1
+50207,14533_1,What is the chapter number ?,chapter 1|1|Chapter 1,text,res_0.15,0.15,2.6430723667144775,1,0.8514386756864308,1.0,100,0,1.0,1,1
+50207,14533_1,What is the chapter number ?,chapter 1|1|Chapter 1,text,res_0.10,0.1,1.2091952562332153,1,0.7923669988112021,1.0,100,0,1.0,1,1
+65040,10660_216,"What is the total number of persons, examined?","1,359",digits,clean,1.0,1748.31494140625,"1,359",0.941421365097499,1.0,100,0,1.0,1,1
+65040,10660_216,"What is the total number of persons, examined?","1,359",digits,res_0.35,0.35,232.78753662109375,"1,359",0.930099117359276,1.0,100,0,1.0,1,1
+65040,10660_216,"What is the total number of persons, examined?","1,359",digits,res_0.25,0.25,86.2732162475586,"1,359",0.9155674087096999,1.0,100,0,1.0,1,1
+65040,10660_216,"What is the total number of persons, examined?","1,359",digits,res_0.15,0.15,16.229055404663086,"1,319",0.7753740686061917,0.85,85,0,0.8,1,0
+65040,10660_216,"What is the total number of persons, examined?","1,359",digits,res_0.10,0.1,5.4521918296813965,100,0.21883373572042397,0.95,95,0,0.0,0,0
+6813,2366_1,When is the final 1998 Camel Plan Presentation to RJR Execs?,August 26-27,text,clean,1.0,3394.90576171875,August 26-27,0.984733509657717,1.0,100,0,1.0,1,1
+6813,2366_1,When is the final 1998 Camel Plan Presentation to RJR Execs?,August 26-27,text,res_0.35,0.35,322.1471252441406,August 26-27,0.9848987811607495,1.0,100,0,1.0,1,1
+6813,2366_1,When is the final 1998 Camel Plan Presentation to RJR Execs?,August 26-27,text,res_0.25,0.25,97.56197357177734,August 26-27,0.9856771076236303,1.0,100,0,1.0,1,1
+6813,2366_1,When is the final 1998 Camel Plan Presentation to RJR Execs?,August 26-27,text,res_0.15,0.15,10.837674140930176,August 26-27,0.970407163631731,1.0,100,0,1.0,1,1
+6813,2366_1,When is the final 1998 Camel Plan Presentation to RJR Execs?,August 26-27,text,res_0.10,0.1,3.0284481048583984,August 26-27,0.9128860738811855,1.0,100,0,1.0,1,1
+5616,1889_9,who signed the grower signature?,Ronnie Hurd|ronnie hurd,text,clean,1.0,8236.43359375,Ronnie Hurd,0.9031721076415072,1.0,100,0,1.0,1,1
+5616,1889_9,who signed the grower signature?,Ronnie Hurd|ronnie hurd,text,res_0.35,0.35,1412.0899658203125,Ronnie Hurd,0.899125342518858,1.0,100,0,1.0,1,1
+5616,1889_9,who signed the grower signature?,Ronnie Hurd|ronnie hurd,text,res_0.25,0.25,575.97509765625,Ronnie Hurd,0.8737561233341145,1.0,100,0,1.0,1,1
+5616,1889_9,who signed the grower signature?,Ronnie Hurd|ronnie hurd,text,res_0.15,0.15,94.26061248779297,Rennie Hard,0.4306297732799009,0.95,95,0,0.8181818181818181,1,0
+5616,1889_9,who signed the grower signature?,Ronnie Hurd|ronnie hurd,text,res_0.10,0.1,19.89331817626953,"Baldwin, William",0.21220430592290987,0.95,95,0,0.0,0,0
+58377,5293_13,What is written within parentheses?,4 waves,text,clean,1.0,5434.76220703125,(4 waves),0.916552595927853,0.95,95,0,0.7777777777777778,1,1
+58377,5293_13,What is written within parentheses?,4 waves,text,res_0.35,0.35,491.2703552246094,(4 waves),0.9326141339994156,0.95,95,0,0.7777777777777778,1,1
+58377,5293_13,What is written within parentheses?,4 waves,text,res_0.25,0.25,132.0471954345703,(4 waves),0.9400821397279118,0.95,95,0,0.7777777777777778,1,1
+58377,5293_13,What is written within parentheses?,4 waves,text,res_0.15,0.15,13.6624755859375,(4 waves),0.8154028007507721,0.95,95,0,0.7777777777777778,1,1
+58377,5293_13,What is written within parentheses?,4 waves,text,res_0.10,0.1,4.712266445159912,(2-words),0.2522160712135268,0.95,95,0,0.0,0,0
+59612,6562_20,What is the date of Application?,5/10/76,digits,clean,1.0,723.02490234375,5/10/76,0.8627997432460845,1.0,100,0,1.0,1,1
+59612,6562_20,What is the date of Application?,5/10/76,digits,res_0.35,0.35,93.95287322998047,5/1/76,0.8571748790420418,1.0,100,0,0.8571428571428572,1,0
+59612,6562_20,What is the date of Application?,5/10/76,digits,res_0.25,0.25,33.988948822021484,5/1/76,0.860520184942522,1.0,100,0,0.8571428571428572,1,0
+59612,6562_20,What is the date of Application?,5/10/76,digits,res_0.15,0.15,7.147108554840088,May 11,0.5638085880169373,1.0,100,0,0.0,0,0
+59612,6562_20,What is the date of Application?,5/10/76,digits,res_0.10,0.1,3.2896673679351807,1975-02-28,0.3699135512181221,1.0,100,0,0.0,0,0
+63841,13069_2,"Compared to sugar, which is the other group which has better growth in 1944 compared to 1933 in terms of number of executives?",Bakeries,text,clean,1.0,406.1802978515625,Bakeries,0.8923738202416813,0.85,85,0,1.0,1,1
+63841,13069_2,"Compared to sugar, which is the other group which has better growth in 1944 compared to 1933 in terms of number of executives?",Bakeries,text,res_0.35,0.35,8.64270305633545,Firms,0.5998262833921301,0.85,85,0,0.0,0,0
+63841,13069_2,"Compared to sugar, which is the other group which has better growth in 1944 compared to 1933 in terms of number of executives?",Bakeries,text,res_0.25,0.25,3.0893149375915527,Other groups of Food Market Division,0.5182018810461034,0.85,85,0,0.0,0,0
+63841,13069_2,"Compared to sugar, which is the other group which has better growth in 1944 compared to 1933 in terms of number of executives?",Bakeries,text,res_0.15,0.15,1.138936161994934,Other group,0.33858617524840556,0.85,85,0,0.0,0,0
+63841,13069_2,"Compared to sugar, which is the other group which has better growth in 1944 compared to 1933 in terms of number of executives?",Bakeries,text,res_0.10,0.1,0.7676858305931091,Soda,0.05079474630503857,0.85,85,0,0.0,0,0
+52183,330_3,What is the B&W value for Ecusta 6I/6?,4I/6,digits,clean,1.0,928.8099975585938,498058,0.8667954562749709,1.0,100,0,0.0,0,0
+52183,330_3,What is the B&W value for Ecusta 6I/6?,4I/6,digits,res_0.35,0.35,90.72325134277344,498057,0.9351933163813108,1.0,100,0,0.0,0,0
+52183,330_3,What is the B&W value for Ecusta 6I/6?,4I/6,digits,res_0.25,0.25,28.767070770263672,41/6,0.6815921831751729,0.95,95,0,0.75,1,0
+52183,330_3,What is the B&W value for Ecusta 6I/6?,4I/6,digits,res_0.15,0.15,6.417018890380859,"41,70",0.40041495200810806,0.95,95,0,0.0,0,0
+52183,330_3,What is the B&W value for Ecusta 6I/6?,4I/6,digits,res_0.10,0.1,1.665298581123352,"01,500",0.3020850564451593,0.9,90,0,0.0,0,0
+64273,10132_56,What is QHS?,TAKEN EVERY NIGHT|Taken every night,text,clean,1.0,2272.70361328125,Taken Every Night,0.8387383105353539,1.0,100,0,1.0,1,1
+64273,10132_56,What is QHS?,TAKEN EVERY NIGHT|Taken every night,text,res_0.35,0.35,166.920166015625,Taken Every Night,0.8315359191894056,1.0,100,0,1.0,1,1
+64273,10132_56,What is QHS?,TAKEN EVERY NIGHT|Taken every night,text,res_0.25,0.25,48.938392639160156,Taken Every Night,0.8103441276315022,1.0,100,0,1.0,1,1
+64273,10132_56,What is QHS?,TAKEN EVERY NIGHT|Taken every night,text,res_0.15,0.15,6.9272661209106445,Takes Every Night,0.8876298768298024,0.95,95,0,0.9411764705882353,1,0
+64273,10132_56,What is QHS?,TAKEN EVERY NIGHT|Taken every night,text,res_0.10,0.1,2.169935464859009,Quality Health System,0.582230575613557,0.95,95,0,0.0,0,0
+62498,8584_2,Which Part of the application is this?,II|PART II,text,clean,1.0,1511.9459228515625,Part II,0.5347617331518114,1.0,100,0,1.0,1,1
+62498,8584_2,Which Part of the application is this?,II|PART II,text,res_0.35,0.35,143.19241333007812,Part II,0.5223890122952177,1.0,100,0,1.0,1,1
+62498,8584_2,Which Part of the application is this?,II|PART II,text,res_0.25,0.25,48.969791412353516,Part II,0.49291245248145865,1.0,100,0,1.0,1,1
+62498,8584_2,Which Part of the application is this?,II|PART II,text,res_0.15,0.15,10.78836441040039,Part 2,0.5247178497103535,1.0,100,0,0.7142857142857143,1,0
+62498,8584_2,Which Part of the application is this?,II|PART II,text,res_0.10,0.1,3.6104562282562256,Part 2,0.49268991347980845,0.95,95,0,0.7142857142857143,1,0
+64939,10713_23,"As per table V-13 , in which state is total funds expended the lowest?",Mich.,text,clean,1.0,874.528564453125,Ohio,0.6021052789103709,0.95,95,0,0.0,0,0
+64939,10713_23,"As per table V-13 , in which state is total funds expended the lowest?",Mich.,text,res_0.35,0.35,102.2093276977539,Ohio,0.45996949097697704,0.95,95,0,0.0,0,0
+64939,10713_23,"As per table V-13 , in which state is total funds expended the lowest?",Mich.,text,res_0.25,0.25,35.99496841430664,Mich.,0.4865292217865386,0.95,95,0,1.0,1,1
+64939,10713_23,"As per table V-13 , in which state is total funds expended the lowest?",Mich.,text,res_0.15,0.15,8.22007942199707,Pennsylvania,0.45256633810955654,0.95,95,0,0.0,0,0
+64939,10713_23,"As per table V-13 , in which state is total funds expended the lowest?",Mich.,text,res_0.10,0.1,3.1185760498046875,Maine,0.3010334860889424,0.95,95,0,0.0,0,0
+55221,1877_2,What is written at the bottom left end of this page?,6 UpDate . July 1994,text,clean,1.0,13349.291015625,6 UpDate • July 1994,0.8732138532223662,0.85,85,0,0.95,1,1
+55221,1877_2,What is written at the bottom left end of this page?,6 UpDate . July 1994,text,res_0.35,0.35,1293.7752685546875,6 UpDate • July 1994,0.8651435765267481,0.85,85,0,0.95,1,1
+55221,1877_2,What is written at the bottom left end of this page?,6 UpDate . July 1994,text,res_0.25,0.25,381.1698913574219,6 UpDate * July 1994,0.8745519245177806,0.85,85,0,0.95,1,1
+55221,1877_2,What is written at the bottom left end of this page?,6 UpDate . July 1994,text,res_0.15,0.15,53.96869659423828,6. Update - July 1994,0.7474006480470867,0.85,85,0,0.9047619047619048,1,1
+55221,1877_2,What is written at the bottom left end of this page?,6 UpDate . July 1994,text,res_0.10,0.1,17.983509063720703,Page 1,0.3006819306244216,0.95,95,0,0.0,0,0
+46123,13503_17,"What is the Duration (cycles) for Study Number Phase III ""3003""?",13,digits,clean,1.0,4628.81494140625,13,0.9972909495249144,0.95,95,0,1.0,1,1
+46123,13503_17,"What is the Duration (cycles) for Study Number Phase III ""3003""?",13,digits,res_0.35,0.35,3070.090087890625,13,0.9971038494901383,0.95,95,0,1.0,1,1
+46123,13503_17,"What is the Duration (cycles) for Study Number Phase III ""3003""?",13,digits,res_0.25,0.25,2110.4873046875,13,0.9966041182674348,0.95,95,0,1.0,1,1
+46123,13503_17,"What is the Duration (cycles) for Study Number Phase III ""3003""?",13,digits,res_0.15,0.15,721.5277099609375,13,0.9966243963314183,0.95,95,0,1.0,1,1
+46123,13503_17,"What is the Duration (cycles) for Study Number Phase III ""3003""?",13,digits,res_0.10,0.1,213.50546264648438,13,0.9942581057162562,0.95,95,0,1.0,1,1
+57844,4891_1,Name the first Contact of Wyeth?,Dave Downey,text,clean,1.0,4017.05517578125,Dave Downey,0.9810130191914852,0.95,95,0,1.0,1,1
+57844,4891_1,Name the first Contact of Wyeth?,Dave Downey,text,res_0.35,0.35,211.2047882080078,Dave Donney,0.5897751890213889,0.95,95,0,0.9090909090909091,1,0
+57844,4891_1,Name the first Contact of Wyeth?,Dave Downey,text,res_0.25,0.25,56.04420471191406,Dana Drenney,0.24523505264708806,0.95,95,0,0.5833333333333333,1,0
+57844,4891_1,Name the first Contact of Wyeth?,Dave Downey,text,res_0.15,0.15,11.076517105102539,John Doe,0.0853072514715803,0.95,95,0,0.0,0,0
+57844,4891_1,Name the first Contact of Wyeth?,Dave Downey,text,res_0.10,0.1,3.3762476444244385,Dr. John Smith,0.08863055248133411,0.95,95,0,0.0,0,0
+58584,7896_93,What is the table number?,3|Table 3,digits,clean,1.0,627.0562744140625,3,0.7833721994500341,0.95,95,0,1.0,1,1
+58584,7896_93,What is the table number?,3|Table 3,digits,res_0.35,0.35,49.6851692199707,3,0.7865950218565418,0.95,95,0,1.0,1,1
+58584,7896_93,What is the table number?,3|Table 3,digits,res_0.25,0.25,13.79141616821289,3,0.7996452312267883,0.95,95,0,1.0,1,1
+58584,7896_93,What is the table number?,3|Table 3,digits,res_0.15,0.15,3.877842903137207,1,0.46467655844266365,0.95,95,0,0.0,0,0
+58584,7896_93,What is the table number?,3|Table 3,digits,res_0.10,0.1,2.086765766143799,1,0.5477301609392701,0.95,95,0,0.0,0,0
+62499,8584_2,What is the application for?,APPLICATION FOR RESEARCH CONTRACT|Application for Research Contract|RESEARCH CONTRACT|APPLICATION FOR RESEARCH CONTRACT - PART II,text,clean,1.0,1511.9459228515625,APPLICATION FOR RESEARCH CONTRACT - PART II,0.9225180064293307,1.0,100,0,1.0,1,1
+62499,8584_2,What is the application for?,APPLICATION FOR RESEARCH CONTRACT|Application for Research Contract|RESEARCH CONTRACT|APPLICATION FOR RESEARCH CONTRACT - PART II,text,res_0.35,0.35,143.19241333007812,APPLICATION FOR RESEARCH CONTRACT - PART II,0.9111224908335324,1.0,100,0,1.0,1,1
+62499,8584_2,What is the application for?,APPLICATION FOR RESEARCH CONTRACT|Application for Research Contract|RESEARCH CONTRACT|APPLICATION FOR RESEARCH CONTRACT - PART II,text,res_0.25,0.25,48.969791412353516,APPLICATION FOR RESEARCH CONTRACT - PART II,0.9127257643330208,1.0,100,0,1.0,1,1
+62499,8584_2,What is the application for?,APPLICATION FOR RESEARCH CONTRACT|Application for Research Contract|RESEARCH CONTRACT|APPLICATION FOR RESEARCH CONTRACT - PART II,text,res_0.15,0.15,10.78836441040039,APPLICATION FOR RESEARCH CONTRACT - PART 2,0.842631207659105,1.0,100,0,0.9534883720930233,1,0
+62499,8584_2,What is the application for?,APPLICATION FOR RESEARCH CONTRACT|Application for Research Contract|RESEARCH CONTRACT|APPLICATION FOR RESEARCH CONTRACT - PART II,text,res_0.10,0.1,3.6104562282562256,APPLICATION FOR RESEARCH CONTRACT - PART 1,0.7211601597408216,0.95,95,0,0.9534883720930233,1,0
+55030,4163_1,When does the meeting begin?,10:00,digits,clean,1.0,1698.511474609375,10:00 - 10:10,0.8887387582964948,1.0,100,0,0.0,0,0
+55030,4163_1,When does the meeting begin?,10:00,digits,res_0.35,0.35,177.14698791503906,10:00 - 10:10,0.8984332371257573,0.95,95,0,0.0,0,0
+55030,4163_1,When does the meeting begin?,10:00,digits,res_0.25,0.25,58.269020080566406,10:00,0.9042981829150244,0.95,95,0,1.0,1,1
+55030,4163_1,When does the meeting begin?,10:00,digits,res_0.15,0.15,8.450423240661621,7/15/97,0.7044669619918207,1.0,100,0,0.0,0,0
+55030,4163_1,When does the meeting begin?,10:00,digits,res_0.10,0.1,2.2466351985931396,2:45 PM,0.45490974124652733,0.9,90,0,0.0,0,0
+407,350_3,what is the name of the program ?,Nicotine RSM Study,text,clean,1.0,1924.239013671875,nicotine RSM study,0.7162625131118402,1.0,100,0,1.0,1,1
+407,350_3,what is the name of the program ?,Nicotine RSM Study,text,res_0.35,0.35,346.8902282714844,nicotine RSM study,0.7195703676651798,1.0,100,0,1.0,1,1
+407,350_3,what is the name of the program ?,Nicotine RSM Study,text,res_0.25,0.25,142.49595642089844,nicotine RSM study,0.6908817388095763,0.95,95,0,1.0,1,1
+407,350_3,what is the name of the program ?,Nicotine RSM Study,text,res_0.15,0.15,28.19024085998535,Shoutline RSM Study,0.5048880546702954,1.0,100,0,0.736842105263158,1,0
+407,350_3,what is the name of the program ?,Nicotine RSM Study,text,res_0.10,0.1,8.881421089172363,Major Structural Research Program,0.4972103130334197,1.0,100,0,0.0,0,0
+45718,13549_12,To Whom is this Fax addressed to?,"Giuseppe M.C. Rosano, MD, PhD|Giuseppe M.C. Rosano",text,clean,1.0,1870.02685546875,"Giuseppe M.C. Rosano, MD, PhD, FACC - GUEST",0.8441855227696189,1.0,100,0,0.6744186046511628,1,0
+45718,13549_12,To Whom is this Fax addressed to?,"Giuseppe M.C. Rosano, MD, PhD|Giuseppe M.C. Rosano",text,res_0.35,0.35,247.4263153076172,"Giuseppe M.C. Rosano, MD, PhD, FACC - GUEST",0.8577675698207355,1.0,100,0,0.6744186046511628,1,0
+45718,13549_12,To Whom is this Fax addressed to?,"Giuseppe M.C. Rosano, MD, PhD|Giuseppe M.C. Rosano",text,res_0.25,0.25,96.91327667236328,"Giuseppe M.C. Rosano, MD, PhD, FACC - GUEST",0.857074439146301,1.0,100,0,0.6744186046511628,1,0
+45718,13549_12,To Whom is this Fax addressed to?,"Giuseppe M.C. Rosano, MD, PhD|Giuseppe M.C. Rosano",text,res_0.15,0.15,12.713109016418457,"Giuseppe M.C. Rosano, MD, PhD",0.8997685911867648,1.0,100,0,1.0,1,1
+45718,13549_12,To Whom is this Fax addressed to?,"Giuseppe M.C. Rosano, MD, PhD|Giuseppe M.C. Rosano",text,res_0.10,0.1,3.549084186553955,George W.,0.3967255888840169,1.0,100,0,0.0,0,0
+64985,10583_34,Which patient has lowest 17- Hydroxy steroids?,1,digits,clean,1.0,660.2409057617188,5,0.31841885690870075,0.9,90,0,0.0,0,0
+64985,10583_34,Which patient has lowest 17- Hydroxy steroids?,1,digits,res_0.35,0.35,91.26477813720703,5,0.3251341947810049,0.9,90,0,0.0,0,0
+64985,10583_34,Which patient has lowest 17- Hydroxy steroids?,1,digits,res_0.25,0.25,37.285884857177734,5,0.18349257444806735,0.9,90,0,0.0,0,0
+64985,10583_34,Which patient has lowest 17- Hydroxy steroids?,1,digits,res_0.15,0.15,7.5262932777404785,Subject 2,0.364886353870811,0.95,95,0,0.0,0,0
+64985,10583_34,Which patient has lowest 17- Hydroxy steroids?,1,digits,res_0.10,0.1,2.5643694400787354,Patient 2,0.2877770732904833,0.95,95,0,0.0,0,0
+3392,1284_1,Who is the Director ?,James Lyon,text,clean,1.0,300.8863525390625,James Lyon,0.9724108150913604,1.0,100,0,1.0,1,1
+3392,1284_1,Who is the Director ?,James Lyon,text,res_0.35,0.35,42.74607467651367,James Lyon,0.9660879034729021,1.0,100,0,1.0,1,1
+3392,1284_1,Who is the Director ?,James Lyon,text,res_0.25,0.25,18.595260620117188,James Lyon,0.9721718645833294,1.0,100,0,1.0,1,1
+3392,1284_1,Who is the Director ?,James Lyon,text,res_0.15,0.15,3.346134901046753,James Lyon,0.8614589403775986,1.0,100,0,1.0,1,1
+3392,1284_1,Who is the Director ?,James Lyon,text,res_0.10,0.1,1.2402788400650024,James Lyon,0.25825706350166944,0.95,95,0,1.0,1,1
+64506,10314_10,What is the alphabet at the top right corner of the page?,E,text,clean,1.0,252.4007568359375,E,0.9470932952918526,1.0,100,0,1.0,1,1
+64506,10314_10,What is the alphabet at the top right corner of the page?,E,text,res_0.35,0.35,6.936239719390869,E,0.9547949647291655,0.95,95,0,1.0,1,1
+64506,10314_10,What is the alphabet at the top right corner of the page?,E,text,res_0.25,0.25,2.8582050800323486,E,0.9256067172761052,0.95,95,0,1.0,1,1
+64506,10314_10,What is the alphabet at the top right corner of the page?,E,text,res_0.15,0.15,1.5146276950836182,E,0.1551671984561845,0.95,95,0,1.0,1,1
+64506,10314_10,What is the alphabet at the top right corner of the page?,E,text,res_0.10,0.1,1.0925289392471313,L,0.08436192676300412,0.95,95,0,0.0,0,0
+64481,10301_11,How many women have responded?,257,digits,clean,1.0,2666.705322265625,257,0.9765985896411995,1.0,100,0,1.0,1,1
+64481,10301_11,How many women have responded?,257,digits,res_0.35,0.35,221.64096069335938,257,0.984146102331568,1.0,100,0,1.0,1,1
+64481,10301_11,How many women have responded?,257,digits,res_0.25,0.25,79.84272766113281,257,0.9878146936794279,1.0,100,0,1.0,1,1
+64481,10301_11,How many women have responded?,257,digits,res_0.15,0.15,15.931180000305176,105,0.33855456606742734,0.95,95,0,0.0,0,0
+64481,10301_11,How many women have responded?,257,digits,res_0.10,0.1,6.028454303741455,10,0.2635598937480838,0.95,95,0,0.0,0,0
+43082,12421_102,What is the royalty product?,VANGUARD KNEE COMPONENTS|Vanguard knee components,text,clean,1.0,34533.625,Vanguard Knee components,0.8430981292338907,1.0,100,0,1.0,1,1
+43082,12421_102,What is the royalty product?,VANGUARD KNEE COMPONENTS|Vanguard knee components,text,res_0.35,0.35,646.800537109375,Vanguard Knee components,0.8358564752102943,1.0,100,0,1.0,1,1
+43082,12421_102,What is the royalty product?,VANGUARD KNEE COMPONENTS|Vanguard knee components,text,res_0.25,0.25,128.445068359375,Vanguard Knee components,0.8301401722890047,1.0,100,0,1.0,1,1
+43082,12421_102,What is the royalty product?,VANGUARD KNEE COMPONENTS|Vanguard knee components,text,res_0.15,0.15,23.892629623413086,Vanguard Knee components,0.8445856342896557,1.0,100,0,1.0,1,1
+43082,12421_102,What is the royalty product?,VANGUARD KNEE COMPONENTS|Vanguard knee components,text,res_0.10,0.1,9.563376426696777,Target View components,0.2509224992367821,1.0,100,0,0.625,1,0
+57207,4696_147,"What is the Percentage of ownership interest as at 31st March,2007 of ‘King Maker Marketing Inc.’?",50.98,digits,clean,1.0,16802.685546875,50.98,0.995449583639394,1.0,100,0,1.0,1,1
+57207,4696_147,"What is the Percentage of ownership interest as at 31st March,2007 of ‘King Maker Marketing Inc.’?",50.98,digits,res_0.35,0.35,239.41860961914062,50.98,0.9938517721466777,1.0,100,0,1.0,1,1
+57207,4696_147,"What is the Percentage of ownership interest as at 31st March,2007 of ‘King Maker Marketing Inc.’?",50.98,digits,res_0.25,0.25,62.54218292236328,50.98,0.9140601153176244,1.0,100,0,1.0,1,1
+57207,4696_147,"What is the Percentage of ownership interest as at 31st March,2007 of ‘King Maker Marketing Inc.’?",50.98,digits,res_0.15,0.15,8.7011079788208,50.86,0.6740417224928524,0.95,95,0,0.6,1,0
+57207,4696_147,"What is the Percentage of ownership interest as at 31st March,2007 of ‘King Maker Marketing Inc.’?",50.98,digits,res_0.10,0.1,3.0872559547424316,50%,0.5897830722107118,0.9,90,0,0.0,0,0
+59856,6757_49,What is the date of the application?,3/25,digits,clean,1.0,731.130126953125,3/25,0.9793167018002615,1.0,100,0,1.0,1,1
+59856,6757_49,What is the date of the application?,3/25,digits,res_0.35,0.35,94.67572784423828,3/25,0.9834765724802782,1.0,100,0,1.0,1,1
+59856,6757_49,What is the date of the application?,3/25,digits,res_0.25,0.25,37.44794464111328,3/25,0.9734565994941282,1.0,100,0,1.0,1,1
+59856,6757_49,What is the date of the application?,3/25,digits,res_0.15,0.15,7.926401138305664,3/25,0.975138982298259,1.0,100,0,1.0,1,1
+59856,6757_49,What is the date of the application?,3/25,digits,res_0.10,0.1,3.492335319519043,3/1/85,0.8336707552084146,1.0,100,0,0.0,0,0
+2189,1400_2,Who is the manager of A.S.C office?,harold nesbitt|Harold Nesbitt,text,clean,1.0,1980.017333984375,Harold Nesbitt,0.9462963953980761,1.0,100,0,1.0,1,1
+2189,1400_2,Who is the manager of A.S.C office?,harold nesbitt|Harold Nesbitt,text,res_0.35,0.35,164.81491088867188,Harold Nesbitt,0.9509804856106923,1.0,100,0,1.0,1,1
+2189,1400_2,Who is the manager of A.S.C office?,harold nesbitt|Harold Nesbitt,text,res_0.25,0.25,53.49176025390625,Harold Nesbitt,0.9506799497965516,1.0,100,0,1.0,1,1
+2189,1400_2,Who is the manager of A.S.C office?,harold nesbitt|Harold Nesbitt,text,res_0.15,0.15,7.00182580947876,Harold Nesbitt,0.7686398451785598,0.95,95,0,1.0,1,1
+2189,1400_2,Who is the manager of A.S.C office?,harold nesbitt|Harold Nesbitt,text,res_0.10,0.1,2.243274211883545,Robert Baskery,0.07065963752802845,0.95,95,0,0.0,0,0
+7480,2495_1,What does the title say ?,response code request form,text,clean,1.0,6029.54443359375,Response Code Request Form,0.8733436267337926,1.0,100,0,1.0,1,1
+7480,2495_1,What does the title say ?,response code request form,text,res_0.35,0.35,673.5131225585938,Response Code Request Form,0.8824178208587976,1.0,100,0,1.0,1,1
+7480,2495_1,What does the title say ?,response code request form,text,res_0.25,0.25,228.1831512451172,Response Code Request Form,0.9043195842162056,1.0,100,0,1.0,1,1
+7480,2495_1,What does the title say ?,response code request form,text,res_0.15,0.15,34.965824127197266,Response Code Request Form,0.9191485244368253,1.0,100,0,1.0,1,1
+7480,2495_1,What does the title say ?,response code request form,text,res_0.10,0.1,9.116921424865723,Response Code Request Form,0.9002673555765841,1.0,100,0,1.0,1,1
+59603,6561_7,"In Philippines,  how many regions have the rehabilitation projects expanded to?",five|Five,text,clean,1.0,728.3711547851562,five,0.6002108883022219,0.95,95,0,1.0,1,1
+59603,6561_7,"In Philippines,  how many regions have the rehabilitation projects expanded to?",five|Five,text,res_0.35,0.35,28.325483322143555,five,0.5959223284471289,0.95,95,0,1.0,1,1
+59603,6561_7,"In Philippines,  how many regions have the rehabilitation projects expanded to?",five|Five,text,res_0.25,0.25,8.777702331542969,five,0.6057961337729393,0.95,95,0,1.0,1,1
+59603,6561_7,"In Philippines,  how many regions have the rehabilitation projects expanded to?",five|Five,text,res_0.15,0.15,2.8178513050079346,5,0.1812943408269214,0.9,90,0,0.0,0,0
+59603,6561_7,"In Philippines,  how many regions have the rehabilitation projects expanded to?",five|Five,text,res_0.10,0.1,1.7127302885055542,12,0.2631719376019022,0.95,95,0,0.0,0,0
+22076,6434_6,Who is the applicant?,G'erard Jean dubois|G'erard Jean DUBOIS|Gerard Jean dubois,text,clean,1.0,930.003173828125,GERARD JEAN DUBOIS,0.8536555154603226,1.0,100,0,1.0,1,1
+22076,6434_6,Who is the applicant?,G'erard Jean dubois|G'erard Jean DUBOIS|Gerard Jean dubois,text,res_0.35,0.35,132.52249145507812,GERARD JEAN DUBOIS,0.8633863320692968,1.0,100,0,1.0,1,1
+22076,6434_6,Who is the applicant?,G'erard Jean dubois|G'erard Jean DUBOIS|Gerard Jean dubois,text,res_0.25,0.25,55.917266845703125,Gérard Jean Dubois,0.7441559020454075,1.0,100,0,0.9444444444444444,1,0
+22076,6434_6,Who is the applicant?,G'erard Jean dubois|G'erard Jean DUBOIS|Gerard Jean dubois,text,res_0.15,0.15,14.893173217773438,Gérard Jean Dubois,0.7177299675084522,1.0,100,0,0.9444444444444444,1,0
+22076,6434_6,Who is the applicant?,G'erard Jean dubois|G'erard Jean DUBOIS|Gerard Jean dubois,text,res_0.10,0.1,6.104002475738525,O. A. Guedes Jana,0.23289277084720644,0.95,95,0,0.0,0,0
+21035,6199_1,Who is the chairman for the 1981 Budget Update event at 12:00 noon?,Dr. Schaefer,text,clean,1.0,981.4939575195312,Dr. Schaefer,0.946463971036585,1.0,100,0,1.0,1,1
+21035,6199_1,Who is the chairman for the 1981 Budget Update event at 12:00 noon?,Dr. Schaefer,text,res_0.35,0.35,107.20935821533203,Dr. Schaefer,0.9492825111315887,1.0,100,0,1.0,1,1
+21035,6199_1,Who is the chairman for the 1981 Budget Update event at 12:00 noon?,Dr. Schaefer,text,res_0.25,0.25,39.445159912109375,Dr. Schaefer,0.94969936504721,1.0,100,0,1.0,1,1
+21035,6199_1,Who is the chairman for the 1981 Budget Update event at 12:00 noon?,Dr. Schaefer,text,res_0.15,0.15,7.6575236320495605,Dr. Schaefer,0.9487324244216762,1.0,100,0,1.0,1,1
+21035,6199_1,Who is the chairman for the 1981 Budget Update event at 12:00 noon?,Dr. Schaefer,text,res_0.10,0.1,2.9347012042999268,Mr. Schaefer,0.7097753366324061,1.0,100,0,0.9166666666666666,1,0
+6351,2225_2,What is the tagline given at the top?,"""we work for smokers""",text,clean,1.0,4461.50146484375,"""We Work for Smokers""",0.8613407341775218,1.0,100,0,1.0,1,1
+6351,2225_2,What is the tagline given at the top?,"""we work for smokers""",text,res_0.35,0.35,514.0869140625,"""We Work for Smokers""",0.8417143470290371,1.0,100,0,1.0,1,1
+6351,2225_2,What is the tagline given at the top?,"""we work for smokers""",text,res_0.25,0.25,195.66262817382812,"""We Work for Smokers""",0.835750542317331,1.0,100,0,1.0,1,1
+6351,2225_2,What is the tagline given at the top?,"""we work for smokers""",text,res_0.15,0.15,36.19731140136719,"""We work for smokers""",0.7318318529636574,0.95,95,0,1.0,1,1
+6351,2225_2,What is the tagline given at the top?,"""we work for smokers""",text,res_0.10,0.1,10.3595609664917,We Work for Smokers,0.5842079815507165,1.0,100,0,0.9047619047619048,1,1
+1165,532_9,what is the number of animals in group 1?,60,digits,clean,1.0,1290.9755859375,60,0.9994419832402501,1.0,100,0,1.0,1,1
+1165,532_9,what is the number of animals in group 1?,60,digits,res_0.35,0.35,149.94557189941406,60,0.9994523276479789,1.0,100,0,1.0,1,1
+1165,532_9,what is the number of animals in group 1?,60,digits,res_0.25,0.25,55.158714294433594,60,0.9993502380260353,1.0,100,0,1.0,1,1
+1165,532_9,what is the number of animals in group 1?,60,digits,res_0.15,0.15,5.834600448608398,60,0.9945000427063938,0.95,95,0,1.0,1,1
+1165,532_9,what is the number of animals in group 1?,60,digits,res_0.10,0.1,2.081284761428833,60,0.6592306709337058,0.95,95,0,1.0,1,1
+41729,11835_131,What is the name of the person to whom address corrections are to be send?,beth cooper|Beth Cooper,text,clean,1.0,17588.224609375,Beth Cooper,0.7265281820635089,1.0,100,0,1.0,1,1
+41729,11835_131,What is the name of the person to whom address corrections are to be send?,beth cooper|Beth Cooper,text,res_0.35,0.35,424.4006042480469,Beth Cooper,0.6603087109331423,1.0,100,0,1.0,1,1
+41729,11835_131,What is the name of the person to whom address corrections are to be send?,beth cooper|Beth Cooper,text,res_0.25,0.25,106.29534912109375,Beth Cooper,0.8580763204826083,1.0,100,0,1.0,1,1
+41729,11835_131,What is the name of the person to whom address corrections are to be send?,beth cooper|Beth Cooper,text,res_0.15,0.15,21.797649383544922,Roger Emerson Jr.,0.7978396689356119,1.0,100,0,0.0,0,0
+41729,11835_131,What is the name of the person to whom address corrections are to be send?,beth cooper|Beth Cooper,text,res_0.10,0.1,8.707643508911133,Renee Bostian,0.18143380177403576,0.95,95,0,0.0,0,0
+61351,7714_38,What is the cost of the Needlepoint 'catalog only'?,$1.00,digits,clean,1.0,1712.6787109375,$1.00,0.9743790885004545,0.95,95,0,1.0,1,1
+61351,7714_38,What is the cost of the Needlepoint 'catalog only'?,$1.00,digits,res_0.35,0.35,181.10443115234375,$1.00,0.9778629968808703,0.95,95,0,1.0,1,1
+61351,7714_38,What is the cost of the Needlepoint 'catalog only'?,$1.00,digits,res_0.25,0.25,70.67838287353516,$1.50,0.9539282725394012,0.9,90,0,0.8,1,0
+61351,7714_38,What is the cost of the Needlepoint 'catalog only'?,$1.00,digits,res_0.15,0.15,20.12773895263672,$10.00,0.524796703511588,0.95,95,0,0.8333333333333334,1,0
+61351,7714_38,What is the cost of the Needlepoint 'catalog only'?,$1.00,digits,res_0.10,0.1,7.54421329498291,$1.00,0.5409895409406492,0.95,95,0,1.0,1,1
+58499,5746_5,What is the ‘telephone number ‘?,741-0801,digits,clean,1.0,7307.78076171875,741-0801,0.9797134640781661,1.0,100,0,1.0,1,1
+58499,5746_5,What is the ‘telephone number ‘?,741-0801,digits,res_0.35,0.35,877.5682983398438,741-0801,0.9802815847039061,0.95,95,0,1.0,1,1
+58499,5746_5,What is the ‘telephone number ‘?,741-0801,digits,res_0.25,0.25,320.40814208984375,791-0801,0.9294819034157086,1.0,100,0,0.875,1,0
+58499,5746_5,What is the ‘telephone number ‘?,741-0801,digits,res_0.15,0.15,54.070804595947266,791-0901,0.7141841550087776,1.0,100,0,0.75,1,0
+58499,5746_5,What is the ‘telephone number ‘?,741-0801,digits,res_0.10,0.1,12.914591789245605,60-11/12 8475,0.391596275818725,0.9,90,0,0.0,0,0
+21048,6204_9,Which committee is this,THE FOOD PROTECTION COMMITTEE,text,clean,1.0,204.8311004638672,The food protection committee,0.6439069936657438,0.95,95,0,1.0,1,1
+21048,6204_9,Which committee is this,THE FOOD PROTECTION COMMITTEE,text,res_0.35,0.35,11.438764572143555,The Food Protection Committee,0.6626140481192394,0.95,95,0,1.0,1,1
+21048,6204_9,Which committee is this,THE FOOD PROTECTION COMMITTEE,text,res_0.25,0.25,5.107276916503906,The Food Protection Committee,0.6778817310117374,0.95,95,0,1.0,1,1
+21048,6204_9,Which committee is this,THE FOOD PROTECTION COMMITTEE,text,res_0.15,0.15,2.2974636554718018,The Food Protection Committee,0.6699388036891113,0.95,95,0,1.0,1,1
+21048,6204_9,Which committee is this,THE FOOD PROTECTION COMMITTEE,text,res_0.10,0.1,1.1485515832901,The Food Protection Committee,0.7008218008851534,0.95,95,0,1.0,1,1
+57826,4884_3,What is the 'stage' of the Article - Paper PS(3)?,Phase III,text,clean,1.0,10294.880859375,Phase III,0.9249087613224407,0.95,95,0,1.0,1,1
+57826,4884_3,What is the 'stage' of the Article - Paper PS(3)?,Phase III,text,res_0.35,0.35,1121.357666015625,Phase III,0.9139166220946672,0.95,95,0,1.0,1,1
+57826,4884_3,What is the 'stage' of the Article - Paper PS(3)?,Phase III,text,res_0.25,0.25,331.69647216796875,Phase III,0.8101091501833867,0.95,95,0,1.0,1,1
+57826,4884_3,What is the 'stage' of the Article - Paper PS(3)?,Phase III,text,res_0.15,0.15,43.59740447998047,Phase 2,0.7645543729507892,0.95,95,0,0.6666666666666667,1,0
+57826,4884_3,What is the 'stage' of the Article - Paper PS(3)?,Phase III,text,res_0.10,0.1,14.824563980102539,Phase II,0.3475329106019217,0.95,95,0,0.8888888888888888,1,0
+50529,264_1,What is the text at the bottom right side of page?,B12 71401,digits,clean,1.0,1365.9710693359375,B12 71401,0.9774466409950252,1.0,100,0,1.0,1,1
+50529,264_1,What is the text at the bottom right side of page?,B12 71401,digits,res_0.35,0.35,161.8230743408203,B12 71401,0.9407800280498779,1.0,100,0,1.0,1,1
+50529,264_1,What is the text at the bottom right side of page?,B12 71401,digits,res_0.25,0.25,63.855525970458984,812 71401,0.9692282243891486,1.0,100,0,0.8888888888888888,1,0
+50529,264_1,What is the text at the bottom right side of page?,B12 71401,digits,res_0.15,0.15,10.724090576171875,112 71401,0.875857120994263,0.95,95,0,0.8888888888888888,1,0
+50529,264_1,What is the text at the bottom right side of page?,B12 71401,digits,res_0.10,0.1,2.968212604522705,113 11891,0.6287266738586019,1.0,100,0,0.0,0,0
+59594,6551_2,What is the academic rank?,VISITING PROFESSOR|Visiting professor,text,clean,1.0,1113.294677734375,Visiting Professor,0.9509618956788299,1.0,100,0,1.0,1,1
+59594,6551_2,What is the academic rank?,VISITING PROFESSOR|Visiting professor,text,res_0.35,0.35,149.1333465576172,Visiting Professor,0.9618088733818363,1.0,100,0,1.0,1,1
+59594,6551_2,What is the academic rank?,VISITING PROFESSOR|Visiting professor,text,res_0.25,0.25,58.50356674194336,Visiting Professor,0.9524309247529312,1.0,100,0,1.0,1,1
+59594,6551_2,What is the academic rank?,VISITING PROFESSOR|Visiting professor,text,res_0.15,0.15,13.59652042388916,Visiting Professor,0.9143972718479593,0.95,95,0,1.0,1,1
+59594,6551_2,What is the academic rank?,VISITING PROFESSOR|Visiting professor,text,res_0.10,0.1,4.815351486206055,Assistant Professor,0.30791590104945304,0.95,95,0,0.736842105263158,1,0
+52538,2386_3,Who is the positive prepared for?,National Smoker Services,text,clean,1.0,2377.047607421875,NATIONAL SMOKER SERVICES,0.8651934790640379,1.0,100,0,1.0,1,1
+52538,2386_3,Who is the positive prepared for?,National Smoker Services,text,res_0.35,0.35,241.7977752685547,NATIONAL SMOKER SERVICES,0.8736951101850832,1.0,100,0,1.0,1,1
+52538,2386_3,Who is the positive prepared for?,National Smoker Services,text,res_0.25,0.25,81.99185943603516,NATIONAL SMOKER SERVICES,0.868272459870493,1.0,100,0,1.0,1,1
+52538,2386_3,Who is the positive prepared for?,National Smoker Services,text,res_0.15,0.15,12.478117942810059,NATIONAL SMOKER SERVICES,0.870662567182877,1.0,100,0,1.0,1,1
+52538,2386_3,Who is the positive prepared for?,National Smoker Services,text,res_0.10,0.1,3.294548273086548,Porterfield,0.10565761277841294,0.95,95,0,0.0,0,0
+59813,6727_1,Whose name is underlined among the addressee?,William J. Darby,text,clean,1.0,291.28204345703125,William J. Darby,0.9554143890250739,0.95,95,0,1.0,1,1
+59813,6727_1,Whose name is underlined among the addressee?,William J. Darby,text,res_0.35,0.35,45.647525787353516,William J. Darby,0.9405860030097296,0.95,95,0,1.0,1,1
+59813,6727_1,Whose name is underlined among the addressee?,William J. Darby,text,res_0.25,0.25,19.914587020874023,William J. Darby,0.9519733232369744,0.95,95,0,1.0,1,1
+59813,6727_1,Whose name is underlined among the addressee?,William J. Darby,text,res_0.15,0.15,5.098508834838867,William J. Darby,0.9209220457549302,0.95,95,0,1.0,1,1
+59813,6727_1,Whose name is underlined among the addressee?,William J. Darby,text,res_0.10,0.1,2.279567003250122,Lawrence L. Wood,0.6263831892160854,0.95,95,0,0.0,0,0
+28065,7867_107,who is print shop Supervisor?,glenn elmore|Glenn Elmore,text,clean,1.0,663.302734375,Glenn Elmore,0.7509820427518258,1.0,100,0,1.0,1,1
+28065,7867_107,who is print shop Supervisor?,glenn elmore|Glenn Elmore,text,res_0.35,0.35,75.32624053955078,Glenn Elmore,0.7088401955051077,1.0,100,0,1.0,1,1
+28065,7867_107,who is print shop Supervisor?,glenn elmore|Glenn Elmore,text,res_0.25,0.25,27.550737380981445,Glenn Elmore,0.6504588396880341,0.95,95,0,1.0,1,1
+28065,7867_107,who is print shop Supervisor?,glenn elmore|Glenn Elmore,text,res_0.15,0.15,5.645186424255371,Eva Frankel,0.48940389578100596,0.95,95,0,0.0,0,0
+28065,7867_107,who is print shop Supervisor?,glenn elmore|Glenn Elmore,text,res_0.10,0.1,2.2183520793914795,John W. March,0.18388114643642392,0.95,95,0,0.0,0,0
+63013,8946_6,How many guest rooms?,309,digits,clean,1.0,260.4859619140625,309,0.9983300089903178,0.85,85,0,1.0,1,1
+63013,8946_6,How many guest rooms?,309,digits,res_0.35,0.35,20.459901809692383,309,0.9979182046231586,0.85,85,0,1.0,1,1
+63013,8946_6,How many guest rooms?,309,digits,res_0.25,0.25,7.944787502288818,309,0.9957359519228853,0.85,85,0,1.0,1,1
+63013,8946_6,How many guest rooms?,309,digits,res_0.15,0.15,2.814516544342041,109,0.7309456575410247,0.85,85,0,0.6666666666666667,1,0
+63013,8946_6,How many guest rooms?,309,digits,res_0.10,0.1,1.750539779663086,100,0.29279873553130037,0.95,95,0,0.0,0,0
+26594,7525_3,What is the return time ?,8 pm|8pm,digits,clean,1.0,1436.1676025390625,5:00,0.5644860813062327,1.0,100,0,0.0,0,0
+26594,7525_3,What is the return time ?,8 pm|8pm,digits,res_0.35,0.35,150.3413848876953,8 PM,0.32955958494523463,1.0,100,0,1.0,1,1
+26594,7525_3,What is the return time ?,8 pm|8pm,digits,res_0.25,0.25,56.12376403808594,9 PM,0.4327530865190197,1.0,100,0,0.75,1,0
+26594,7525_3,What is the return time ?,8 pm|8pm,digits,res_0.15,0.15,9.793959617614746,1975 6 p.m,0.5096558749550487,1.0,100,0,0.0,0,0
+26594,7525_3,What is the return time ?,8 pm|8pm,digits,res_0.10,0.1,3.416968822479248,5 days,0.3722164200714341,0.9,90,0,0.0,0,0
+25721,7324_1,Who has signed this letter?,"Wendell G. Scott, M. D.|Wendell G. Scott",text,clean,1.0,1142.481201171875,"Wendell G. Scott, M.D.",0.937595132184499,1.0,100,0,0.9565217391304348,1,1
+25721,7324_1,Who has signed this letter?,"Wendell G. Scott, M. D.|Wendell G. Scott",text,res_0.35,0.35,143.07130432128906,"Wendell G. Scott, M.D.",0.9354773838441807,1.0,100,0,0.9565217391304348,1,1
+25721,7324_1,Who has signed this letter?,"Wendell G. Scott, M. D.|Wendell G. Scott",text,res_0.25,0.25,54.59372329711914,"Wendell G. Scott, M.D.",0.9294366687548439,0.95,95,0,0.9565217391304348,1,1
+25721,7324_1,Who has signed this letter?,"Wendell G. Scott, M. D.|Wendell G. Scott",text,res_0.15,0.15,10.224946022033691,"Wendell G. Scott, M.D.",0.8913847733682408,0.95,95,0,0.9565217391304348,1,1
+25721,7324_1,Who has signed this letter?,"Wendell G. Scott, M. D.|Wendell G. Scott",text,res_0.10,0.1,3.9419891834259033,Dr. Samuel Goss,0.3641155987002755,1.0,100,0,0.0,0,0
+3388,1284_1,What is the date mentioned in the document?,"January 10, 1969",text,clean,1.0,300.8863525390625,"January 10, 1969",0.9945078040486945,1.0,100,0,1.0,1,1
+3388,1284_1,What is the date mentioned in the document?,"January 10, 1969",text,res_0.35,0.35,42.74607467651367,"January 10, 1969",0.9942581944552313,1.0,100,0,1.0,1,1
+3388,1284_1,What is the date mentioned in the document?,"January 10, 1969",text,res_0.25,0.25,18.595260620117188,"January 10, 1969",0.9924216343786273,1.0,100,0,1.0,1,1
+3388,1284_1,What is the date mentioned in the document?,"January 10, 1969",text,res_0.15,0.15,3.346134901046753,"January 10, 1969",0.9833480714810022,1.0,100,0,1.0,1,1
+3388,1284_1,What is the date mentioned in the document?,"January 10, 1969",text,res_0.10,0.1,1.2402788400650024,"January 11, 1983",0.7532164895517867,1.0,100,0,0.8125,1,0
+26600,7525_3,how  much is the total amount ?,165.73|$ 165.73|$165.73,digits,clean,1.0,1436.1676025390625,$165.73,0.9210217946802305,1.0,100,0,1.0,1,1
+26600,7525_3,how  much is the total amount ?,165.73|$ 165.73|$165.73,digits,res_0.35,0.35,150.3413848876953,$165.93,0.9270819325784473,1.0,100,0,0.8571428571428572,1,0
+26600,7525_3,how  much is the total amount ?,165.73|$ 165.73|$165.73,digits,res_0.25,0.25,56.12376403808594,$165.93,0.9046624297691005,1.0,100,0,0.8571428571428572,1,0
+26600,7525_3,how  much is the total amount ?,165.73|$ 165.73|$165.73,digits,res_0.15,0.15,9.793959617614746,$165.93,0.7757607295922112,1.0,100,0,0.8571428571428572,1,0
+26600,7525_3,how  much is the total amount ?,165.73|$ 165.73|$165.73,digits,res_0.10,0.1,3.416968822479248,"$1,173.00",0.39425978307236287,0.95,95,0,0.0,0,0
+51727,1298_1,What is the zip code?,55406,digits,clean,1.0,185.08383178710938,55406,0.9966001844956449,1.0,100,0,1.0,1,1
+51727,1298_1,What is the zip code?,55406,digits,res_0.35,0.35,23.945526123046875,55406,0.996758954328875,1.0,100,0,1.0,1,1
+51727,1298_1,What is the zip code?,55406,digits,res_0.25,0.25,9.713587760925293,55406,0.9954396245227147,1.0,100,0,1.0,1,1
+51727,1298_1,What is the zip code?,55406,digits,res_0.15,0.15,2.3911292552948,55406,0.9666947893293787,1.0,100,0,1.0,1,1
+51727,1298_1,What is the zip code?,55406,digits,res_0.10,0.1,1.198900580406189,19604,0.5062194309096971,1.0,100,0,0.0,0,0
+46499,13423_12,When was ARHP- 41st Annual Meeting?,"September 7-12, 2004",text,clean,1.0,5830.0166015625,"September 7-12, 2004",0.9817901997587256,1.0,100,0,1.0,1,1
+46499,13423_12,When was ARHP- 41st Annual Meeting?,"September 7-12, 2004",text,res_0.35,0.35,919.2091064453125,"September 7-12, 2004",0.9832930315443916,1.0,100,0,1.0,1,1
+46499,13423_12,When was ARHP- 41st Annual Meeting?,"September 7-12, 2004",text,res_0.25,0.25,345.5664978027344,"September 7-12, 2004",0.97933086016835,1.0,100,0,1.0,1,1
+46499,13423_12,When was ARHP- 41st Annual Meeting?,"September 7-12, 2004",text,res_0.15,0.15,38.796321868896484,"September 7-12, 2004",0.9738674350846459,1.0,100,0,1.0,1,1
+46499,13423_12,When was ARHP- 41st Annual Meeting?,"September 7-12, 2004",text,res_0.10,0.1,8.874323844909668,"September 13-15, 2004",0.6460758395805162,0.9,90,0,0.8571428571428572,1,0
+56912,5201_14,"After what step is the ASET ( age, sex, ethnicity, type) Tacker?",Purchase Patterns|Purchase patterns,text,clean,1.0,2489.36474609375,Purchase Patterns,0.5793887488858663,1.0,100,0,1.0,1,1
+56912,5201_14,"After what step is the ASET ( age, sex, ethnicity, type) Tacker?",Purchase Patterns|Purchase patterns,text,res_0.35,0.35,298.09307861328125,Demographics,0.6101068422212618,0.95,95,0,0.0,0,0
+56912,5201_14,"After what step is the ASET ( age, sex, ethnicity, type) Tacker?",Purchase Patterns|Purchase patterns,text,res_0.25,0.25,142.62374877929688,Demographics,0.5975600053992038,1.0,100,0,0.0,0,0
+56912,5201_14,"After what step is the ASET ( age, sex, ethnicity, type) Tacker?",Purchase Patterns|Purchase patterns,text,res_0.15,0.15,36.91700744628906,Demographics,0.5745971295469099,0.95,95,0,0.0,0,0
+56912,5201_14,"After what step is the ASET ( age, sex, ethnicity, type) Tacker?",Purchase Patterns|Purchase patterns,text,res_0.10,0.1,13.791434288024902,Demographics,0.7687599234218951,0.95,95,0,0.0,0,0
+63165,9095_4,What was the room charge for 11/28?,8.50|8 50,digits,clean,1.0,2054.900146484375,850,0.8068370910622478,1.0,100,0,0.75,1,1
+63165,9095_4,What was the room charge for 11/28?,8.50|8 50,digits,res_0.35,0.35,114.03138732910156,850,0.7386572772151461,0.9,90,0,0.75,1,1
+63165,9095_4,What was the room charge for 11/28?,8.50|8 50,digits,res_0.25,0.25,36.84132385253906,850,0.5601454637175447,0.9,90,0,0.75,1,1
+63165,9095_4,What was the room charge for 11/28?,8.50|8 50,digits,res_0.15,0.15,8.7075777053833,$50,0.2700355350421052,0.9,90,0,0.0,0,0
+63165,9095_4,What was the room charge for 11/28?,8.50|8 50,digits,res_0.10,0.1,3.4027099609375,$10.00,0.3334581398555601,0.95,95,0,0.0,0,0
+60388,7112_45,What is the unit of measurement of Protein?,g,text,clean,1.0,21337.4765625,g,0.9672792066165995,0.95,95,0,1.0,1,1
+60388,7112_45,What is the unit of measurement of Protein?,g,text,res_0.35,0.35,98.27519989013672,g,0.9186803398624314,0.95,95,0,1.0,1,1
+60388,7112_45,What is the unit of measurement of Protein?,g,text,res_0.25,0.25,24.92207908630371,g,0.7039312552547821,0.95,95,0,1.0,1,1
+60388,7112_45,What is the unit of measurement of Protein?,g,text,res_0.15,0.15,4.547549724578857,g,0.6116644529083072,0.95,95,0,1.0,1,1
+60388,7112_45,What is the unit of measurement of Protein?,g,text,res_0.10,0.1,1.4423091411590576,g,0.4538095661736172,0.95,95,0,1.0,1,1
+1899,840_1,Which organization is Nancy associated with?,American Chemistry Council|ACC,text,clean,1.0,3405.041015625,American Chemistry Council,0.9191309971605695,0.95,95,0,1.0,1,1
+1899,840_1,Which organization is Nancy associated with?,American Chemistry Council|ACC,text,res_0.35,0.35,129.2281494140625,American Chemistry Council,0.9355782116375488,0.95,95,0,1.0,1,1
+1899,840_1,Which organization is Nancy associated with?,American Chemistry Council|ACC,text,res_0.25,0.25,54.36075973510742,American Chemistry Council,0.9382532232348358,0.95,95,0,1.0,1,1
+1899,840_1,Which organization is Nancy associated with?,American Chemistry Council|ACC,text,res_0.15,0.15,17.756519317626953,American Chemistry Council,0.9424643695198768,0.95,95,0,1.0,1,1
+1899,840_1,Which organization is Nancy associated with?,American Chemistry Council|ACC,text,res_0.10,0.1,4.904999732971191,American Chemistry Council,0.9643548620057544,0.95,95,0,1.0,1,1
+64702,10473_5,Who should sign?,SPECIAL CONSULTANT|Special consultant,text,clean,1.0,647.664794921875,signature of special consultant,0.8458442129888133,1.0,100,0,0.5806451612903225,1,0
+64702,10473_5,Who should sign?,SPECIAL CONSULTANT|Special consultant,text,res_0.35,0.35,49.345890045166016,signature of special consultant,0.8035095961974572,1.0,100,0,0.5806451612903225,1,0
+64702,10473_5,Who should sign?,SPECIAL CONSULTANT|Special consultant,text,res_0.25,0.25,18.187517166137695,signature of special consultant,0.7801918577453355,0.95,95,0,0.5806451612903225,1,0
+64702,10473_5,Who should sign?,SPECIAL CONSULTANT|Special consultant,text,res_0.15,0.15,4.059056758880615,[signature of special consultant],0.4895361545131155,0.95,95,0,0.5454545454545454,1,0
+64702,10473_5,Who should sign?,SPECIAL CONSULTANT|Special consultant,text,res_0.10,0.1,1.8884446620941162,Person and/or firm,0.29981877848911814,1.0,100,0,0.0,0,0
+52220,1773_1,Which year CLAUD T.CARNEY worked at Fort Morgan?,1909,digits,clean,1.0,249.40773010253906,1909,0.996147546234926,1.0,100,0,1.0,1,1
+52220,1773_1,Which year CLAUD T.CARNEY worked at Fort Morgan?,1909,digits,res_0.35,0.35,27.93093490600586,1909,0.9982071850499195,1.0,100,0,1.0,1,1
+52220,1773_1,Which year CLAUD T.CARNEY worked at Fort Morgan?,1909,digits,res_0.25,0.25,10.574824333190918,1909,0.9989088461597809,1.0,100,0,1.0,1,1
+52220,1773_1,Which year CLAUD T.CARNEY worked at Fort Morgan?,1909,digits,res_0.15,0.15,2.2754669189453125,!!!!!!!!!!!!!!!!!!!!!!!!,,,!!!!!!,1,0.0,0,0
+52220,1773_1,Which year CLAUD T.CARNEY worked at Fort Morgan?,1909,digits,res_0.10,0.1,1.0981639623641968,1970,0.6142768674519491,0.85,85,0,0.0,0,0
+50880,14723_1,Where is pacific coast head office of metropolitan life insurance company?,San Francisco,text,clean,1.0,304.3214416503906,San Francisco,0.857515265455349,0.95,95,0,1.0,1,1
+50880,14723_1,Where is pacific coast head office of metropolitan life insurance company?,San Francisco,text,res_0.35,0.35,40.30011749267578,San Francisco,0.8628712708022391,0.95,95,0,1.0,1,1
+50880,14723_1,Where is pacific coast head office of metropolitan life insurance company?,San Francisco,text,res_0.25,0.25,20.083189010620117,San Francisco,0.8539175589328748,0.95,95,0,1.0,1,1
+50880,14723_1,Where is pacific coast head office of metropolitan life insurance company?,San Francisco,text,res_0.15,0.15,7.121187210083008,San Francisco,0.8405346699212468,0.95,95,0,1.0,1,1
+50880,14723_1,Where is pacific coast head office of metropolitan life insurance company?,San Francisco,text,res_0.10,0.1,3.1722095012664795,"Palo Alto, California",0.33599680546096905,0.95,95,0,0.0,0,0
+45769,13554_1,What is the Cost range for Parthenon Paper Number P3(5)?,"$25,000",digits,clean,1.0,2411.296142578125,"$25,000",0.9894777854467218,0.9,90,0,1.0,1,1
+45769,13554_1,What is the Cost range for Parthenon Paper Number P3(5)?,"$25,000",digits,res_0.35,0.35,195.40536499023438,"$25,000",0.9856756571741344,1.0,100,0,1.0,1,1
+45769,13554_1,What is the Cost range for Parthenon Paper Number P3(5)?,"$25,000",digits,res_0.25,0.25,62.30830001831055,"$25,000",0.9576956305030567,0.9,90,0,1.0,1,1
+45769,13554_1,What is the Cost range for Parthenon Paper Number P3(5)?,"$25,000",digits,res_0.15,0.15,6.051669597625732,"$25,000",0.9751518146720749,0.9,90,0,1.0,1,1
+45769,13554_1,What is the Cost range for Parthenon Paper Number P3(5)?,"$25,000",digits,res_0.10,0.1,1.7514538764953613,"6,7-8,00",0.4489317986048724,0.9,90,0,0.0,0,0
+57550,4964_34,What is the Page Number?,34,digits,clean,1.0,1648.9951171875,34,0.9982135118226821,0.95,95,0,1.0,1,1
+57550,4964_34,What is the Page Number?,34,digits,res_0.35,0.35,1298.291259765625,34,0.9984557487264596,0.95,95,0,1.0,1,1
+57550,4964_34,What is the Page Number?,34,digits,res_0.25,0.25,1022.9117431640625,34,0.9983559807789127,0.95,95,0,1.0,1,1
+57550,4964_34,What is the Page Number?,34,digits,res_0.15,0.15,482.4089050292969,34,0.9977992060269275,0.95,95,0,1.0,1,1
+57550,4964_34,What is the Page Number?,34,digits,res_0.10,0.1,190.42092895507812,34,0.9966465807477457,0.95,95,0,1.0,1,1
+44784,12869_72,What is the heading numbered 12.2 ?,Gender,text,clean,1.0,13388.01171875,Gender,0.8112138172891007,0.95,95,0,1.0,1,1
+44784,12869_72,What is the heading numbered 12.2 ?,Gender,text,res_0.35,0.35,340.5846862792969,Gender,0.7857882685682558,0.95,95,0,1.0,1,1
+44784,12869_72,What is the heading numbered 12.2 ?,Gender,text,res_0.25,0.25,97.9569091796875,Gender,0.7780563278995332,0.95,95,0,1.0,1,1
+44784,12869_72,What is the heading numbered 12.2 ?,Gender,text,res_0.15,0.15,11.389365196228027,Gender,0.8623618865263519,0.95,95,0,1.0,1,1
+44784,12869_72,What is the heading numbered 12.2 ?,Gender,text,res_0.10,0.1,3.618293285369873,Bone graft surgery,0.19396191266816878,0.95,95,0,0.0,0,0
+22511,6531_2,What is the Medical School Name ?,Vanderbilt,text,clean,1.0,329.6409912109375,Vanderbilt,0.942474251149947,1.0,100,0,1.0,1,1
+22511,6531_2,What is the Medical School Name ?,Vanderbilt,text,res_0.35,0.35,55.98051071166992,Vanderbilt,0.9436937008562037,1.0,100,0,1.0,1,1
+22511,6531_2,What is the Medical School Name ?,Vanderbilt,text,res_0.25,0.25,27.476139068603516,Vanderbilt,0.9498368561988242,1.0,100,0,1.0,1,1
+22511,6531_2,What is the Medical School Name ?,Vanderbilt,text,res_0.15,0.15,9.490493774414062,Vanderbilt,0.9447679852295557,1.0,100,0,1.0,1,1
+22511,6531_2,What is the Medical School Name ?,Vanderbilt,text,res_0.10,0.1,4.46564245223999,University of Texas,0.2529110999590924,1.0,100,0,0.0,0,0
+49263,14184_16,What is the service provided by 'Container Services' for the frozen shipments from west coast to Hawaii ?,ltl service|LTL Service|LTL,text,clean,1.0,1033.70751953125,LTL SERVICE,0.6437502193826217,1.0,100,0,1.0,1,1
+49263,14184_16,What is the service provided by 'Container Services' for the frozen shipments from west coast to Hawaii ?,ltl service|LTL Service|LTL,text,res_0.35,0.35,137.50320434570312,LTL service,0.6103500853982392,1.0,100,0,1.0,1,1
+49263,14184_16,What is the service provided by 'Container Services' for the frozen shipments from west coast to Hawaii ?,ltl service|LTL Service|LTL,text,res_0.25,0.25,54.64250183105469,LTL service,0.6123544370148372,1.0,100,0,1.0,1,1
+49263,14184_16,What is the service provided by 'Container Services' for the frozen shipments from west coast to Hawaii ?,ltl service|LTL Service|LTL,text,res_0.15,0.15,11.783326148986816,LTL SERVICE,0.6397926689936045,0.95,95,0,1.0,1,1
+49263,14184_16,What is the service provided by 'Container Services' for the frozen shipments from west coast to Hawaii ?,ltl service|LTL Service|LTL,text,res_0.10,0.1,4.678799152374268,LTL SERVICE,0.6490702592763469,0.95,95,0,1.0,1,1
+54859,3893_1,What is the total number of pages scanned?,3,digits,clean,1.0,3771.3623046875,3,0.9647427493668574,1.0,100,0,1.0,1,1
+54859,3893_1,What is the total number of pages scanned?,3,digits,res_0.35,0.35,359.7804870605469,3,0.9627599141001558,1.0,100,0,1.0,1,1
+54859,3893_1,What is the total number of pages scanned?,3,digits,res_0.25,0.25,127.40814208984375,3,0.9592996186774874,0.95,95,0,1.0,1,1
+54859,3893_1,What is the total number of pages scanned?,3,digits,res_0.15,0.15,24.75754165649414,3,0.9721024045732676,0.95,95,0,1.0,1,1
+54859,3893_1,What is the total number of pages scanned?,3,digits,res_0.10,0.1,6.660368919372559,8,0.5082145234887814,0.95,95,0,0.0,0,0
+62334,8514_2,Whose visit schedule is listed in this document?,dr. arthur nelson|Dr. ARTHUR NELSON,text,clean,1.0,776.27978515625,Dr. Arthur Nelson,0.8357990676600975,1.0,100,0,1.0,1,1
+62334,8514_2,Whose visit schedule is listed in this document?,dr. arthur nelson|Dr. ARTHUR NELSON,text,res_0.35,0.35,69.97207641601562,Dr. Arthur Nelson,0.8334110699500604,1.0,100,0,1.0,1,1
+62334,8514_2,Whose visit schedule is listed in this document?,dr. arthur nelson|Dr. ARTHUR NELSON,text,res_0.25,0.25,26.930644989013672,Dr. Arthur Nelson,0.822647110060902,0.95,95,0,1.0,1,1
+62334,8514_2,Whose visit schedule is listed in this document?,dr. arthur nelson|Dr. ARTHUR NELSON,text,res_0.15,0.15,6.293455123901367,Dr. Arthur Nelson,0.8375169176258439,0.95,95,0,1.0,1,1
+62334,8514_2,Whose visit schedule is listed in this document?,dr. arthur nelson|Dr. ARTHUR NELSON,text,res_0.10,0.1,2.536031723022461,"Dr. Arthur Selzer, M.D.",0.6107916478582612,0.95,95,0,0.5652173913043479,1,0
+62092,8225_15,What is the average of all samples at 0:00?,129.2,digits,clean,1.0,667.80322265625,129.2,0.9883256080687205,1.0,100,0,1.0,1,1
+62092,8225_15,What is the average of all samples at 0:00?,129.2,digits,res_0.35,0.35,89.69645690917969,129.2,0.9929574941798402,0.85,85,0,1.0,1,1
+62092,8225_15,What is the average of all samples at 0:00?,129.2,digits,res_0.25,0.25,38.439605712890625,129.2,0.9930677793381675,1.0,100,0,1.0,1,1
+62092,8225_15,What is the average of all samples at 0:00?,129.2,digits,res_0.15,0.15,11.024694442749023,139.2,0.8324982143093933,0.85,85,0,0.8,1,0
+62092,8225_15,What is the average of all samples at 0:00?,129.2,digits,res_0.10,0.1,5.021718502044678,128.3,0.5321364087851389,0.95,95,0,0.6,1,0
+64138,9770_1,What is the number of visits to Booth Memorial in January?,0,digits,clean,1.0,1041.2357177734375,0,0.9963284135585966,0.95,95,0,1.0,1,1
+64138,9770_1,What is the number of visits to Booth Memorial in January?,0,digits,res_0.35,0.35,100.60669708251953,0,0.9906628412909785,0.95,95,0,1.0,1,1
+64138,9770_1,What is the number of visits to Booth Memorial in January?,0,digits,res_0.25,0.25,33.30323028564453,0,0.9668907700944223,0.95,95,0,1.0,1,1
+64138,9770_1,What is the number of visits to Booth Memorial in January?,0,digits,res_0.15,0.15,6.4751200675964355,0,0.5795764384516721,0.95,95,0,1.0,1,1
+64138,9770_1,What is the number of visits to Booth Memorial in January?,0,digits,res_0.10,0.1,2.5640618801116943,10,0.30270411873034997,0.95,95,0,0.0,0,0
+62416,8554_5,What is the cost of 1months dosage of Nature's Bounty(chelated calcium)?,7.04|7 04,digits,clean,1.0,1171.5867919921875,7.04,0.9758443871674892,0.95,95,0,1.0,1,1
+62416,8554_5,What is the cost of 1months dosage of Nature's Bounty(chelated calcium)?,7.04|7 04,digits,res_0.35,0.35,97.26348114013672,7.04,0.9729390078756636,0.95,95,0,1.0,1,1
+62416,8554_5,What is the cost of 1months dosage of Nature's Bounty(chelated calcium)?,7.04|7 04,digits,res_0.25,0.25,30.016399383544922,7.04,0.9660120679645886,0.95,95,0,1.0,1,1
+62416,8554_5,What is the cost of 1months dosage of Nature's Bounty(chelated calcium)?,7.04|7 04,digits,res_0.15,0.15,6.737602233886719,7.04,0.8023761138941684,0.95,95,0,1.0,1,1
+62416,8554_5,What is the cost of 1months dosage of Nature's Bounty(chelated calcium)?,7.04|7 04,digits,res_0.10,0.1,2.902839422225952,$ 2.50,0.3877958954647158,0.9,90,0,0.0,0,0
+1623,693_2,Is Michael the corresponding author?,No,text,clean,1.0,18885.111328125,No,0.8436931393451597,1.0,100,0,1.0,1,1
+1623,693_2,Is Michael the corresponding author?,No,text,res_0.35,0.35,306.6339111328125,No,0.8217386431834622,1.0,100,0,1.0,1,1
+1623,693_2,Is Michael the corresponding author?,No,text,res_0.25,0.25,81.78085327148438,No,0.8532151164230141,1.0,100,0,1.0,1,1
+1623,693_2,Is Michael the corresponding author?,No,text,res_0.15,0.15,14.270041465759277,No,0.8342857454574797,1.0,100,0,1.0,1,1
+1623,693_2,Is Michael the corresponding author?,No,text,res_0.10,0.1,5.561607837677002,No,0.8777886146241467,1.0,100,0,1.0,1,1
+60139,7098_24,What is the given table about?,Change in Spine Bone Mineral Density,text,clean,1.0,4506.4365234375,Change in Spine Bone Mineral Density,0.9222962574633645,0.95,95,0,1.0,1,1
+60139,7098_24,What is the given table about?,Change in Spine Bone Mineral Density,text,res_0.35,0.35,335.83612060546875,Change in Spine Bone Mineral Density,0.9134093747196825,0.95,95,0,1.0,1,1
+60139,7098_24,What is the given table about?,Change in Spine Bone Mineral Density,text,res_0.25,0.25,114.9741439819336,Change in Spine Bone Mineral Density,0.905612291093806,0.95,95,0,1.0,1,1
+60139,7098_24,What is the given table about?,Change in Spine Bone Mineral Density,text,res_0.15,0.15,15.737951278686523,Change in Spine Bone Mineral Density,0.917050208821323,0.95,95,0,1.0,1,1
+60139,7098_24,What is the given table about?,Change in Spine Bone Mineral Density,text,res_0.10,0.1,4.243367671966553,The table shows that the calcium and trace minerals supplemented patients had a net increase of about 1.29% compared,0.6819844744036978,0.85,85,0,0.0,0,0
+3077,1210_8,What is the parts per million for Iron ?,1.75,digits,clean,1.0,617.8190307617188,1.75,0.8587151023125688,1.0,100,0,1.0,1,1
+3077,1210_8,What is the parts per million for Iron ?,1.75,digits,res_0.35,0.35,71.52738189697266,1 75,0.8680754954178389,1.0,100,0,0.75,1,1
+3077,1210_8,What is the parts per million for Iron ?,1.75,digits,res_0.25,0.25,26.510936737060547,1 75,0.8795218994438257,1.0,100,0,0.75,1,1
+3077,1210_8,What is the parts per million for Iron ?,1.75,digits,res_0.15,0.15,5.6473069190979,1.77,0.5468862316921242,0.95,95,0,0.75,1,0
+3077,1210_8,What is the parts per million for Iron ?,1.75,digits,res_0.10,0.1,2.2362730503082275,0.01,0.34826844811194974,0.95,95,0,0.0,0,0
+53606,2002_1,What is the Fax number of ‘Brookstown Inn’?,336-773-0147,digits,clean,1.0,3586.883544921875,336-773-0147,0.9992512047449642,0.95,95,0,1.0,1,1
+53606,2002_1,What is the Fax number of ‘Brookstown Inn’?,336-773-0147,digits,res_0.35,0.35,305.34564208984375,336-773-0147,0.9992052124701659,0.95,95,0,1.0,1,1
+53606,2002_1,What is the Fax number of ‘Brookstown Inn’?,336-773-0147,digits,res_0.25,0.25,84.70211029052734,336-773-0147,0.9989349449255511,0.95,95,0,1.0,1,1
+53606,2002_1,What is the Fax number of ‘Brookstown Inn’?,336-773-0147,digits,res_0.15,0.15,9.733729362487793,136-773-0147,0.8940814041240569,0.95,95,0,0.9166666666666666,1,0
+53606,2002_1,What is the Fax number of ‘Brookstown Inn’?,336-773-0147,digits,res_0.10,0.1,3.0625834465026855,(402) 753-133,0.5210004385947121,0.9,90,0,0.0,0,0
+25730,7325_17,Ham Jackson belongs to which sate as per the given agenda ?,Colorado|colorado,text,clean,1.0,1605.399169921875,Colorado,0.6973807319504313,0.95,95,0,1.0,1,1
+25730,7325_17,Ham Jackson belongs to which sate as per the given agenda ?,Colorado|colorado,text,res_0.35,0.35,149.64529418945312,Colorado,0.7370001609711139,0.95,95,0,1.0,1,1
+25730,7325_17,Ham Jackson belongs to which sate as per the given agenda ?,Colorado|colorado,text,res_0.25,0.25,48.58441162109375,Colorado,0.7745372011673183,0.95,95,0,1.0,1,1
+25730,7325_17,Ham Jackson belongs to which sate as per the given agenda ?,Colorado|colorado,text,res_0.15,0.15,8.391648292541504,Colorado,0.5373181093014935,0.95,95,0,1.0,1,1
+25730,7325_17,Ham Jackson belongs to which sate as per the given agenda ?,Colorado|colorado,text,res_0.10,0.1,3.2183098793029785,Virginia,0.12582588562228847,0.95,95,0,0.0,0,0
+61401,7711_40,Which is the home of famous Maui crispy Manju?,HOME MAID BAKERY|Home Maid Bakery,text,clean,1.0,2277.94970703125,Home Maid Bakery,0.8334686465613333,0.95,95,0,1.0,1,1
+61401,7711_40,Which is the home of famous Maui crispy Manju?,HOME MAID BAKERY|Home Maid Bakery,text,res_0.35,0.35,217.19296264648438,Home Maid Bakery,0.8026795975443176,0.95,95,0,1.0,1,1
+61401,7711_40,Which is the home of famous Maui crispy Manju?,HOME MAID BAKERY|Home Maid Bakery,text,res_0.25,0.25,81.50011444091797,Home Maid Bakery,0.7440481426069047,0.95,95,0,1.0,1,1
+61401,7711_40,Which is the home of famous Maui crispy Manju?,HOME MAID BAKERY|Home Maid Bakery,text,res_0.15,0.15,20.072738647460938,CASSIDY & LEE,0.4833398013446512,0.85,85,0,0.0,0,0
+61401,7711_40,Which is the home of famous Maui crispy Manju?,HOME MAID BAKERY|Home Maid Bakery,text,res_0.10,0.1,7.42537260055542,SOLIJO,0.17990465529105246,0.95,95,0,0.0,0,0
+6851,2372_5,What is the Check to be dated ?,04/15/95,digits,clean,1.0,3661.708251953125,04/15/95,0.9973088450360401,1.0,100,0,1.0,1,1
+6851,2372_5,What is the Check to be dated ?,04/15/95,digits,res_0.35,0.35,328.1955871582031,04/15/95,0.9968685829031414,1.0,100,0,1.0,1,1
+6851,2372_5,What is the Check to be dated ?,04/15/95,digits,res_0.25,0.25,112.66155242919922,04/15/95,0.9974314202653766,1.0,100,0,1.0,1,1
+6851,2372_5,What is the Check to be dated ?,04/15/95,digits,res_0.15,0.15,16.148975372314453,04/15/95,0.9844458110089515,1.0,100,0,1.0,1,1
+6851,2372_5,What is the Check to be dated ?,04/15/95,digits,res_0.10,0.1,4.182767391204834,19/11/91,0.6657487970828232,1.0,100,0,0.0,0,0
+59836,5605_2,How much was the 1988 estimated expenditure committed for System buy-out- PGA Tour in the VANTAGE GOLF OPERATIONS?,100|$100|(000’s),digits,clean,1.0,4862.3330078125,$100,0.8977019062968191,1.0,100,0,1.0,1,1
+59836,5605_2,How much was the 1988 estimated expenditure committed for System buy-out- PGA Tour in the VANTAGE GOLF OPERATIONS?,100|$100|(000’s),digits,res_0.35,0.35,567.7755126953125,$100,0.9164326678329419,1.0,100,0,1.0,1,1
+59836,5605_2,How much was the 1988 estimated expenditure committed for System buy-out- PGA Tour in the VANTAGE GOLF OPERATIONS?,100|$100|(000’s),digits,res_0.25,0.25,204.26785278320312,$100,0.9184345585251108,1.0,100,0,1.0,1,1
+59836,5605_2,How much was the 1988 estimated expenditure committed for System buy-out- PGA Tour in the VANTAGE GOLF OPERATIONS?,100|$100|(000’s),digits,res_0.15,0.15,30.852069854736328,$300,0.72538740796969,0.95,95,0,0.75,1,0
+59836,5605_2,How much was the 1988 estimated expenditure committed for System buy-out- PGA Tour in the VANTAGE GOLF OPERATIONS?,100|$100|(000’s),digits,res_0.10,0.1,8.559948921203613,$100,0.6912595932606759,1.0,100,0,1.0,1,1
+64304,10149_23,What is the page number of Glossary?,37,digits,clean,1.0,2873.39794921875,37,0.9932474232316926,1.0,100,0,1.0,1,1
+64304,10149_23,What is the page number of Glossary?,37,digits,res_0.35,0.35,240.15081787109375,37,0.9961876757871674,1.0,100,0,1.0,1,1
+64304,10149_23,What is the page number of Glossary?,37,digits,res_0.25,0.25,71.86329650878906,37,0.994022799155396,0.95,95,0,1.0,1,1
+64304,10149_23,What is the page number of Glossary?,37,digits,res_0.15,0.15,8.016036987304688,37,0.9614194334156476,0.95,95,0,1.0,1,1
+64304,10149_23,What is the page number of Glossary?,37,digits,res_0.10,0.1,2.345778703689575,37,0.6162889220863231,0.95,95,0,1.0,1,1
+51785,1361_1,Whom the letter addressed to?,GREAT WESTERN SUGAR DEPARTMENT HEADS|Great western sugar department heads,text,clean,1.0,924.3716430664062,GREAT WESTERN SUGAR DEPARTMENT HEADS,0.9572446470077526,1.0,100,0,1.0,1,1
+51785,1361_1,Whom the letter addressed to?,GREAT WESTERN SUGAR DEPARTMENT HEADS|Great western sugar department heads,text,res_0.35,0.35,109.53961944580078,GREAT WESTERN SUGAR DEPARTMENT HEADS,0.9416526069296681,0.95,95,0,1.0,1,1
+51785,1361_1,Whom the letter addressed to?,GREAT WESTERN SUGAR DEPARTMENT HEADS|Great western sugar department heads,text,res_0.25,0.25,40.753421783447266,GREAT WESTERN SUGAR DEPARTMENT HEADS,0.9550508397649135,0.95,95,0,1.0,1,1
+51785,1361_1,Whom the letter addressed to?,GREAT WESTERN SUGAR DEPARTMENT HEADS|Great western sugar department heads,text,res_0.15,0.15,6.99981164932251,GREAT WESTERN SUGAR DEPARTMENT HEADS,0.9436642891724945,0.95,95,0,1.0,1,1
+51785,1361_1,Whom the letter addressed to?,GREAT WESTERN SUGAR DEPARTMENT HEADS|Great western sugar department heads,text,res_0.10,0.1,2.3467867374420166,Great Western Sugar Department Manager,0.651599096364991,0.95,95,0,0.8421052631578947,1,0
+64150,9857_10,What is the % of H+ recovered from patient Z after administering HCl?,83,digits,clean,1.0,202.6986846923828,83,0.9969467359690707,0.95,95,0,1.0,1,1
+64150,9857_10,What is the % of H+ recovered from patient Z after administering HCl?,83,digits,res_0.35,0.35,42.969730377197266,83,0.988712705037935,0.95,95,0,1.0,1,1
+64150,9857_10,What is the % of H+ recovered from patient Z after administering HCl?,83,digits,res_0.25,0.25,19.89822006225586,83,0.8945633443385844,0.95,95,0,1.0,1,1
+64150,9857_10,What is the % of H+ recovered from patient Z after administering HCl?,83,digits,res_0.15,0.15,6.509575843811035,13,0.7302427395412954,0.95,95,0,0.0,0,0
+64150,9857_10,What is the % of H+ recovered from patient Z after administering HCl?,83,digits,res_0.10,0.1,3.0447115898132324,60,0.3021742216881913,0.95,95,0,0.0,0,0
+57144,4692_19,What is the quantity of 'menthol' consumed for year ending 31/03/2010 (kg)?,335,digits,clean,1.0,7301.2783203125,335,0.9775709326181488,0.9,90,0,1.0,1,1
+57144,4692_19,What is the quantity of 'menthol' consumed for year ending 31/03/2010 (kg)?,335,digits,res_0.35,0.35,394.1987609863281,335,0.9793982201935671,0.9,90,0,1.0,1,1
+57144,4692_19,What is the quantity of 'menthol' consumed for year ending 31/03/2010 (kg)?,335,digits,res_0.25,0.25,111.950439453125,"1,74,96,229",0.6632479447101232,0.85,85,0,0.0,0,0
+57144,4692_19,What is the quantity of 'menthol' consumed for year ending 31/03/2010 (kg)?,335,digits,res_0.15,0.15,17.640623092651367,"1,79,511",0.31614747593361237,0.8,80,0,0.0,0,0
+57144,4692_19,What is the quantity of 'menthol' consumed for year ending 31/03/2010 (kg)?,335,digits,res_0.10,0.1,5.312773704528809,"5,647,987",0.2384003024982623,1.0,100,0,0.0,0,0
+56410,14764_2,What does the dotted bars in the chart represent?,Grants,text,clean,1.0,1081.982177734375,Grants,0.7735556980330333,0.95,95,0,1.0,1,1
+56410,14764_2,What does the dotted bars in the chart represent?,Grants,text,res_0.35,0.35,194.25186157226562,Grants,0.878431640083312,0.95,95,0,1.0,1,1
+56410,14764_2,What does the dotted bars in the chart represent?,Grants,text,res_0.25,0.25,83.82251739501953,Grants,0.8407369871584356,0.95,95,0,1.0,1,1
+56410,14764_2,What does the dotted bars in the chart represent?,Grants,text,res_0.15,0.15,23.075281143188477,Salary Contributions (exclusion of space and administrative support),0.8086790055510695,0.95,95,0,0.0,0,0
+56410,14764_2,What does the dotted bars in the chart represent?,Grants,text,res_0.10,0.1,8.484195709228516,Surgery Department utilization of space and administrative supports,0.399131668497458,0.95,95,0,0.0,0,0
+56458,14795_6,Who is John's current employer?,Mayo Clinic,text,clean,1.0,1098.002685546875,Mayo Clinic,0.8649058881807083,1.0,100,0,1.0,1,1
+56458,14795_6,Who is John's current employer?,Mayo Clinic,text,res_0.35,0.35,173.33094787597656,Mayo Clinic,0.8891556015933632,1.0,100,0,1.0,1,1
+56458,14795_6,Who is John's current employer?,Mayo Clinic,text,res_0.25,0.25,77.66387939453125,Mayo Clinic,0.8907118929583973,1.0,100,0,1.0,1,1
+56458,14795_6,Who is John's current employer?,Mayo Clinic,text,res_0.15,0.15,19.01032829284668,Mayo Clinic,0.8814276898684873,1.0,100,0,1.0,1,1
+56458,14795_6,Who is John's current employer?,Mayo Clinic,text,res_0.10,0.1,7.3386125564575195,Fred A. Altman,0.2774395703040049,0.95,95,0,0.0,0,0
+5612,1898_6,Bale at various moisture contents are for how many stalk positions?,three,text,clean,1.0,2861.830322265625,three,0.6797929879703213,0.95,95,0,1.0,1,1
+5612,1898_6,Bale at various moisture contents are for how many stalk positions?,three,text,res_0.35,0.35,288.9604187011719,three,0.6251987910680441,0.95,95,0,1.0,1,1
+5612,1898_6,Bale at various moisture contents are for how many stalk positions?,three,text,res_0.25,0.25,90.12118530273438,three,0.6336505426177169,0.95,95,0,1.0,1,1
+5612,1898_6,Bale at various moisture contents are for how many stalk positions?,three,text,res_0.15,0.15,10.445419311523438,three,0.5424606460278901,0.95,95,0,1.0,1,1
+5612,1898_6,Bale at various moisture contents are for how many stalk positions?,three,text,res_0.10,0.1,3.229442596435547,3,0.5643433625370856,0.95,95,0,0.0,0,0
+47758,13851_7,What is the heading at the top of the page?,SCHEDULE OF EXPENSES AND AMOUNTS CLAIMED|Schedule of expenses and amounts claimed,text,clean,1.0,2285.72802734375,SCHEDULE OF EXPENSES AND AMOUNTS CLAIMED,0.9402239713257655,1.0,100,0,1.0,1,1
+47758,13851_7,What is the heading at the top of the page?,SCHEDULE OF EXPENSES AND AMOUNTS CLAIMED|Schedule of expenses and amounts claimed,text,res_0.35,0.35,264.8356628417969,SCHEDULE OF EXPENSES AND AMOUNTS CLAIMED,0.9483127466012834,1.0,100,0,1.0,1,1
+47758,13851_7,What is the heading at the top of the page?,SCHEDULE OF EXPENSES AND AMOUNTS CLAIMED|Schedule of expenses and amounts claimed,text,res_0.25,0.25,98.86194610595703,SCHEDULE OF EXPENSES AND AMOUNTS CLAIMED,0.949348763441209,1.0,100,0,1.0,1,1
+47758,13851_7,What is the heading at the top of the page?,SCHEDULE OF EXPENSES AND AMOUNTS CLAIMED|Schedule of expenses and amounts claimed,text,res_0.15,0.15,20.078983306884766,SCHEDULE OF EXPENSES AND AMOUNTS CLAIMED,0.9499789040422523,1.0,100,0,1.0,1,1
+47758,13851_7,What is the heading at the top of the page?,SCHEDULE OF EXPENSES AND AMOUNTS CLAIMED|Schedule of expenses and amounts claimed,text,res_0.10,0.1,6.935697555541992,SCHEDULE OF COMMUNITY ASSOCIATION EXPENSES,0.5187603429054833,0.95,95,0,0.0,0,0
+62761,8839_3,What is the quantity in the bottle?,450 ml,digits,clean,1.0,2126.223876953125,450 ml,0.9496720734789056,0.9,90,0,1.0,1,1
+62761,8839_3,What is the quantity in the bottle?,450 ml,digits,res_0.35,0.35,176.9554901123047,450 ml,0.9504351210678054,0.9,90,0,1.0,1,1
+62761,8839_3,What is the quantity in the bottle?,450 ml,digits,res_0.25,0.25,70.78528594970703,!!!!!!!!!!!!!!!!!!!!!!!!,,,!!!!!!,1,0.0,0,0
+62761,8839_3,What is the quantity in the bottle?,450 ml,digits,res_0.15,0.15,12.228580474853516,450 ml,0.9378277862748658,0.9,90,0,1.0,1,1
+62761,8839_3,What is the quantity in the bottle?,450 ml,digits,res_0.10,0.1,3.22019100189209,450 ml,0.9150290413432184,0.9,90,0,1.0,1,1

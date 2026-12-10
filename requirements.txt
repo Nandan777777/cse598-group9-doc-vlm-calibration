@@ -1,0 +1,9 @@
+torch
+transformers>=4.49
+accelerate
+datasets
+pillow
+numpy
+pandas
+scikit-learn
+matplotlib
